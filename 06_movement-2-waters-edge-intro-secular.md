@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Movement 2)
+# Out of the Swamp: How I found TRUTH (Movement 2)
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 

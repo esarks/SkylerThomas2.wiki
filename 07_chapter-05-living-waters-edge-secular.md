@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 5)
+# Out of the Swamp: How I found TRUTH (Chapter 5)
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge

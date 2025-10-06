@@ -1,4 +1,10 @@
-# Out of the Swamp: A Wayfarer's Journey (Introduction)
+---
+wp_post_id: 2144
+last_updated: 2025-10-06 16:35:39
+---
+
+# Out of the Swamp: How I found TRUTH (Introduction)
+*Last updated: 2025-10-06 16:35:39*
 
 ## The Wayfarer's Anthem
 

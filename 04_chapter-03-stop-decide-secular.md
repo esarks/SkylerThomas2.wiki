@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 3)
+# Out of the Swamp: How I found TRUTH (Chapter 3)
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: STOP!! And Make a Decision
@@ -38,7 +38,7 @@ Keep reading. And be ready to decide.
 
 ---
 
-**You've named the swamp. You've cried out for help. Now what?**
+**You've cried out for help. Now what?**
 
 This chapter is different. It's urgent. Confrontational. The song you just heard is rap/spoken word—because sometimes truth needs to interrupt, not soothe.
 
@@ -50,7 +50,7 @@ At some point, awareness has to become decision.
 
 This is that point.
 
-Keep reading—but know that by the end of this chapter, you're going to have to choose.
+Keep reading—but know that by the end of this chapter, I'll encourage you to choose.
 
 ---
 
@@ -63,8 +63,6 @@ You've spent long enough analyzing the swamp. Understanding how you got there. P
 But at some point, awareness has to lead to action. Understanding has to become decision. Knowledge has to translate into movement.
 
 Because here's the uncomfortable truth: you can know everything about your swamp—its depth, its toxicity, how you ended up there, why you've stayed—and still die in it. Knowledge alone doesn't save you. Decision does.
-
-*Take a breath.*
 
 This chapter breaks the pattern of the previous ones. It's urgent. Confrontational. The song is written in rap/spoken word because sometimes truth needs to interrupt, not soothe. Sometimes love sounds like "STOP!" not "it's okay."
 
@@ -104,7 +102,7 @@ C.S. Lewis dismantles the illusion:
 >
 > — C.S. Lewis, *Mere Christianity* (adapted)
 
-Lewis forces the issue: you can't stay neutral about what matters most. Either truth is real, or it isn't. Either you choose toward it, or you choose away from it.
+Lewis forces the issue: you can't stay neutral about what matters most. Either Truth (with a capital T) is real, or it isn't. Either you choose toward it, or you choose away from it.
 
 Middle ground doesn't exist.
 
@@ -176,7 +174,7 @@ Rohr says transformation happens through subtraction, not addition. You don't ne
 
 You need to let go.
 
-The decision this chapter demands isn't "work harder." It's "release your grip."
+The decision this chapter proposes isn't "work harder." It's "release your grip."
 
 Stop clinging to the swamp. Stop protecting yourself. Stop maintaining the false self.
 
@@ -208,8 +206,6 @@ The choice isn't complicated. It's just hard.
 
 Forward or back. Life or death. Water or swamp.
 
-You know which way to go. You've known all along.
-
 The only question is: will you move?
 
 ---
@@ -224,7 +220,7 @@ For years.
 
 The swamp wasn't happening to me. I was choosing it. Every day I stayed, I chose it again.
 
-That's the brutal honesty this chapter demands: you're not a victim of the swamp. You're its tenant. And eviction requires your signature.
+That's the brutal honesty this chapter ponders: you're not a victim of the swamp. You're its tenant. And eviction requires your signature.
 
 Viktor Frankl, who survived Auschwitz, wrote:
 
@@ -246,51 +242,83 @@ And no one—not your past, not your circumstances, not your fears—can take th
 
 ## Original Writing from the Blog
 
-*(Note: The original blog post was a rap/spoken word piece confronting the reader with urgency about choosing. The secular adaptation maintains the confrontational tone while shifting spiritual references to universal human experience.)*
+I can't fake it
+I can't shake it
+I can't make them… go away
+The voices in my head screaming
+Skeletons I can't slay
 
-**STOP.**
+It's as it should be
+It's my fate to disown me
 
-Just stop.
+Am I up or am I chic
+Am I in or am I meek
+What's right, what's sleek
+What's good, what's weak
+What's pure, who's the freak
+… it's me
 
-Stop running. Stop hiding. Stop pretending you're fine when you're drowning.
+I can't seem to sort it out
+I just want to shout…
 
-Stop telling yourself "tomorrow." Stop saying "not yet." Stop waiting for the perfect moment.
+"Please God, help me…I pray
+…Release me from the fray
+……Of the choices that I weigh
+………Of the voices leading me to stray… away"
 
-It's not coming.
+That's the chaos of my life
+It's the result of my strife
+To not know where to turn
+Toward the peace that I yearn
+So what should I do
+How can I be true… to myself and to you
 
-The perfect moment is a myth we tell ourselves to justify staying stuck.
+And then your voice… the only sane voice… says to me…
+"STOP!! And make a decision."
 
-You know what you need to do. You've known for a while now.
+Silence… now I can hear
+Your voice alone is clear
+Lifted is the fear
+I can feel you… for you are near
 
-The question isn't "what should I do?"
+All I have to do
+Is turn toward you
+And get untangled from the view
+That I'm not loved by you
+But that you do love me, it's true
+No matter what.
+I know what I need to do…
+I just need to… STOP!! And make a decision.
 
-The question is: "will I do it?"
+When I see life from your view.
+I realize it wasn't you… who flew… away.
 
-**Will you choose the hard thing that leads to life?**
+Again I hear Your voice
+Just the whisper of Your voice
+Pleading with me to turn away from the mess I created
+To simply turn around and walk toward Your Truth
 
-Or the comfortable thing that leads to death?
+I just need to… STOP!! And make a decision.
 
-Will you risk the unknown water?
+And so I did turn
+I took one step, just one step…and then another…
+I heard You say, "Give me your burden
+And I will take care of you"
 
-Or settle for the familiar swamp?
+How do I trust after all these years of hardness
+For my shame is great, my faith is weak, and I'm tired
+But I heard You say, "Come to Me
+And I will give you rest"
 
-Will you trust that you're loved enough to be healed?
+Eternal rest. THAT is what I want. THAT is what I need.
 
-Or believe the lie that you're too broken to be fixed?
+There is Hell on Earth…and it's called separation from You.
+There is Heaven on Earth…and it's called Your Grace.
 
-**Make. A. Decision.**
-
-Not tomorrow. Today.
-
-Not when you're ready. Now.
-
-Not when it feels right. When it matters.
-
-Because every day you wait is another day dying in the swamp.
-
-And you weren't made for that.
-
-You were made for the water.
+Grace, grace, God's grace,
+Grace that will pardon and cleanse within;
+Grace, grace, God's grace,
+Grace that is greater than all my sin!
 
 ---
 
@@ -329,6 +357,73 @@ This chapter needs that energy. Because you could read Chapters 1 and 2, nod alo
 This chapter won't let you.
 
 It grabs you by the shoulders and says: **MOVE.**
+
+---
+
+## The Rap
+
+**(Intro)**
+Yo, I'm trapped in the noise, I'm lost in my mind,
+Skeletons creeping, they're crossing the line.
+Doubts keep spinning, I'm running in place,
+But I hear Your voice calling, cutting through the haze.
+
+**(Verse 1)**
+I can't fake it, no, I can't shake it,
+The pain in my chest, I just can't take it.
+Voices screaming, got me stuck in my head,
+Skeletons dancing where the angels once tread.
+
+What's sleek? What's weak? Who's real? Who's fake?
+I'm drowning in the questions I can't seem to shake.
+I'm shouting to the sky, "God, show me the way,
+I'm tired of the chaos; I'm begging You today."
+
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
+
+**(Verse 2)**
+You said, "Lay it down, I'll carry the weight,
+Let Me take your struggle, it's never too late."
+Step by step, yeah, I'm walking the light,
+The chains fall off as I step in the fight.
+
+The lies I believed, now they crumble and fall,
+Your love lifts me higher, breaking through it all.
+I was lost in my shame, but You called my name,
+Now I'm running toward You, never the same.
+
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
+
+**(Bridge)**
+Grace, grace, it's greater than sin,
+It pulls me from the darkness I was living within.
+Hell on Earth? That's the weight of my shame,
+But Heaven is Your love, now I'm praising Your name.
+
+You whispered to me, "Give me your pain,
+I'll take what's broken and make you whole again."
+Eternal peace, yeah, it's all that I need,
+So I follow Your voice, let it take the lead.
+
+**(Chorus)**
+Grace, grace, God's grace,
+Pulling me out of my darkest place.
+Grace, grace, it's a holy embrace,
+Now I'm running with Your love, set a brand-new pace.
+
+**(Outro)**
+So I STOP, and I make the decision,
+To follow Your path, walk the perfect vision.
+The shame is gone, my heart feels new,
+I'm stepping in faith, God, I'm trusting in You.
 
 ---
 

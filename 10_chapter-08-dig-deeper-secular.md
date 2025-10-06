@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 8)
+# Out of the Swamp: How I found TRUTH (Chapter 8)
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper

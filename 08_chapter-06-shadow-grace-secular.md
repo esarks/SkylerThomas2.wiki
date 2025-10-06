@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 6)
+# Out of the Swamp: How I found TRUTH (Chapter 6)
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace

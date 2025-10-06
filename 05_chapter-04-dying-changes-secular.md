@@ -1,4 +1,4 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 4)
+# Out of the Swamp: How I found TRUTH (Chapter 4)
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything

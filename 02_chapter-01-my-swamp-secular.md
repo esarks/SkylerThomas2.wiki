@@ -1,4 +1,10 @@
-# Out of the Swamp: A Wayfarer's Journey (Chapter 1)
+---
+wp_post_id: 2148
+last_updated: 2025-10-06 16:35:44
+---
+
+# Out of the Swamp: How I found TRUTH (Chapter 1)
+*Last updated: 2025-10-06 16:35:44*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
