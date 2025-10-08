@@ -1,30 +1,57 @@
+---
+wp_post_id: 2281
+last_updated: 2025-10-08 00:58:57
+---
+
 # Out of the Swamp: How I found TRUTH (Chapter 7)
+
+*Last updated: 2025-10-08 00:58:57*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
 
-[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
+[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 *(Right-click to open in new tab)*
 
 ---
 
-**Let me tell you about the most offensive word in the English language.**
+**An Invitation to Receive**
 
-It's not a curse word. It's not vulgar. It's actually a beautiful word.
+You've walked through six chapters now. You've named the swamp, cried out, decided, died to the old, stepped into the water, and discovered grace shelters you in the wilderness.
 
-The word is *grace*.
+But here's a question that might make you uncomfortable:
 
-And it's offensive because of what it implies: that you don't deserve what you're being given. That you can't earn it. That no amount of effort or goodness on your part will ever make you worthy of it.
+**Do you really believe you're worthy of this? Do you believe grace is actually for you?**
 
-Grace says: "You're getting this for free, and there's nothing you can do about it."
+Because if you're honest, part of you is still keeping score. Still calculating whether you've done enough, been good enough, believed hard enough to deserve what you're receiving.
 
-That drives us crazy. Because we've been conditioned to believe we get what we earn. Work hard, get rewarded. Mess up, face consequences. The world runs on merit, on fairness, on getting what you deserve.
+Part of you is still trying to earn it.
 
-But grace shatters that entire system.
+And that's the problem. Because what comes next—what you're about to encounter in this chapter—can't be earned. Can't be deserved. Can't be worked for or achieved.
 
-And that's why it's scandalous.
+It can only be received.
 
-If you're still reading, you're about to encounter grace. Not the polite, sanitized version. The real thing. The kind that reaches wretches who absolutely do not deserve it.
+Grace is the most offensive word in the language because it says: "You're getting this for free, and there's nothing you can do about it."
+
+No performance required. No goodness quota. No earning your way in.
+
+Just... receiving.
+
+So I need to ask you: **Can you let go of trying to deserve it? Can you stop calculating your worthiness? Can you simply open your hands and receive what's being freely given?**
+
+This is harder than it sounds. Because receiving grace means admitting you're the kind of person who needs it. Not someone mostly good who stumbled. Not someone who tried their best. But someone who absolutely, categorically doesn't deserve it.
+
+A wretch, in fact.
+
+And grace says: "That's exactly who this is for."
+
+Before you continue reading, pause. Consider:
+
+*Can you say, even if it feels scandalous: "God, I don't deserve this. I can't earn it. I can't repay it. But I'm opening my hands to receive it anyway. Amazing grace—for a wretch like me."*
+
+That's the prayer that opens the door.
+
+Because what comes next isn't about what you've done or who you've been. It's about what Love does for those who don't deserve it.
 
 Keep reading. Because what comes next might offend you—or it might save you.
 
@@ -49,8 +76,6 @@ Not people who stumbled—people who ran. Not people who tried their best—peop
 *"Amazing grace, how sweet the sound, that saved a wretch like me."*
 
 Not a mostly-good person. A wretch.
-
-*Take a breath.*
 
 This chapter is about receiving what you don't deserve. About standing at the edge of clean water while still covered in swamp mud and discovering: the water isn't waiting for you to clean up first.
 
@@ -270,6 +295,16 @@ And when the son tries to give his speech, the father cuts him off. He calls for
 This is scandalous grace. The son deserves nothing. He's squandered everything. He's come home smelling like pigs. But the father doesn't care about what he deserves. The father cares about who he is: his son.
 
 Grace isn't based on worthiness. It's based on relationship. And in God's economy, you're a son or daughter not because you've earned it but because He's declared it.
+
+Henri Nouwen, in his profound meditation on this parable, *The Return of the Prodigal Son*, writes:
+
+> "The father's love is unconditional... There are no 'ifs.' The love of the father is given, not as the reward for effort, but as a pure gift. The younger son did not deserve that love... But the father gives it anyway. The love of the father is free; it is not dependent on any behavior, performance, or result. It simply is."
+>
+> — Henri Nouwen, *The Return of the Prodigal Son*
+
+Nouwen spent hours contemplating Rembrandt's painting of this scene, and he discovered something profound: the father's hands on the son's shoulders aren't just holding—they're blessing. One hand is strong and masculine, the other gentle and feminine. Together they represent the fullness of God's love: both strength and tenderness, justice and mercy, power and compassion.
+
+The son comes home to be a servant. The father makes him a son. That's grace.
 
 **The Woman Caught in Adultery: No Condemnation (John 8:1-11)**
 

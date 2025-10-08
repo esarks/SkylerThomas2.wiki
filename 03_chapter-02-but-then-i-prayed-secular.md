@@ -1,10 +1,10 @@
 ---
 wp_post_id: 2150
-last_updated: 2025-10-06 16:35:47
+last_updated: 2025-10-08 00:58:53
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 2)
-*Last updated: 2025-10-06 16:35:47*
+*Last updated: 2025-10-08 00:58:53*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
@@ -225,6 +225,12 @@ Prayer isn't about eloquence. It's about honesty. And life itself translates our
 
 ---
 
+## Stories of Prayer
+
+[Note: Biblical/historical stories of prayer to be added]
+
+---
+
 ## The Wayfarer Moment
 
 **Prayer isn't about having the right words. It's about bringing our real selves—broken, desperate, honest—to whatever we call Real.**
@@ -326,6 +332,12 @@ And discovering that vulnerability isn't weakness—it's the doorway to connecti
 
 ---
 
+## Lyrics: But Then I Prayed
+
+[Note: Song lyrics to be added]
+
+---
+
 ## Reflections for the Road
 
 **Questions for the Journey:**
@@ -357,6 +369,12 @@ And let it flow. Uncensored. Unedited. Unpolished.
 When you're done, don't read it back. Don't judge it. Just offer it: "This is my prayer. It's real. It's messy. But it's mine."
 
 That's the conversation that's been waiting.
+
+---
+
+## Practice: Simple Prayer
+
+[Note: Prayer practice to be added]
 
 ---
 

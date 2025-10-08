@@ -1,4 +1,10 @@
+---
+wp_post_id: 2198
+last_updated: 2025-10-08 00:58:56
+---
+
 # Out of the Swamp: How I found TRUTH (Chapter 5)
+*Last updated: 2025-10-08 00:58:56*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
@@ -7,8 +13,6 @@
 *(Right-click to open in new tab)*
 
 ---
-
-**Before we go further, let me ask you something.**
 
 Have you ever stood at a threshold between your old life and something new? Not knowing if you're ready. Not sure you're worthy. Covered in the evidence of where you've been, wondering if you're clean enough to step forward?
 
@@ -21,6 +25,146 @@ I know that might sound strange. Or too good to be true. Or like spiritual talk 
 But stay with me. Because this chapter is about the moment when everything you've been carrying—the shame, the failure, the mud from the swamp—meets something that can actually wash it away.
 
 Can you be open to that possibility? Even if you don't fully believe it yet?
+
+---
+
+**A Prayer of Invitation**
+
+You've walked through four chapters. You've named the swamp. You've cried out for help. You've been confronted with the need to decide. You've learned that something has to die.
+
+And now you're here. At the water's edge.
+
+Maybe this is the moment. The moment when you stop spinning in circles and start walking straight. When you stop analyzing and start trusting. When you make the decision to let God in—not just to your thoughts, but to your soul.
+
+If you're ready—even if you're scared, even if you're uncertain—you can pray this prayer right now. Out loud or in your heart. Perfectly worded or stumbling through. It doesn't matter. What matters is that you mean it.
+
+*"God, I need You. I can't do this on my own anymore. I've tried, and I'm exhausted. I'm stuck in this swamp, and I don't know the way out.*
+*I believe You're real—or at least, I want to believe. Help me with my unbelief.*
+*I'm sorry for the ways I've pushed You away, for trying to run my own life, for making a mess of things. I know I can't fix this by myself.*
+*Jesus, I believe You came for people like me—broken, messy, stuck. I believe You died so I could be forgiven and live a new life. I accept that gift. I receive Your grace.*
+*Come into my life. Come into my soul. Fill me with Your Spirit. Teach me to hear Your voice. Lead me out of this swamp and into the life You have for me.*
+*I'm willing to follow, even when I don't understand. I'm willing to trust, even when I'm afraid. I'm choosing You—today, right now.*
+*Thank You for not giving up on me. Thank You for meeting me here, in the mess. I'm Yours. Amen."*
+
+---
+
+If you prayed that prayer—even tentatively, even with doubts still swirling—something real just happened. Not because the words were magic. But because God was listening. And when you opened the door, He stepped in.
+
+You might not feel different right away. You might still feel stuck, still feel afraid. That's okay. This is the beginning, not the end. The decision has been made. Now comes the journey.
+
+This chapter is about what happens when you step into the water. When you let grace wash over you. When you discover that the water doesn't recoil from your mud—it cleanses it.
+
+Keep reading. You're about to get wet.
+
+---
+
+## What Is Grace? (And Why Do You Need It?)
+
+We've been using this word a lot. Grace. It sounds religious, doesn't it? Like something that belongs in stained-glass windows and hymns. Something abstract. Theological. Distant.
+
+But grace isn't religious. Grace is real.
+
+Let me tell you what grace actually is—not in church language, but in human language. In the language of the swamp and the water's edge.
+
+**Grace is the gift you can't earn.**
+
+Everything in our world operates on exchange. You work, you get paid. You perform, you get approval. You achieve, you get status. You give, you expect something back. That's the economy we know. The one we live in every day.
+
+Grace breaks that economy completely. That's why I say "Grace is scandalous."
+
+Grace says: "I'm giving you something you didn't earn, don't deserve, and can never pay back. And I'm giving it freely, fully, without strings attached."
+
+It's the water at the edge of the swamp that doesn't ask, "Are you worthy?" It just invites: "Come and drink."
+
+**Grace is love without conditions.**
+
+Maybe you've spent your whole life trying to earn love. Be good enough. Smart enough. Successful enough. Attractive enough. Useful enough. And when you fall short—when you mess up, fail, disappoint—you brace yourself for rejection.
+
+Grace doesn't work that way.
+
+Grace looks at you covered in swamp mud—the worst of what you've done, the deepest shame you carry, the ugliest parts you try to hide—and says, "I love you. Right now. Exactly as you are. Not because of what you've done, but because of who you are. You're mine. And nothing you do can change that."
+
+It's not tolerance. It's not "I'll put up with you." It's not "I love you despite your flaws."
+
+It's "I love you. Period. Full stop. The mess doesn't change it. The failure doesn't diminish it. The distance you've run doesn't decrease it."
+
+**Grace is power that transforms, not just accepts.**
+
+Here's what makes grace different from just acceptance or tolerance: Grace doesn't leave you in the swamp. It doesn't just say, "You're okay as you are, so stay there."
+
+Grace says, "Come as you are—and I'll make you new."
+
+The water doesn't require you to be clean before you step in. But it also doesn't leave you dirty once you're in it. It washes. It cleanses. It transforms.
+
+It sounds like a cliche, but it's true: Grace meets you exactly where you are. But it loves you too much to leave you there.
+
+**Grace is the only thing powerful enough to break the cycle.**
+
+You've been trying to fix yourself for how long now? To be better. To break the patterns. To stop the destructive behaviors. To heal the wounds. To fill the void.
+
+And how's that working?
+
+Here's the truth you already know: You can't save yourself. You can't self-help your way out of the swamp. You can't positive-think your way to wholeness. You can't earn your way to peace.
+
+The harder you try to clean yourself up, the more exhausted you become. The more you strive to be worthy, the more you realize you're not. The more you perform, the more hollow it feels.
+
+Grace breaks that cycle.
+
+It says: "Stop trying. Start receiving. You can't fix this. But I can. Let Me."
+
+**Why do you need grace?**
+
+Because you're human. And being human means:
+
+- **You're broken.** Not "a little flawed." Actually broken. Your best efforts produce mixed results. Your purest motives are tangled with selfishness. Your greatest strengths have shadow sides. You hurt people you love. You betray your own values. You make messes you can't clean up.
+
+- **You're thirsty.** There's a deep thirst in you that nothing in this world can satisfy. Not success. Not relationships. Not pleasure. Not achievement. Not even love from other people. You've tried to fill it, and everything you pour in leaks out. You need living water—water that becomes a spring within you, never running dry.
+
+- **You're stuck.** The swamp has you. The patterns repeat. The wounds won't heal. The shame won't lift. The void won't fill. You know you need to change, but you can't seem to do it. Knowledge isn't enough. Willpower isn't enough. Trying harder isn't enough.
+
+- **You're exhausted.** The performance is killing you. The pretending is draining you. The striving is crushing you. You're tired of holding it all together. Tired of the mask. Tired of the hustle. You need rest—real rest—the kind that goes soul-deep.
+
+Grace is for the broken, the thirsty, the stuck, the exhausted.
+
+Grace is for you.
+
+**What does grace do?**
+
+Grace does what you cannot do for yourself:
+
+- **Grace forgives.** Not "overlooks." Not "pretends it didn't happen." Actually forgives. Takes the weight of your past—all of it—and says, "This doesn't define you anymore. You're free."
+
+- **Grace heals.** Not just the surface wounds. The deep ones. The ones you've been carrying since childhood. The ones you've been medicating with addiction, work, relationships, or numbness. Grace goes all the way down to the roots.
+
+- **Grace transforms.** Not through sheer willpower, but through the power of being truly loved. When you know—really know—that you're loved without conditions, you start to change from the inside out. Not because you have to, but because you're becoming who you were always meant to be.
+
+- **Grace sustains.** It's not a one-time event. It's a river that keeps flowing. A spring that never runs dry. Grace doesn't just get you out of the swamp—it keeps you by the water. It becomes the source you return to every single day.
+
+**The scandal of grace**
+
+Here's what makes grace so hard to accept: It's too good to be true.
+
+Everything in you wants to add conditions: "But I have to do something, right? I have to earn it somehow. I have to be good enough first."
+
+No. That's not grace. That's exchange. That's performance.
+
+Grace says: "Come. Drink. Be washed. Be healed. Be made new. Bring nothing but your thirst and your mess. That's enough."
+
+The scandal of grace is that it's free. Completely free. You can't earn it, buy it, or deserve it. You can only receive it.
+
+And that's terrifying. Because if you can't earn it, you can't control it. You have to trust the One offering it.
+
+**Grace is not a thing. It's a Person.**
+
+Here's the deepest truth: Grace isn't just a concept or a force. Grace is the character of God. It's who He is.
+
+God doesn't just give grace. He is grace.
+
+When you encounter grace, you're encountering God. When you receive grace, you're receiving Him. When you're washed by grace, you're being held by Love itself.
+
+That's why the water is called "living water." It's not just H₂O. It's the presence of God flowing into your life, into your soul, into your deepest places.
+
+And that's why you need it. Not just to feel better. Not just to be a better person. But to know—truly know—that you're loved, you're forgiven, you're whole, you're home.
 
 ---
 
@@ -48,15 +192,13 @@ The writing that follows came from my time at this threshold. When I'd made the 
 
 You don't clean up to receive grace. Grace is what cleans you up.
 
-*Take a breath.*
-
 You kneel at the water's edge, hands trembling. The bank is soft under your knees. You lean forward, cupping your hands together, and dip them into the water.
 
-It's shockingly cold. So cold it almost hurts. But also... alive. You can feel the current trying to pull your hands downstream. You can feel the movement, the energy, the power.
+It's shockingly cool. But also... alive. You can feel the current trying to pull your hands downstream. You can feel the movement, the energy, the power.
 
 You lift your cupped hands to your lips and drink.
 
-The water is cold and sweet and everything you didn't know you needed. It tastes like snow-melt and stone and something you can only call purity. It washes away the bitter taste of the swamp, the metallic tang of fear, the sour residue of shame.
+The water is cool and sweet and everything you didn't know you needed. It tastes like snow-melt and stone and something you can only call purity. It washes away the bitter taste of the swamp, the metallic tang of fear, the sour residue of shame.
 
 You drink again. And again. Greedy for it now. Desperate for it.
 
@@ -152,7 +294,7 @@ And He doesn't condemn. Doesn't lecture. Doesn't reject.
 
 He just... sees her.
 
-*Pause and consider: What would it feel like to be truly seen—completely known—and not condemned?*
+*What would it feel like to be truly seen—completely known—and not condemned?*
 
 And being truly seen—without condemnation, without rejection, with nothing but love—changes everything.
 
@@ -234,7 +376,7 @@ A.W. Tozer understood this desperate thirst:
 
 We come to the water when we finally admit we can't save ourselves. When we stop planning what we can do and start receiving what only God can do.
 
-For years, I ran. I was in ministry, leading worship, teaching, doing all the "God things"—and running. Because I was terrified He'd get too close and see the real me. The mess. The doubt. The darkness. The anger. The parts that didn't fit the image.
+For years, I ran. I was in involved, teaching, doing all the "right things"—and running. Because I was terrified He'd get too close and see the real me. The mess. The doubt. The darkness. The anger. The parts that didn't fit the image.
 
 The swamp was awful, but at least I could hide there. At least the mud covered me. At least I could blend into the murk and no one—not even God—could see clearly.
 
@@ -248,39 +390,95 @@ And He didn't. He doesn't. He never does.
 
 **4. Baptism: Death to Old, Birth to New**
 
-Baptism is the ritual of the water's edge. It's the physical enactment of what happens spiritually when we come to what's Real. Going under—death, burial of the old self. Coming up—resurrection, new life, new creation.
+Maybe you've never thought much about baptism. Maybe it seems like a religious ritual that doesn't apply to you. Or maybe you were baptized as an infant and wonder if it "counts."
 
-Paul makes this explicit in Romans 6:
+Let me tell you what baptism actually is—and why it matters.
+
+**Baptism is an act of obedience.**
+
+When you come to faith—when you pray that prayer at the water's edge and invite God into your soul—baptism is the next step. It's the public declaration of what's happened privately. It's you saying, "I'm done hiding. I'm all in."
+
+Even Jesus was baptized. Think about that. Jesus—who had no sin, no swamp, no shame—submitted to baptism. Why? Because it was the Father's will. Because obedience matters. Because the ritual carries meaning deeper than we fully understand.
+
+When John the Baptist tried to stop Him, saying, "I need to be baptized by you, and you're coming to me?" Jesus replied:
+
+> "Let it be so now; it is proper for us to do this to fulfill all righteousness."
+>
+> — Matthew 3:15 (The Message, adapted)
+
+If Jesus—perfect, sinless Jesus—chose baptism as an act of obedience, how much more do we need it?
+
+**What Scripture says about baptism:**
+
+Baptism isn't optional. It's not a suggestion for "super Christians" or something you do if you feel like it. It's a command.
+
+After His resurrection, Jesus gave this instruction to His followers:
+
+> "Go out and train everyone you meet, far and near, in this way of life, marking them by baptism in the threefold name: Father, Son, and Holy Spirit."
+>
+> — Matthew 28:19 (The Message)
+
+And on the day of Pentecost, when people asked Peter, "What should we do?" his answer was clear:
+
+> "Change your life. Turn to God and be baptized, each of you, in the name of Jesus Christ, so your sins are forgiven. Receive the gift of the Holy Spirit."
+>
+> — Acts 2:38 (The Message)
+
+Baptism is tied to repentance, forgiveness, and the gift of the Holy Spirit. It's not just a symbol—it's a spiritual transaction. A marker. A threshold.
+
+**What baptism represents:**
+
+Baptism is the ritual of the water's edge. It's the physical enactment of what happens spiritually when we come to God.
+
+**Going under the water:** Death. Burial of the old self. The swamp-covered, broken, false version of you dies. You're submerged—just like being buried in a tomb. The old you is gone.
+
+**Coming up out of the water:** Resurrection. New life. New creation. You emerge clean, forgiven, made new. The mud is washed away. You're breathing fresh air. You're alive in a way you've never been before.
+
+This isn't just metaphor. Paul says it's mystically, spiritually real:
 
 > "We were therefore buried with him through baptism into death in order that, just as Christ was raised from the dead through the glory of the Father, we too may live a new life. For if we have been united with him in a death like his, we will certainly also be united with him in a resurrection like his."
 >
 > — Romans 6:4-5 (The Message)
 
-Baptism is not a work that saves you. Salvation is by grace through faith, not by any ritual or religious act we perform. Baptism is not magic—it doesn't automatically change you the moment you go under the water. And baptism is not a performance, a way to prove to others that you're good enough or spiritual enough.
+When you go under the water, you're united with Christ in His death. When you come up, you're united with Him in His resurrection. Your story becomes part of His story. Your death and resurrection echo His.
 
-Baptism is a sign. A statement. A declaration.
+**Why baptism is important:**
 
-**It's a death**—to the old self, the false self, the self that was separated from truth and trying to save itself through performance and pretense.
+1. **It's obedience.** Jesus commanded it. If you love Him, you obey Him. It's that simple.
 
-**It's a statement of faith**—"I believe transformation is real, and I'm united with that reality in death and resurrection."
+2. **It's public declaration.** Baptism isn't private. It's you standing in front of witnesses—family, friends, your church community—and saying, "I belong to Jesus now. The old me is dead. This is who I am."
 
-**It's a public declaration**—"I'm not hiding anymore. I'm claiming my identity as someone loved, someone being made new."
+3. **It's spiritual marker.** Something happens in baptism that we don't fully understand. It's not magic, but it's more than symbol. It's a covenant moment. A line in the sand. A before-and-after.
 
-**It's a new identity**—"I am being transformed; wholeness is in me. My old identity—defined by shame, failure, and performance—is gone. My new identity is beloved."
+4. **It's identification with Christ.** When you're baptized, you're saying, "I'm His. His death is my death. His resurrection is my life. His story is my story."
 
-Even if you were baptized years ago—maybe as a child, maybe as a new believer, maybe in a season when you only partly understood what it meant—this chapter invites you to remember. To re-enter that moment. To live into what it means.
+5. **It's initiation into the community.** Baptism isn't a solo act. It's your entrance into the body of believers. You're joining something bigger than yourself—a family, a movement, a people who belong to God.
 
-You died. You were buried. You were raised. You're alive in something new.
+**Have you considered baptism?**
 
-That's not just past tense. That's present reality.
+If you prayed that prayer earlier in this chapter—if you invited God into your soul—then baptism is your next step.
 
-Every morning, you can wake up and remember: The old me is dead. The new me is alive. I don't have to earn my identity. I don't have to prove my worth. I don't have to perform for love. I'm already loved. Already accepted. Already made new.
+Not because you have to earn anything. Not because God's love is conditional on it. But because obedience flows from love. Because public declaration solidifies private decision. Because there's something powerful about going under the water and coming up new.
 
-Dietrich Bonhoeffer speaks to this profound reality:
+Maybe you're thinking, "I was baptized as a baby. Does that count?"
 
-> "Baptism is not an offer which man makes to God, but an offer which God makes to man. At the same time, it is not merely God's offer: it is also God's commandment... Baptism is the gift of Christ himself to his own."
->
-> — Dietrich Bonhoeffer, *The Cost of Discipleship*
+Infant baptism is a beautiful expression of a family's faith and dedication of a child to God. But believer's baptism—baptism after you've personally chosen to follow Jesus—is different. It's your decision. Your obedience. Your public declaration.
+
+Many people who were baptized as infants choose to be baptized again as adults when they come to personal faith. Not because the first baptism was wrong, but because this one is theirs.
+
+Or maybe you're thinking, "I've been a Christian for years but never got baptized."
+
+It's not too late. Baptism isn't just for new believers. It's for anyone who's said yes to Jesus and wants to publicly declare it.
+
+Talk to a pastor. Find a church community. Schedule your baptism. Step into the water.
+
+Because here's the thing: standing at the water's edge forever isn't the goal. The goal is to step in. To go under. To come up new.
+
+That's what baptism is. That's why it matters.
+
+And if you've already been baptized as a believer, remember your baptism. Remember what happened in that water. Remember the old you that died and the new you that rose. Remember the covenant you made. The identity you claimed. The life you said yes to.
+
+Baptism isn't the end of the journey. It's the beginning. But it's a beginning that changes everything.
 
 Baptism isn't only about our pledge to God—it's also about God's pledge to us. The water's edge is where we receive what Love offers, not where we prove we're worthy to receive it. What we give is ourselves, just as we are.
 
@@ -432,6 +630,9 @@ But you know what they say: The only problem with running is that everywhere you
 
 The next morning I woke up, and I was there. Still carrying the mess I'd created back home. I decided it was time to do some work on my life. Which meant—for me—going somewhere to think, to pray, to meditate.
 
+<img src="https://www.skylerthomas.com/wp-content/uploads/2015/05/HefnerBridge-v20140412d-Blue-Sky_tonemapped.jpg" alt="Lake Hefner boat ramp" />
+*Oklahoma City, Lake Hefner; "Living Waters Edge" Copyright © 2014 by SkylerThomas*
+
 The conditions in Oklahoma at the time were very dry. I found myself at Lake Hefner in North Oklahoma City, sitting at the end of a boat ramp. It seemed like a good place to connect with God and figure out what brought me to this point.
 
 Figuratively, it looked like my life: the end of the road.
@@ -578,6 +779,57 @@ This writing became my permission slip. Permission to admit I wanted a miracle. 
 The song came later, as these raw confessions transformed into declaration. The writing asks questions: Have you ever wanted a miracle? Have you ever seen one? The song answers: Come to the living water's edge. The miracle is available. The Savior is revealing His love. You can be made whole.
 
 The writing is the struggle. The song is the breakthrough.
+
+---
+
+## Lyrics: Living Water's Edge
+
+**(Verse 1)**
+
+Have you longed for a miracle, felt unworthy to believe?
+Burdened down by guilt and shame, no hope to be relieved.
+In the darkness, you have wondered, "Can I ever be made whole?"
+Jesus stands with arms wide open, He's the Savior of your soul.
+
+**(Verse 2)**
+
+Have you seen a heart surrendered, healed by mercy's gentle hand?
+Felt the joy of restoration, love you cannot understand?
+Bring your pain and all your burdens; leave them at the cross tonight.
+Let His power make you righteous, shining pure in holy light.
+
+**(Chorus)**
+
+Have you seen a miracle, felt His love that sets you free?
+It's a gift beyond all measure, full of grace and majesty.
+Come and drink the living water, let it wash your fear away.
+Jesus breaks the chains that bind you; He's your miracle today.
+
+**(Verse 3)**
+
+Have you felt the weight of sorrow, like a chain you cannot break?
+Every step feels weak and heavy, every move a deep mistake.
+Jesus sees your every struggle, and He whispers, "You are Mine."
+Through His grace, the chains will shatter; you will rise in love divine.
+
+**(Bridge)**
+
+Lift your hands and call upon Him; He will meet you where you stand.
+Every tear and cry of sorrow, He will hold within His hand.
+Feel the freedom in His presence, leave your past and walk His way.
+Jesus loves you and redeems you; He's your miracle today.
+
+**(Chorus)**
+
+Have you seen a miracle, felt His love that sets you free?
+It's a gift beyond all measure, full of grace and majesty.
+Come and drink the living water, let it wash your fear away.
+Jesus breaks the chains that bind you; He's your miracle today.
+
+**(Outro)**
+
+He's your miracle today,
+Jesus is your miracle today.
 
 ---
 

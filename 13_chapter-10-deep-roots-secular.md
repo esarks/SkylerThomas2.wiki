@@ -1,33 +1,57 @@
+---
+wp_post_id: 2317
+last_updated: 2025-10-08 02:11:36
+---
+
+# Out of the Swamp: How I found TRUTH (Chapter 10)
+
+*Last updated: 2025-10-08 02:11:36*
+
+### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 10: Deep Roots, Strong Growth
-**Based on:** "I Will Trust You Lord" (Devotional and Song)
 
-**Opening Scene (2-3 pages):**
-
-It's late July, and the heat wave has been relentless. Three weeks without rain. Your neighbor's lawn is brown and crispy. The flowers in the planters along Main Street are wilting, despite the city's best efforts to keep them watered.
-
-But there's one tree in your yard—an old oak that's been there longer than your house—and it's still green. Lush, even. While everything else withers, this tree stands tall, leaves full and vibrant, like it doesn't even notice the drought.
-
-You mention it to a friend who happens to be a landscaper. "How is that tree still green? Everything else is dying."
-
-He smiles. "Roots. That tree's been there fifty, maybe sixty years. Its roots go down twenty, thirty feet. It's not depending on surface water anymore. It's tapped into something deeper."
-
-You stand there looking at that tree, and something clicks.
-
-This is what you've been missing.
-
-You've learned rhythm. You've discovered the unforced way of living. You're not in crisis mode anymore. But you're also aware—painfully aware—that when stress comes, when pressure mounts, when circumstances get hard, you still revert to old patterns.
-
-You still react defensively when criticized. You still withdraw when hurt. You still carry bitterness longer than you should. You still struggle with pride, with comparison, with the need to prove yourself.
-
-The rhythms are good. But they're not enough. Because rhythms without roots become rote. Practices without depth become performance.
-
-You need more than sustainable patterns. You need deep foundations. The kind that reach down to streams of living water and anchor you when everything else shakes.
-
-You're learning that transformation isn't just about what you do. It's about who you're becoming. And becoming takes time. It happens underground, unseen, in the slow work of roots going deep.
+[I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
+*(Right-click to open in new tab)*
 
 ---
 
-**The Geography of Deep Roots (2 pages):**
+**An Invitation to Go Deeper**
+
+You've discovered rhythm. You've learned the unforced way of living. You're not in crisis mode anymore, not frantically trying to maintain impossible intensity.
+
+But now I need to ask you something uncomfortable:
+
+**When stress comes, when pressure mounts, when circumstances get hard—do you still revert to old patterns?**
+
+Be honest. Do you still react defensively when criticized? Still withdraw when hurt? Still carry bitterness longer than you should? Still struggle with pride, with comparison, with the need to prove yourself?
+
+Here's what I've discovered: **Rhythms are good. But rhythms without roots become rote. Practices without depth become performance.**
+
+You need more than sustainable patterns. You need deep foundations. The kind that reach down to streams of living water and anchor you when everything else shakes.
+
+This chapter is about what happens underground. The hidden work. The slow transformation that no one sees but everyone eventually experiences.
+
+It's about discovering that you're not just learning new habits—you're becoming a new person. And becoming takes time. It happens in the dark, unseen, in the patient work of roots going deep.
+
+*Think of a tree during drought. Surface plants die—they had no depth, no reserves, nothing to draw from when conditions got hard. But the deeply rooted? They stay green. Not because they're stronger or trying harder. Because their roots have gone deep enough to reach water others can't access.*
+
+That's what this chapter is about. Not what you look like on the surface. But what's happening underground.
+
+Deep roots require putting to death what doesn't belong: pride, reactivity, isolation, bitterness. And cultivating what does: humility, responsiveness, connection, forgiveness.
+
+None of this is impressive. None of this gets applause. None of this makes for a dramatic testimony.
+
+But it's everything. Because roots determine what happens above ground.
+
+So before you continue, pause. Consider:
+
+*Can you say, even with hesitation: "God, I don't just want to look different. I want to BE different. Do the deep work in me—the underground work, the unseen work. Send my roots down deep until I'm anchored in You, not in circumstances."*
+
+That's the prayer that opens transformation.
+
+Because what comes next isn't about impressive growth. It's about sustainable depth.
+
+---
 
 Here's the hard truth about roots: you can't see them. You can't measure them. You can't Instagram them.
 
@@ -58,7 +82,7 @@ The question is "What's happening underground?"
 
 ---
 
-**Key Themes (3-4 pages):**
+## Key Themes
 
 **1. The Work of Putting to Death**
 
@@ -79,6 +103,9 @@ Humility is the antidote. Not self-hatred. But what Paul calls "considering othe
 Reactivity is living from your False Self—the wounded, defended, self-protective version of you.
 
 Deep roots grow when you learn to respond from your True Self—the beloved, secure, grounded-in-God version of you.
+
+> "Between stimulus and response there is a space. In that space is our power to choose our response. In our response lies our growth and our freedom."
+> — Viktor Frankl, *Man's Search for Meaning*
 
 I've been working on this for years, and I still fail regularly. Someone questions my decision, and I immediately get defensive. Someone misunderstands my motives, and I rush to explain. Someone hurts me, and I want to hurt back.
 
@@ -103,6 +130,9 @@ I've carried bitterness. Rehearsed conversations with people who hurt me. Kept s
 Forgiveness is the answer. Not because what happened was okay. But because holding onto it gives it power over you.
 
 You release it so your roots can grow deep into grace rather than staying tangled in grievance.
+
+> "To forgive is to set a prisoner free and discover that the prisoner was you."
+> — Lewis B. Smedes, *Forgive and Forget*
 
 **2. The Work of Cultivating What Belongs**
 
@@ -172,9 +202,12 @@ This is the long obedience in the same direction. This is the slow work of becom
 
 And it's worth it. Because when the drought comes—and it will come—deep roots mean the difference between withering and thriving.
 
+> "A Christian is never in a state of completion but always in the process of becoming."
+> — Martin Luther, *Lectures on Romans*
+
 ---
 
-**Biblical Parallels (2-3 pages):**
+## Stories of Roots and Growth
 
 **The Parable of the Sower (Matthew 13:1-23)**
 
@@ -232,7 +265,7 @@ When you're deeply rooted in God, you don't become fruitless in hard seasons. Th
 
 ---
 
-**Theological Anchor (2 pages):**
+## The Core Scripture Truth
 
 **John 15:5-8** - "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing. If you do not remain in me, you are like a branch that is thrown away and withers... This is to my Father's glory, that you bear much fruit, showing yourselves to be my disciples."
 
@@ -268,7 +301,7 @@ Deep roots make abiding possible. And abiding makes fruit inevitable.
 
 ---
 
-**The Wayfarer Moment (1-2 pages):**
+## The Wayfarer Moment
 
 **Learning to trust the hidden work.**
 
@@ -310,9 +343,69 @@ This is the invitation: trust the hidden work. Keep showing up. Keep practicing 
 
 ---
 
-**Song Integration (2-3 pages):**
+## Psalm 1 (The Message)
 
-**Song: "I Will Trust You Lord"**
+> How well God must like you—
+>     you don't hang out at Sin Saloon,
+>     you don't slink along Dead-End Road,
+>     you don't go to Smart-Mouth College.
+>
+> Instead you thrill to God's Word,
+>     you chew on Scripture day and night.
+> You're a tree replanted in Eden,
+>     bearing fresh fruit every month,
+> Never dropping a leaf,
+>     always in blossom.
+>
+> You're not at all like the wicked,
+>     who are mere windblown dust—
+> Without defense in court,
+>     unfit company for innocent people.
+>
+> God charts the road you take.
+>     The road they take leads to nowhere.
+
+---
+
+## Song Integration
+
+This song emerged during a season when I was learning that transformation happens underground before it's visible above the surface.
+
+I'd been practicing the rhythms for months. Showing up to prayer even when I didn't feel like it. Reading Scripture even when it felt dry. Staying connected to community even when I wanted to withdraw.
+
+But I couldn't see results. I still struggled with the same issues. Still reacted defensively. Still battled pride. Still felt the pull of isolation.
+
+I was discouraged, wondering: *Is any of this working? Am I actually growing? Or am I just going through the motions?*
+
+Then I read Psalm 1. And Jeremiah 17. And something clicked.
+
+The tree planted by streams of water doesn't produce fruit immediately. First, roots go down. Deep. Searching for water. Anchoring in soil. Building the underground foundation that will support everything above ground.
+
+The fruit comes later. In season. When roots are ready.
+
+I was expecting visible growth—immediate fruit, dramatic change, measurable progress. But God was doing underground work. Sending my roots deeper. Teaching me to draw from living water instead of surface emotions.
+
+Psalm 1 became my anchor. The image of a tree "replanted in Eden, bearing fresh fruit every month, never dropping a leaf, always in blossom"—that's not describing constant productivity. It's describing sustainable fruitfulness rooted in something deeper than circumstances.
+
+The tree thrives not because it tries harder but because it's connected to a source of life that never runs dry.
+
+That's when "I Will Trust You Lord" was born. The song is a declaration: even when I can't see growth, even when the work feels invisible, even when drought comes—my roots are going deep. I'm planted by streams of living water. And I will trust the hidden work.
+
+The chorus captures the promise: "Like a tree beside the river, I will stand so tall. Through the fire, through the season, You're my all in all."
+
+Not standing because I'm strong. Standing because I'm rooted. Not thriving because conditions are perfect. Thriving because I'm drawing from a source deeper than circumstances.
+
+The bridge confronts the fears: "No fear in the drought... No doubt in the storm... Your love is my anchor... I'll trust You, Lord."
+
+This isn't denial. It's confidence. Rooted confidence that says: I can face drought because my roots go deeper than surface water. I can weather storms because I'm anchored in something immovable.
+
+When I sing this now, it reminds me: the work happening underground is just as real—maybe more real—than the work visible above ground. And if I'll trust the process, keep showing up, keep putting roots down deep, the fruit will come.
+
+In season. When roots are ready.
+
+---
+
+## Lyrics: I Will Trust You Lord
 
 **[Verse 1]**
 I will trust You, Lord, my shelter, my song
@@ -370,37 +463,9 @@ By Your love, I stand so strong
 Deeply rooted, always faithful
 In Your hands, I belong
 
-*Copyright © 2025 by SkylerThomas*
-
 ---
 
-**The Story Behind the Song:**
-
-I wrote this song during a season when I felt invisible. Not in crisis. Not in the swamp. Just... quietly growing. And wondering if anything was actually changing.
-
-I'd been practicing the rhythms for months. Showing up to prayer even when I didn't feel like it. Reading Scripture even when it felt dry. Staying connected to community even when I wanted to withdraw.
-
-But I couldn't see results. I still struggled with the same issues. Still reacted defensively. Still battled pride. Still felt the pull of isolation.
-
-And I was discouraged. Wondering: Is any of this working? Am I actually growing? Or am I just going through the motions?
-
-Then I read Psalm 1. And Jeremiah 17. And something clicked.
-
-The tree doesn't look dramatically different day to day. But its roots are going deeper. And when drought comes, it doesn't wither. Because the roots have reached water others can't access.
-
-That's when I understood: God wasn't concerned with my visible progress. He was doing the hidden work. Growing roots.
-
-The song poured out as a declaration of trust. Not "I feel strong." But "I will trust You, Lord." Not "I've arrived." But "My roots grow strong."
-
-It became my anthem for the invisible seasons. The times when I couldn't see growth but had to trust it was happening. When I had to believe that deep roots were forming even though I couldn't measure them.
-
-And looking back now, years later, I can see it. The roots did go deep. The storms came. And I didn't wither.
-
-Not because I'm strong. Because the roots reached living water.
-
----
-
-**Reflections for the Road (1-2 pages):**
+## Reflections for the Road
 
 **Questions for the Journey:**
 - What needs to die so roots can go deep? Where is pride keeping you shallow? Where is reactivity preventing growth? Where is isolation cutting you off? Where is bitterness poisoning the soil?
@@ -408,7 +473,7 @@ Not because I'm strong. Because the roots reached living water.
 - Where are you trying to manufacture fruit instead of remaining in the vine? Are you striving to be more loving? Trying harder to be joyful? White-knuckling your way to peace?
 - What does "fruit in season" mean for you right now? Not every season is fruitful. Some are for growth. Some for pruning. Some for rest. What season are you in?
 
-**Practice: Cultivating Deep Roots**
+## Practice: Cultivating Deep Roots
 
 Here's a simple framework for sending roots deep through spiritual disciplines:
 
@@ -429,7 +494,7 @@ Trees don't grow in isolation. Their roots intertwine with other roots. You need
 
 ---
 
-**Closing Image:**
+## Closing Image
 
 You're standing at the base of an ancient tree. Massive. Towering. Its canopy spreads wide, providing shade for acres.
 
@@ -464,5 +529,3 @@ Because your roots—hidden, deep, sustained by streams of living water—will h
 Like a tree planted by streams of water. Leaves green. Fruit in season. Soul strong.
 
 Deeply rooted in the love of God.
-
-**Length:** 14-16 pages

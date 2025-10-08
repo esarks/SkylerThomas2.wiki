@@ -1,10 +1,10 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-06 16:35:44
+last_updated: 2025-10-08 00:58:53
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 1)
-*Last updated: 2025-10-06 16:35:44*
+*Last updated: 2025-10-08 00:58:53*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -428,7 +428,7 @@ Brown's research confirms what scripture has been saying for millennia: vulnerab
 
 ---
 
-## Song Lyrics: "I Will Rise"
+## Lyrics: I Will Rise
 
 **[Verse 1]**
 I built these walls, I learned to fight,

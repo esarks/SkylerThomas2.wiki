@@ -1,28 +1,49 @@
+---
+wp_post_id: 2296
+last_updated: 2025-10-08 00:58:58
+---
+
 # Out of the Swamp: How I found TRUTH (Chapter 8)
+
+*Last updated: 2025-10-08 00:58:58*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
 
-[Great Is Your Faithfulness](https://www.skylerthomas.com/wp-content/uploads/2025/01/Great-is-Your-Faithfulness.mp3)
+[Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 *(Right-click to open in new tab)*
 
 ---
 
-**Here's the hard truth nobody tells you upfront:**
+**An Invitation to Go Deeper**
 
-Getting clean isn't the same as getting healed.
+You've journeyed through seven chapters now. You've named the swamp, cried out, decided, died to the old, stepped into living water, found shelter in grace, and received what you don't deserve.
 
-You can wash off the surface mud. You can look better. Smell better. Function better.
+You've been washed. The surface mud is gone. You look better. Smell better. Function better.
 
-But underneath? That's where the real work lives.
+But now I need to ask you something uncomfortable:
 
-This chapter is about what happens when you realize that grace doesn't just want to clean you up—it wants to dig deep and heal you from the inside out.
+**Are you willing to let grace go deeper than the surface?**
 
-And that terrifies you. Because digging means opening wounds you've spent years protecting. It means feeling pain you've been numbing. It means facing truths you've been avoiding.
+Because here's what I've learned: Getting clean isn't the same as getting healed.
 
-But here's what I learned: You can't heal what you won't feel. And you can't feel what you keep buried.
+It's like the sign in the doctor's office: "Do you want to be right, or do you want to be well?"
 
-If you're ready to go deeper—really deeper—keep reading.
+You can wash off the mud and still carry the wounds underneath. You can look healed on the outside while the infection still festers inside. You can function well while the scar tissue hides the pain you've never actually dealt with.
+
+Grace doesn't just want to clean you up. Grace wants to heal you from the inside out. And that requires digging—opening wounds you've spent years protecting, feeling pain you've been numbing, facing truths you've been avoiding.
+
+**Here's the hard truth nobody tells you upfront: You can't heal what you won't feel. And you can't feel what you keep buried.**
+
+This chapter is about excavation. About going beneath the surface to the deep places where real transformation happens.
+
+And I'm not going to lie to you—it's terrifying. It's going to hurt. You're going to want to stop halfway through and just settle for looking clean on the outside.
+
+But if you're willing—if you can say, even with fear, "God, I don't want to just look healed, I want to BE healed. Dig as deep as You need to"—then what comes next will transform you from the inside out.
+
+**Are you ready to go deeper? To let grace excavate not just your behavior but your heart? To dig through the scar tissue until you hit bedrock truth?**
+
+If yes, take a breath and keep reading.
 
 This is where transformation stops being surface-level and starts becoming soul-level.
 
@@ -37,8 +58,6 @@ But underneath? That's where the real work begins.
 Underneath the surface are the wounds you've carried for years. The scar tissue that formed over the original pain. The coping mechanisms you developed to survive. The defense strategies that became so automatic you forgot you were using them. The ways of numbing, avoiding, performing, pretending that protected you from feeling the full weight of what happened.
 
 The surface dirt washes away easily. The scar tissue? That requires excavation.
-
-*Take a breath.*
 
 This chapter is about the moment you realize: if you want real healing—not just cleaning, but healing—you're going to have to go deeper.
 
@@ -162,7 +181,7 @@ Underneath the wounds are the false beliefs. The conclusions we drew from the wo
 
 These beliefs formed in moments of pain. And they've been running our lives ever since.
 
-*Pause and consider: What false beliefs have you been living under? What lies sound like truth because you've heard them so long?*
+*What false beliefs have you been living under? What lies sound like truth because you've heard them so long?*
 
 **Layer 5: Bedrock Truth**
 
@@ -549,13 +568,21 @@ If all I will do is tell someone
 
 ## Song Integration
 
-This writing came out of a season of deep personal work. I'd been in counseling for months, doing the hard work of excavation. And I was discovering something painful: time doesn't heal all wounds. Time just buries them deeper.
+This writing and song came out of a season of deep personal work. I'd been in counseling for months, doing the hard work of excavation. And I was discovering something painful: time doesn't heal all wounds. Time just buries them deeper.
 
 For years, I'd been told—and told myself—that if I just waited long enough, the pain would fade. The trauma would lose its power. The wounds would close on their own.
 
 But they didn't. They just developed scar tissue. I learned to function around them, to avoid triggering them, to numb when they flared up.
 
 And I thought that meant I was healed. But I wasn't healed—I was just covered up.
+
+My counselor helped me understand the difference:
+
+> "It's been said time heals all wounds...yet for the untreated or poorly treated wound, time will infect then scar. For the unset or improperly set bone, time will knit then lame. Treat the wound properly, set the bone right, then time becomes a servant of healing and ceases to be its enemy. As it is with the body so it is with the soul, the interaction, the conversation, and the relationship."
+>
+> — Dr. Petit
+
+Time isn't the healer. Proper treatment is. And for soul wounds, that means excavation. Opening the wound. Draining the infection. Setting the bone right.
 
 The turning point came when my counselor helped me distinguish between the "reactive self" and the "real self." The reactive self is the one that responds from wounds, fear, and old patterns. The real self is the one that responds from true identity.
 
@@ -573,19 +600,116 @@ I had to dig.
 
 And it was terrifying. Because what if the wound was too deep? What if opening it meant I'd never stop bleeding?
 
-That's where "Great Is Your Faithfulness" became my anchor.
+That's where the song "Dig a Little Deeper" became both confession and declaration.
 
-Where the writing says "I'm scared to dig," the song declares: "Your love is faithful through the fire, steady through the storm."
+The song doesn't start with victory—it starts with the honest struggle. "They say that time can heal what's broke, but it just whispers empty hope." That's the lie we've been told. That time alone is enough. But the song names the truth: "I've waited long, I've played the game, but every day still feels the same."
 
-Where the writing confesses "I've been faking it," the song proclaims: "Your mercy's new every morning, forever You are Lord."
+Then comes the turning point. The decision to stop running from the pain and start moving toward healing: "So I'm gonna dig a little deeper, down where the hurting hides."
 
-Where the writing asks "what if I'm too broken?" the song testifies: "When the night feels never-ending, I will trust You're by my side."
+This isn't positive thinking. It's raw honesty about what real healing requires: "Open the scar so grace can reach, the pain that's buried deep inside."
 
-The song doesn't skip over the struggle. It names it. But it also declares the bedrock truth: God's faithfulness goes deeper than any wound. His mercies are newer than any morning. His presence is steadier than any storm.
+The second verse captures the cycle—the nightmares, the memories, the weight we carry. But it also introduces the Voice that breaks through: "Truth won't run, it stands its ground, and mercy whispers through the sound: 'You're not alone, I'm still right here, even in your tears.'"
 
-And when you hit bedrock—when you excavate all the way down to the truth of who you are—you find that Love was there all along. Faithful. Present. Holding you through every layer, every tear, every terrifying moment of digging.
+By the third verse, something shifts. "Morning breaks, the light comes in, a softer voice beneath my skin." The digging is working. The excavation is reaching bedrock. "I'm not the same, I'm waking new, the pain is real — but so are You."
 
-Great is His faithfulness. Deep enough to reach the deepest wound.
+The bridge is the breakthrough: "I can't do this on my own, but I was never meant to be alone. You reach into the mess I've made, and call my broken heart by name."
+
+And the final chorus declares what happens when grace meets you in the depths: "So I dig a little deeper, You meet me in the pain. You wash my wounds with holy light, and I am whole again."
+
+Not healed by time. Healed by digging deep enough to let grace reach the wound. Healed by feeling instead of numbing. Healed by truth instead of pretending.
+
+The song became my testimony. Every time I sang it, I was declaring: I'm not going to fake it anymore. I'm going to dig. And when I dig, I'm going to find grace waiting there, deeper than any wound.
+
+---
+
+## Lyrics: Dig a Little Deeper
+
+**Verse 1**
+They say that time can heal what's broke,
+But it just whispers empty hope.
+I've waited long, I've played the game,
+But every day still feels the same.
+
+The echoes say, "Just give it time,"
+But time's been cruel to heart and mind.
+If healing comes with every day,
+Why do I still feel this way?
+
+**Pre-Chorus**
+I tried to fake it 'til I made it,
+But I can't outrun what's breaking me.
+
+**Chorus**
+So I'm gonna dig a little deeper,
+Down where the hurting hides.
+Open the scar so grace can reach,
+The pain that's buried deep inside.
+It's gonna hurt, I know it will,
+And healing starts when I finally feel.
+I'm gonna dig, dig a little deeper,
+'Til I find my soul.
+
+---
+
+**Verse 2**
+The night comes calling like before,
+I see those shadows on my door.
+Every memory wakes again,
+I feel the weight I can't defend.
+
+Truth won't run, it stands its ground,
+And mercy whispers through the sound:
+"You're not alone, I'm still right here,
+Even in your tears."
+
+**Pre-Chorus**
+I've tried to numb it, tried to drown it,
+But grace keeps reaching down for me.
+
+**Chorus**
+So I'm gonna dig a little deeper,
+Down where the hurting hides.
+Open the scar so grace can reach,
+The pain that's buried deep inside.
+It's gonna hurt, I know it will,
+And healing starts when I finally feel.
+I'm gonna dig, dig a little deeper,
+'Til I find my soul.
+
+---
+
+**Verse 3 (The Turning Point)**
+Morning breaks, the light comes in,
+A softer voice beneath my skin.
+The chains I wore begin to slide,
+As mercy breathes me back to life.
+
+I feel Your love in every breath,
+A quiet peace where fear once slept.
+I'm not the same, I'm waking new,
+The pain is real — but so are You.
+
+---
+
+**Bridge**
+I can't do this on my own,
+But I was never meant to be alone.
+You reach into the mess I've made,
+And call my broken heart by name.
+You say, "Come and drink from the well that won't run dry."
+And for the first time, I believe — I'm alive.
+
+---
+
+**Final Chorus**
+So I dig a little deeper,
+You meet me in the pain.
+You wash my wounds with holy light,
+And I am whole again.
+It hurts, but I can feel again,
+I can laugh, I can cry again.
+'Cause I dug, I dug a little deeper,
+And I found You there within.
 
 ---
 

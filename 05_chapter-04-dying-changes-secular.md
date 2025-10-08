@@ -1,10 +1,48 @@
+---
+wp_post_id: 2190
+last_updated: 2025-10-08 00:58:55
+---
+
 # Out of the Swamp: How I found TRUTH (Chapter 4)
+*Last updated: 2025-10-08 00:58:55*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 *(Right-click to open in new tab)*
+
+---
+
+**An Invitation to Consider**
+
+You've named the swamp. You've prayed—even if it was just "Help." You've made a decision to keep walking this journey.
+
+But here's what nobody tells you at the beginning: deciding to leave the swamp means something in you has to die.
+
+Not physically. But the version of you that's been surviving in the muck. The coping mechanisms you've relied on. The false self you've performed being. The illusions about how life works.
+
+Those have to go.
+
+And that feels terrifying. It feels like loss. Like defeat. Like the end.
+
+But what if it's not the end? What if it's the beginning?
+
+This chapter is about death—but not the kind you fear. It's about the death that leads to life. The kind of dying that makes space for something new to grow.
+
+I'm not going to sugarcoat it: this part is hard. Really hard.
+
+But I want you to know something before you read further: on the other side of this death is resurrection. On the other side of letting go is freedom. On the other side of the tomb is new life.
+
+You don't have to understand it all right now. You just have to keep reading. Keep walking. Keep trusting that the path leads somewhere good.
+
+Can you do that?
+
+Before we go further, let's pray together. A simple prayer, but an honest one—for the journey that may come.
+
+*"God, I'm scared of what has to die in me. I'm scared of letting go. But I'm also tired of living the way I've been living. If there's new life on the other side of this death, I want it. Help me trust You through this. Help me let go of what needs to go. Help me believe that You're leading me somewhere good. I'm willing to keep walking, even when I don't understand. Amen."*
+
+---
 
 Someone once said: "Almost dying changes little. Dying changes everything."
 
@@ -16,15 +54,19 @@ I'm not talking about biological death. I'm talking about the psychological, spi
 
 Because here's what they don't tell you when you first commit to change: that initial decision wasn't the end of dying. It was the beginning.
 
-The swamp you've been living in has nothing to do with that person who once decided to get better, to be healthier, to live differently. That person believed. That person meant it. But life happened. Pain accumulated. False selves formed. Old patterns crept back. And the death that needs to happen now is different from the transformation you imagined back then.
+Maybe you committed your life to God years ago—as a teenager, a young adult, or maybe you were even baptized as an infant. That baptism symbolized death, burial, and resurrection. That moment was real. That commitment mattered.
+
+But I'm not talking about that decision right now.
+
+I'm talking about the death that needs to happen today. The swamp you're in now has nothing to do with who you were when you first believed (if that situation fits you). That person was sincere. That person meant every word.  But there's a reason you picked up this book now and are reading it.
+
+Life happened. Pain accumulated. False selves formed to protect you. Old patterns crept back in. And the death that needs to happen now is different from the transformation you imagined back then. This is a new death—not of your initial faith (if that's you), but of everything that's grown up around it. Everything that's keeping you stuck.
 
 There's a moment in every healing journey when you realize: something has to die.
 
 Maybe it's a relationship that's turned toxic. Maybe it's a dream that's become an obsession. Maybe it's the version of yourself you've been clinging to—the capable one, the strong one, the one who has it all together. Maybe it's your understanding of reality—the tame, manageable version you created to feel safe.
 
 Something has to die. And you know it.
-
-*Take a breath.*
 
 Death feels like defeat. Failure. The end.
 
@@ -48,21 +90,21 @@ Here are the different kinds of death we experience:
 - Death to control - the grip we've held on outcomes, other people, our futures
 - Death to the life we planned so we can live the life that's actually here
 
-Dallas Willard taught that transformation requires this kind of death:
+Dallas Willard says that transformation requires this kind of death:
 
 > "The greatest issue facing the world today, with all its heartbreaking needs, is whether those who, by profession or culture, are identified as 'people of conscience' will become practitioners of love—students, apprentices—steadily learning how to live the life of wholeness into every corner of human existence. Will they break out of their isolation to be a mighty force for good on earth, drawing the hearts and bodies of the world toward healing with the irresistible power of love?"
 >
 > — Dallas Willard, *The Divine Conspiracy* (adapted)
 
-The death of my ministry felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled under the weight of my own moral failure, I didn't know who I was.
+The death of my performance, the good and the bad, felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled under the weight of my own moral failure, I didn't know who I was.  Would I lose my family?  Would I lose my job? Would I lose my purpose?
 
-My moral decay didn't just end a ministry. It severed me from the community I'd grown so close to. The people who knew me, trusted me, looked to me—gone. Not because they abandoned me, but because my choices had consequences. Real, devastating, life-altering consequences.
+My moral decay didn't just end a chapter of my life. It severed me from the community I'd grown so close to. The people who knew me, trusted me, looked to me—gone. Not because they abandoned me, but because my choices had consequences. Real, devastating, life-altering consequences. And greater, it threatened my marriage.
 
-I remember the night I finally admitted it was over. The ministry I'd built. The reputation I'd cultivated. The leader I'd pretended to be.
+I remember the night I finally admitted it was over. The community I'd built. The reputation I'd cultivated. The leader I'd pretended to be.
 
 All of it—dead.
 
-But here's what I didn't understand then: reality wasn't destroying me out of anger. Life was dismantling the false version of me I'd built. Killing the performer who wore righteousness like a costume. Killing my addiction to approval, to respect, to being seen as the spiritual one.
+But here's what I didn't understand then: God wasn't destroying me out of anger. Life was dismantling the false version of me I'd built. Killing the performer who wore my success like a costume. Killing my addiction to approval, to respect, to being seen as the "good" one.
 
 The false self had to die so the true self could begin to live.
 
@@ -164,47 +206,67 @@ The tomb is part of the journey. You can't skip from Friday to Sunday.
 
 But Saturday doesn't last forever.
 
-*Pause and consider: What version of yourself needs to die so your true self can emerge?*
+*What version of yourself needs to die so your true self can emerge?*
 
 ---
 
 ## Stories of Death and Transformation
 
-**Jesus in Gethsemane (Luke 22:39-46):**
+**The Phoenix Process:**
+
+Elizabeth Lesser calls this "the phoenix process"—the experience of going through fire and being transformed:
+
+> "If you're in a spiritual crash, you have to decide whether to resist it or surrender to it. This is the holy ground of transformation—the dark, messy, terrifying part of the journey where you let the old you die so the new you can be born."
+>
+> — Elizabeth Lesser, *Broken Open: How Difficult Times Can Help Us Grow*
+
+The spiritual crash. That's what the swamp is. That's what brought you to this chapter.
+
+And Lesser says you have a choice: resist or surrender.
+
+Resisting looks like staying busy, staying numb, staying in control. Pretending the crash isn't happening. White-knuckling your way through.
+
+Surrendering looks like admitting: "I can't hold this together anymore. Something has to change. Something has to die."
+
+The holy ground of transformation is dark. Messy. Terrifying.
+
+But it's also where the new you is born.
+
+**Jesus in Gethsemane:**
 
 In one of the most honest moments in spiritual literature, Jesus—facing death—prays with brutal vulnerability:
 
-> "Father, if you are willing, take this cup from me; yet not my will, but yours be done."
+> "Going a little ahead, he fell on his face, praying, 'My Father, if there is any way, get me out of this. But please, not what I want. You, what do you want?'"
 >
-> — Luke 22:42
+> — Matthew 26:39 (The Message)
 
 This is crucial: Jesus didn't want to die. He didn't spiritualize it. Didn't pretend it was easy. He asked for another way. He sweat blood, begging for escape.
 
-But then: "Yet not my will, but yours be done."
+But then: "Not what I want. You, what do you want?"
 
 That's the death that changes everything. The death of His will. His preference. His desire to avoid pain. Surrendered to a larger reality, a deeper trust.
 
 And because He died that death in the garden before He died the death on the cross, resurrection was possible.
 
-**Paul's Testimony:**
+**Paul's Daily Death:**
 
 Paul, in his letters, talks about dying constantly.
 
-> "I face death daily—yes, just as surely as I boast about you."
+> "I'm not going to make it sound better than it is. The things I went through—I die every day."
 >
-> — 1 Corinthians 15:31 (adapted)
+> — 1 Corinthians 15:31 (The Message, adapted)
 
 Every day, a death to self. Every day, a surrender.
 
-> "I have been crucified and I no longer live the old way, but a new life lives in me. The life I now live in the body, I live by trust in what's Real, which loved me and gave itself for me."
+> "I've been crucified with the Anointed One. My ego is no longer central. Christ lives in me. The life you see me living is not 'mine,' but it is lived by faith in God's Son, who loved me and gave himself for me."
 >
-> — Galatians 2:20 (adapted)
+> — Galatians 2:20 (The Message)
 
 The old Paul is dead. Saul, the persecutor, is gone. A new creation lives.
 
-> "But whatever were gains to me I now consider loss for the sake of what truly matters. What is more, I consider everything a loss because of the surpassing worth of knowing truth deeply, for whose sake I have lost all things. I consider them garbage, that I may gain what's real and be found in it, not having a righteousness of my own that comes from performance, but that which comes through trust—the wholeness that comes from reality on the basis of faith."
+> "The very credentials these people are waving around as something special, I'm tearing up and throwing out with the trash—along with everything else I used to take credit for. And why? Because of Christ. Yes, all the things I once thought were so important are gone from my life. Compared to the high privilege of knowing Christ Jesus as my Master, firsthand, everything I once thought I had going for me is insignificant—dog dung. I've dumped it all in the trash so that I could embrace Christ and be embraced by him."
 >
-> — Philippians 3:7-9 (adapted)
+> — Philippians 3:7-8 (The Message)
 
 Paul had to die to:
 - His reputation (from respected religious leader to rejected outcast)
@@ -214,31 +276,43 @@ Paul had to die to:
 
 But every death brought resurrection. Every loss brought gain. Every tomb preceded new life.
 
-**The Grain of Wheat (John 12:24):**
+**Owning Our Story:**
 
-> "Very truly I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a single seed. But if it dies, it produces many seeds."
+Brené Brown speaks to the courage it takes to let go of who we think we should be:
+
+> "Owning our story can be hard but not nearly as difficult as spending our lives running from it. Embracing our vulnerabilities is risky but not nearly as dangerous as giving up on love and belonging and joy—the experiences that make us the most vulnerable. Only when we are brave enough to explore the darkness will we discover the infinite power of our light."
 >
-> — John 12:24
+> — Brené Brown, *The Gifts of Imperfection*
 
-This principle explains everything: Death is how life multiplies.
+This is another kind of death—the death of the story we've been running from. The death of pretending we're not vulnerable. The death of the armor we've worn to protect ourselves.
 
-A seed that stays a seed stays alone. Safe. Intact. Unchanging.
+Brown says the risk isn't in embracing vulnerability. The risk is in refusing to embrace it—because that refusal costs us love, belonging, and joy.
 
-But also unfruitful.
+The darkness we're afraid to explore? That's where our light is hidden.
 
-A seed that falls, that dies, that's buried in dark soil—that seed becomes a plant. Then a stalk. Then a head of grain. Then many seeds.
+The story we're afraid to own? That's where our freedom lives.
 
-One death. Much fruit.
-
-What's the seed in your life that needs to fall and die? What are you clutching that needs to be buried so it can multiply?
+What if the very thing you're most afraid to look at is exactly what needs to die so you can truly live?
 
 ---
 
 ## A Deeper Truth
 
+All these stories—from Elizabeth Lesser to Jesus to Paul to Brené Brown—point to the same reality: transformation requires death. Not metaphorical "letting go" or positive thinking. Actual death of something that's been alive in you.
+
+By now, you should be convinced that the God who created you has been calling you into a better way of living. That the voice you're hearing isn't just some made-up fantasy in your head.
+
+You've named the swamp. You've prayed. Have you decided to keep taking the journey?
+
+The question isn't whether you believe the spiritual language. The question is: **Are you ready to let the old version of you die so the real you can live?**
+
+An ancient writer named Paul put it like this:
+
 > "I have been crucified and I no longer live, but a new life lives in me. The life I now live in the body, I live by trust in what loved me and gave itself for me."
 >
 > — Galatians 2:20 (adapted)
+
+Whether you take this literally or metaphorically, here's what it means for anyone in the swamp:
 
 Unpack every phrase:
 - **"I have been crucified"** - Something in you has already died. The old self, the false self, the self that's separated from reality—dead.

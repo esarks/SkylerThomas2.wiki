@@ -1,31 +1,51 @@
+---
+wp_post_id: 2321
+last_updated: 2025-10-08 02:11:40
+---
+
+# Out of the Swamp: How I found TRUTH (Chapter 14)
+
+*Last updated: 2025-10-08 02:11:40*
+
+### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 14: Living in the Moment
-**Based on:** "This Moment is Enough" (Devotional and Song)
 
-**Opening Scene (2-3 pages):**
+[This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
+*(Right-click to open in new tab)*
 
-You're sitting at your kitchen table on a Sunday morning, coffee still steaming in your mug. No agenda today. Nowhere you have to be. Just... space.
+---
 
-A year ago, this would have terrified you. Empty space meant your mind would race to fill it—replaying yesterday's conversations you wish you'd handled differently, rehearsing tomorrow's scenarios that might never happen, catastrophizing outcomes that probably won't come to pass.
+**An Invitation to Be Here**
 
-But this morning, you're just here. Hands wrapped around warm ceramic. The smell of coffee. Morning light slanting through the window. The sound of birds outside.
+You've journeyed through thirteen chapters. From swamp to water's edge. From crisis to rhythm. From scattered to rooted. From waste to redemption. From defeat to victory.
 
-Present.
+But now I need to ask you one final question:
 
-When did this become possible?
+**Where are you right now?**
 
-You think back to the person you were—always somewhere else mentally. Either stuck in the past, replaying and regretting, or anxious about the future, planning and preparing and trying to control outcomes that weren't yours to control.
+Not physically. Mentally. Emotionally. Spiritually.
+
+Are you here? Or are you replaying yesterday's conversations you wish you'd handled differently? Rehearsing tomorrow's scenarios that might never happen? Catastrophizing outcomes that probably won't come to pass?
+
+Be honest. Most of us live everywhere except the present moment.
+
+We're stuck in the past, replaying and regretting. Or anxious about the future, planning and preparing and trying to control outcomes that aren't ours to control.
 
 Never here. Never now. Always scattered across yesterday and tomorrow.
 
-The cost of that was crushing. You were exhausted from carrying regrets that belonged to yesterday and borrowing worries from tomorrow. Your today was weighed down by burdens it was never meant to carry.
+The cost of that is crushing. You're exhausted from carrying regrets that belong to yesterday and borrowing worries from tomorrow. Your today is weighed down by burdens it was never meant to carry.
 
-But somewhere along the journey—through the swamp and the water's edge, through learning rhythms and sending roots deep, through seeing your story in God's story and trusting nothing is wasted—you started to discover something revolutionary:
+But here's what I've discovered, and it's the truth that brings rest:
 
-This moment is enough.
+**This moment is enough.**
 
 Not because it's perfect. Not because all your questions are answered or your problems are solved.
 
 But because God's name is "I AM"—present tense—and His grace meets you here, now, in this breath, in this step, in this exact moment you're living.
+
+This final chapter is about learning to be present. To live here, now, instead of scattered across time. To fix your eyes on what's Real instead of on what was or what might be.
+
+To trust that this moment, with sufficient grace, is enough.
 
 You don't need tomorrow's grace today. You can't access yesterday's moments anymore. All you have—all you've ever had—is this moment.
 
@@ -33,11 +53,15 @@ And when you stop running from it and start receiving it as the gift it is, you 
 
 It's enough.
 
-You take a sip of coffee, fully tasting it. And you whisper, "This moment is enough."
+So before you continue—this final time—pause. Actually pause. Be here. Consider:
+
+*Can you say, even if it feels strange: "God, I'm here. Right now. Not yesterday, not tomorrow. Here. This moment is enough. Your grace meets me here. Help me stay present. Help me be here with You."*
+
+That's the prayer that opens presence.
+
+Because what comes next isn't about doing more. It's about being here—fully, completely, presently here—where grace has always been waiting.
 
 ---
-
-**The Geography of Presence (2 pages):**
 
 Most of us live everywhere except the present moment.
 
@@ -70,7 +94,7 @@ Presence is a practice. A discipline. A choice you make moment by moment to come
 
 ---
 
-**Key Themes (3-4 pages):**
+## Key Themes
 
 **1. God's Name is "I AM" – Present Tense**
 
@@ -123,6 +147,13 @@ And Jesus says: Stop. Come back to today. Today has enough. You don't need to ca
 This is freedom. Real freedom. The freedom to engage fully with what's right in front of you instead of being paralyzed by what might come.
 
 Living in the moment doesn't mean being oblivious to the future. It means trusting that God will give you what you need when you need it. That tomorrow's grace will come tomorrow. That today's grace is sufficient for today.
+
+Corrie ten Boom, who lived through the horrors of a Nazi concentration camp, learned this truth:
+
+> "Worry does not empty tomorrow of its sorrow. It empties today of its strength."
+> — Corrie ten Boom, *Clippings from My Notebook*
+
+If anyone had reason to worry about tomorrow, it was Corrie. But she discovered that borrowing tomorrow's troubles only robs today of the grace needed to live it well.
 
 **3. The Manna Experience: Daily Bread**
 
@@ -208,7 +239,7 @@ Choosing to look at Jesus instead of at the waves. At truth instead of at fear. 
 
 ---
 
-**Biblical Parallels (2-3 pages):**
+## Stories of Presence
 
 **Adam and Eve in the Garden (Genesis 1-3)**
 
@@ -244,7 +275,7 @@ This is the pattern: present trust defeats future anxiety. Moment-by-moment obed
 
 ---
 
-**Theological Anchor (2 pages):**
+## The Core Scripture Truth
 
 **Hebrews 12:1-2** - "Let us run with perseverance the race marked out for us, fixing our eyes on Jesus, the pioneer and perfecter of faith."
 
@@ -304,9 +335,69 @@ And that's all I need.
 
 ---
 
-**Song Integration (2-3 pages):**
+## The Wayfarer Moment
 
-**Song: "This Moment is Enough"**
+[Note: Wayfarer Moment section to be added]
+
+---
+
+## Original Writing from the Blog
+
+[Note: Original blog writing for this chapter to be added]
+
+---
+
+## Song Integration
+
+For most of my life, I lived anywhere but the present moment.
+
+My mind was either in the past—replaying conversations, regretting decisions, obsessing over what I should have said or done differently—or in the future—worrying about what might happen, catastrophizing outcomes, trying to control variables I couldn't control.
+
+The present? I was rarely there. Because the present required me to feel. To be vulnerable. To acknowledge what was actually true right now instead of what I wished had been or feared might be.
+
+Anxiety was my constant companion. Not the clinical kind that needs medication (though that's valid too). But the low-grade, ever-present anxiety of someone who can't trust God with the moment in front of him.
+
+I was always preparing. Always planning. Always trying to get ahead of the next crisis.
+
+And I was exhausted.
+
+The wake-up call came during a season of transition. Everything felt uncertain. My future was unclear. My past was full of regret. And the present? The present was terrifying because I couldn't control it.
+
+A friend asked me: "What do you need right now? Not tomorrow. Not next month. Right now."
+
+And I couldn't answer. Because I didn't know. I'd spent so long living in yesterday and tomorrow that I'd forgotten how to be present to today.
+
+"Maybe the question you need to ask isn't 'What's going to happen?' but 'Is God's grace enough for this moment?'"
+
+And I wanted to say yes. But honestly? I didn't know if I believed it.
+
+That's when I started studying how God met people in their present moments throughout Scripture.
+
+Adam and Eve weren't given tomorrow's grace. They were given the garden that day.
+
+Abraham wasn't promised the full picture. He was called to trust God in that moment of promise.
+
+Joseph wasn't told the palace was coming. He was called to remain faithful in the prison.
+
+The pattern was clear: God's people have always been called to live in the present tense. To trust that God's grace today is sufficient.
+
+The song emerged from this study. I wanted to trace redemption history through the lens of present-moment faithfulness.
+
+The garden. The flood. Abraham's yes. Joseph's redemption. All the way to Jesus.
+
+And the refrain: "We're not promised tomorrow, only the breath we breathe. Here in this moment, God's mercy never leaves."
+
+This isn't resignation. It's liberation.
+
+I'm not promised tomorrow. I don't need tomorrow's grace today. I just need this breath. This moment. This sufficient grace right here.
+
+And when you live from that truth—when you really believe this moment is enough—anxiety loses its grip.
+
+You're free to be fully present. Fully here. Fully alive to the grace that's already present.
+
+---
+
+## Lyrics: This Moment is Enough
 
 **[Verse 1]**
 In the garden mercy covered the fall,
@@ -368,57 +459,7 @@ This moment is enough.
 
 ---
 
-**The Story Behind the Song:**
-
-For most of my life, I lived anywhere but the present moment.
-
-My mind was either in the past—replaying conversations, regretting decisions, obsessing over what I should have said or done differently—or in the future—worrying about what might happen, catastrophizing outcomes, trying to control variables I couldn't control.
-
-The present? I was rarely there. Because the present required me to feel. To be vulnerable. To acknowledge what was actually true right now instead of what I wished had been or feared might be.
-
-Anxiety was my constant companion. Not the clinical kind that needs medication (though that's valid too). But the low-grade, ever-present anxiety of someone who can't trust God with the moment in front of him.
-
-I was always preparing. Always planning. Always trying to get ahead of the next crisis.
-
-And I was exhausted.
-
-The wake-up call came during a season of transition. Everything felt uncertain. My future was unclear. My past was full of regret. And the present? The present was terrifying because I couldn't control it.
-
-A friend asked me: "What do you need right now? Not tomorrow. Not next month. Right now."
-
-And I couldn't answer. Because I didn't know. I'd spent so long living in yesterday and tomorrow that I'd forgotten how to be present to today.
-
-"Maybe the question you need to ask isn't 'What's going to happen?' but 'Is God's grace enough for this moment?'"
-
-And I wanted to say yes. But honestly? I didn't know if I believed it.
-
-That's when I started studying how God met people in their present moments throughout Scripture.
-
-Adam and Eve weren't given tomorrow's grace. They were given the garden that day.
-
-Abraham wasn't promised the full picture. He was called to trust God in that moment of promise.
-
-Joseph wasn't told the palace was coming. He was called to remain faithful in the prison.
-
-The pattern was clear: God's people have always been called to live in the present tense. To trust that God's grace today is sufficient.
-
-The song emerged from this study. I wanted to trace redemption history through the lens of present-moment faithfulness.
-
-The garden. The flood. Abraham's yes. Joseph's redemption. All the way to Jesus.
-
-And the refrain: "We're not promised tomorrow, only the breath we breathe. Here in this moment, God's mercy never leaves."
-
-This isn't resignation. It's liberation.
-
-I'm not promised tomorrow. I don't need tomorrow's grace today. I just need this breath. This moment. This sufficient grace right here.
-
-And when you live from that truth—when you really believe this moment is enough—anxiety loses its grip.
-
-You're free to be fully present. Fully here. Fully alive to the grace that's already present.
-
----
-
-**Reflections for the Road (1-2 pages):**
+## Reflections for the Road
 
 **Questions for the Journey:**
 - Where do you spend most of your mental energy—past, present, or future? Be honest.
@@ -426,7 +467,7 @@ You're free to be fully present. Fully here. Fully alive to the grace that's alr
 - Read Genesis 1:27 and Matthew 6:34 slowly. What is God saying to you about living in the present?
 - What practice of presence could you begin today? Breath prayers? Gratitude journaling? Sabbath rest? Pick one.
 
-**Practice: The Daily Examen**
+## Practice: The Daily Examen
 
 One of the most powerful practices for cultivating present-moment awareness is the Daily Examen. Here's a simple version:
 
@@ -447,7 +488,7 @@ Not with anxiety, but with hope. What's one thing you're facing tomorrow? How do
 
 ---
 
-**Closing Image:**
+## Closing Image
 
 You're standing at the edge of tomorrow, but you're not stepping into it yet. Not because you're afraid. But because you're learning the sacred art of being here. Now. In this moment.
 
@@ -488,5 +529,3 @@ And this moment—this sacred, grace-filled, God-inhabited moment—is enough.
 More than enough.
 
 It's everything.
-
-**Length:** 14-16 pages
