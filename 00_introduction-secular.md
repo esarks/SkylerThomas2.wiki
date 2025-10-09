@@ -1,10 +1,10 @@
 ---
 wp_post_id: 2144
-last_updated: 2025-10-08 23:01:33
+last_updated: 2025-10-09 00:46:27
 ---
 
 # Out of the Swamp - How I found TRUTH - Introduction
-*Last updated: 2025-10-08 23:01:33*
+*Last updated: 2025-10-09 00:46:27*
 
 ## The Wayfarer's Anthem
 
@@ -30,7 +30,7 @@ Now, I need to be honest with you about something: this is a book about finding 
 
 This isn't about religion. It's not about joining a church or converting to any particular faith tradition. But yes, I'm going to introduce you to some faith-based authors. Yes, I'll cite passages from the Holy Bible. Because these ancient texts and thinkers have mapped this journey before us, and their wisdom matters.
 
-But here's what this book IS about: introducing you to a God who created you and loves you exactly where you are right now. Not where you should be. Not where you wish you were. Right where you are.
+Here's what this book IS about: introducing you to a God who created you and loves you exactly where you are right now. Not where you should be. Not where you wish you were. Right where you are.
 
 **If you've never been to church**, that's okay. You might actually have an advantage—fewer bad experiences to unlearn.
 

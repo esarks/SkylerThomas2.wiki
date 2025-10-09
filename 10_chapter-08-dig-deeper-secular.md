@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-08 23:01:45
+last_updated: 2025-10-09 00:46:36
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 8)
 
-*Last updated: 2025-10-08 23:01:45*
+*Last updated: 2025-10-09 00:46:36*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
@@ -126,9 +126,9 @@ You're not building a new self from scratch. You're uncovering your true self—
 
 Dallas Willard writes in *Renovation of the Heart*:
 
-> "Spiritual formation is not a matter of doing the right things. It is a matter of being—becoming the kind of person whose actions flow naturally from who they are."
+> "Actions are not impostions on who we are, but are expressions of who we are. They come out of our heart and the inner realities it supervises and interacts with."
 >
-> — Dallas Willard, *Renovation of the Heart* (adapted)
+> — Dallas Willard, *Renovation of the Heart*
 
 Who you are at the core—created in love's image, beloved, chosen, redeemed—is already true. But it's buried. Hidden under layers of pain and protection.
 

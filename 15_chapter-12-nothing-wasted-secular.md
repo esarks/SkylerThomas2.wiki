@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2319
-last_updated: 2025-10-08 23:01:48
+last_updated: 2025-10-09 00:46:40
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 12)
 
-*Last updated: 2025-10-08 23:01:48*
+*Last updated: 2025-10-09 00:46:40*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 12: Nothing is Wasted
