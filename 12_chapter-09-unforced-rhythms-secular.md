@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-08 12:02:28
+last_updated: 2025-10-08 23:01:46
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 9)
 
-*Last updated: 2025-10-08 12:02:28*
+*Last updated: 2025-10-08 23:01:46*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 9: Unforced Rhythms of Grace
 
 [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -180,6 +179,27 @@ And here's the beautiful thing: When you live from these rhythms long enough, th
 
 This is the shift from duty to delight. From obligation to overflow. From working toward rest to working from rest.
 
+**Becoming Real Takes Time**
+
+But let's be honest: this transformation doesn't happen overnight. The shift from frenzy to rhythm, from performance to presence, from duty to delight—it's gradual. It requires patience with yourself.
+
+Margery Williams captures this beautifully in *The Velveteen Rabbit*:
+
+> "It doesn't happen all at once," said the Skin Horse. "You become. It takes a long time. That's why it doesn't happen often to people who break easily, or have sharp edges, or who have to be carefully kept. Generally, by the time you are Real, most of your hair has been loved off, and your eyes drop out and you get loose in the joints and very shabby. But these things don't matter at all, because once you are Real you can't be ugly, except to people who don't understand."
+>
+> — Margery Williams, *The Velveteen Rabbit*
+
+Becoming Real—learning to live in unforced rhythms—means being loved into authenticity over time. It means:
+
+- Your rough edges get worn smooth not through self-improvement programs, but through the daily friction of grace
+- You get "loose in the joints"—less rigid, more flexible, more able to bend without breaking
+- You become "shabby" by the world's standards—less polished, less impressive, less concerned with appearances
+- But you're Real. Authentic. No longer performing. No longer pretending. Just present.
+
+This is what the unforced rhythms are creating in you. Not overnight transformation. Not instant perfection. But steady, gentle, persistent becoming.
+
+You're being loved into who you actually are. And that takes time. Be patient with yourself.
+
 **4. Jesus' Rhythm: The Model for Sustainability**
 
 If you want to understand unforced rhythms, watch Jesus. He's the master of sustainable spiritual life. He never burned out. Never collapsed under the weight of ministry. Never lost His connection to the Father.
@@ -190,8 +210,9 @@ Rhythm.
 
 Mark 1:35 captures it perfectly:
 
-> "Very early in the morning, while it was still dark, Jesus got up, left the house and went off to a solitary place, where he prayed."
-> — Mark 1:35 (NIV)
+> "Before daybreak the next morning, Jesus got up and went out to an isolated place to pray."
+>
+> — Mark 1:35 (NLT)
 
 This wasn't a one-time event. It was His pattern. His rhythm. Withdrawal and engagement. Solitude and community. Prayer and action. Rest and work.
 

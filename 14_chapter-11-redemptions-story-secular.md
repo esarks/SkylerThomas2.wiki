@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2318
-last_updated: 2025-10-08 02:11:38
+last_updated: 2025-10-08 23:01:48
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 11)
 
-*Last updated: 2025-10-08 02:11:38*
+*Last updated: 2025-10-08 23:01:48*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 11: Redemption's Story
 
 [Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -164,12 +163,13 @@ When you grasp that your story is part of God's story, it changes how you live.
 
 **You live with mission.** You're not just receiving redemption. You're participating in it. God redeems you so you can be part of His redemptive work in the world. You bring light into dark places. Hope into despair. Grace into brokenness.
 
-**You live with gratitude.** When you see the whole arc—creation, fall, redemption, restoration, consummation—you're overwhelmed by grace. You didn't earn this. You didn't deserve it. But God, in His great love, wrote you into His story. Philip Yancey captures the scandalous nature of this:
+**You live with gratitude.** When you see the whole arc—creation, fall, redemption, restoration, consummation—you're overwhelmed by grace. You didn't earn this. You didn't deserve it. But God, in His great love, wrote you into His story. Philip Yancey captures the radical nature of grace:
 
-> "Grace means that God already loves us as much as an infinite God can possibly love."
+> "Grace, like water, flows to the lowest part. Grace is given to the ones who admit they are thirsty, the ones who admit they cannot save themselves."
+>
 > — Philip Yancey, *What's So Amazing About Grace?*
 
-Not after we clean up. Not when we prove ourselves. Now. Fully. Completely.
+Grace doesn't wait for us to climb up to it. It flows down to where we actually are—in the low places, the broken places, the places where we've finally stopped pretending we can save ourselves.
 
 ---
 

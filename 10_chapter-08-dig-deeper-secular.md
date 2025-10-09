@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-08 00:58:58
+last_updated: 2025-10-08 23:01:45
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 8)
 
-*Last updated: 2025-10-08 00:58:58*
+*Last updated: 2025-10-08 23:01:45*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
 
 [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -85,9 +84,9 @@ You have to dig.
 
 The Apostle Paul prays one of the most beautiful prayers in Scripture in Ephesians 3:
 
-> "I pray that you, being rooted and established in love, may have power, together with all the Lord's holy people, to grasp how wide and long and high and deep is the love of Christ, and to know this love that surpasses knowledge—that you may be filled to the measure of all the fullness of God."
+> "May you have the power to understand, as all God's people should, how wide, how long, how high, and how deep his love is. May you experience the love of Christ, though it is too great to understand fully. Then you will be made complete with all the fullness of life and power that comes from God."
 >
-> — Ephesians 3:17-19 (The Message)
+> — Ephesians 3:18-19 (NLT)
 
 How wide? Wide enough to reach every person, every nation, every generation. No one is outside the reach of this love.
 
@@ -197,9 +196,9 @@ Digging deeper means excavating through performance, shame, wounds, and false be
 
 Jesus tells a parable in Matthew 13:
 
-> "The kingdom of heaven is like treasure hidden in a field. When a man found it, he hid it again, and then in his joy went and sold all he had and bought that field."
+> "The Kingdom of Heaven is like a treasure that a man discovered hidden in a field. In his excitement, he hid it again and sold everything he owned to get enough money to buy the field."
 >
-> — Matthew 13:44 (The Message)
+> — Matthew 13:44 (NLT)
 
 The treasure is there. Already in the field. The work isn't creating the treasure—it's finding it.
 
@@ -227,9 +226,9 @@ Digging deeper means going back to bedrock truth—not our opinions, not our fee
 
 Jesus had no patience for surface religion. He called out the religious leaders repeatedly for their performance—they looked good on the outside, rotten inside.
 
-> "Woe to you, teachers of the law and Pharisees, you hypocrites! You clean the outside of the cup and dish, but inside they are full of greed and self-indulgence. Blind Pharisee! First clean the inside of the cup and dish, and then the outside also will be clean."
+> "What sorrow awaits you teachers of religious law and you Pharisees. Hypocrites! For you are so careful to clean the outside of the cup and the dish, but inside you are filthy—full of greed and self-indulgence! You blind Pharisee! First wash the inside of the cup and the dish, and then the outside will become clean, too."
 >
-> — Matthew 23:25-26 (The Message)
+> — Matthew 23:25-26 (NLT)
 
 Surface religion focuses on the outside: behavior, appearance, performance. It's about looking good to others.
 
@@ -241,9 +240,9 @@ Digging deeper means going to the heart. Letting Love excavate not just your act
 
 Paul captures this in 2 Corinthians 3:18:
 
-> "And we all, who with unveiled faces contemplate the Lord's glory, are being transformed into his image with ever-increasing glory, which comes from the Lord, who is the Spirit."
+> "So all of us who have had that veil removed can see and reflect the glory of the Lord. And the Lord—who is the Spirit—makes us more and more like him as we are changed into his glorious image."
 >
-> — 2 Corinthians 3:18 (The Message)
+> — 2 Corinthians 3:18 (NLT)
 
 Transformation. Not behavior modification. Not surface cleaning. Transformation from the inside out.
 
@@ -271,9 +270,9 @@ After Abraham died, enemies filled in all the wells Abraham had dug. Wells were 
 
 But Isaac didn't give up. The text says:
 
-> "Isaac reopened the wells that had been dug in the time of his father Abraham, which the Philistines had stopped up after Abraham died, and he gave them the same names his father had given them."
+> "He reopened the wells his father had dug, which the Philistines had filled in after Abraham's death. Isaac also restored the names Abraham had given them."
 >
-> — Genesis 26:18 (The Message)
+> — Genesis 26:18 (NLT)
 
 Isaac had to dig again. The wells had been there. His father had done the work. But over time, they'd been filled in. Now Isaac had to re-dig them.
 
@@ -291,9 +290,9 @@ Still living. Still life-giving.
 
 The psalmist writes:
 
-> "Deep calls to deep in the roar of your waterfalls; all your waves and breakers have swept over me."
+> "I hear the tumult of the raging seas as your waves and surging tides sweep over me."
 >
-> — Psalm 42:7 (The Message)
+> — Psalm 42:7 (NLT)
 
 There's a depth in Reality that calls to the depth in you. Not the surface you. Not the performed you. The real you. The deep you.
 
@@ -350,9 +349,9 @@ That's what happens when we let truth go deep. Transformation flows from depth, 
 
 Here's the promise that makes digging possible:
 
-> "You will seek me and find me when you seek me with all your heart."
+> "If you look for me wholeheartedly, you will find me."
 >
-> — Jeremiah 29:13 (The Message)
+> — Jeremiah 29:13 (NLT)
 
 God isn't hiding from you. He's not playing games, making Himself difficult to find so only the spiritually elite can reach Him.
 
@@ -390,9 +389,9 @@ But here's the promise: you don't dig alone. Love is the excavator. It has the s
 
 Proverbs 20:5 says:
 
-> "The purposes of a person's heart are deep waters, but one who has insight draws them out."
+> "Though good advice lies deep within the heart, a person with understanding will draw it out."
 >
-> — Proverbs 20:5 (The Message)
+> — Proverbs 20:5 (NLT)
 
 God has the insight. He knows how to draw out what's buried. And when He does, transformation happens. Not surface transformation. Deep, lasting, bedrock transformation.
 

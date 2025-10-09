@@ -1,16 +1,16 @@
 ---
 wp_post_id: 2193
-last_updated: 2025-10-08 00:58:55
+last_updated: 2025-10-08 23:01:42
 ---
 
 # Out of the Swamp: How I found TRUTH (Movement 2)
-*Last updated: 2025-10-08 00:58:55*
+*Last updated: 2025-10-08 23:01:42*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
-> "Let anyone who is thirsty come to me and drink. Whoever believes in me, as Scripture has said, rivers of living water will flow from within them."
+> "On the last day, the climax of the festival, Jesus stood and shouted to the crowds, 'Anyone who is thirsty may come to me! Anyone who believes in me may come and drink! For the Scriptures declare, "Rivers of living water will flow from his heart."'"
 >
-> — John 7:37-38 (The Message)
+> — John 7:37-38 (NLT)
 
 ---
 
@@ -110,19 +110,19 @@ This is the turning. The hinge of your story. The moment when the narrative shif
 
 **Chapter 5: Living Waters Edge** - You stand at the edge of the water, filthy from the swamp, convinced you have to clean yourself up before you can approach. But grace invites you to come as you are. The water doesn't recoil—it receives you. This is the scandalous truth: you don't clean yourself up to receive grace. You receive grace to be cleaned.
 
-[Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3) *(Right-click to open in new tab)*
+[Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 
 **Chapter 6: In the Shadow of Your Grace** - In the desert of transition, you discover that grace isn't just rescue from the pit—it's shelter in the wilderness. The shadow doesn't remove the sun; it provides covering under it. You learn the difference between hiding FROM truth and hiding IN truth. And you discover that the shadow proves the light is real.
 
-[In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3) *(Right-click to open in new tab)*
+[In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 
 **Chapter 7: Amazing Grace I Did Receive** - You stand at the water's edge covered in the consequences of your choices—the shame of trampling on grace, the grave of autonomy, the dead-end road of self-rule. And you hear the whisper: "Amazing grace, how sweet the sound, that saved a wretch like me." Not someone mostly good. A wretch. Grace is scandalous precisely because it's for those who don't deserve it. And when you step toward the water, you feel Love's hand lifting you from the grave.
 
-[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3) *(Right-click to open in new tab)*
+[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
 
 **Chapter 8: Dig a Little Deeper** - The surface mud is washing away, but underneath is scar tissue—layers of protection, coping mechanisms, wounds you've been medicating for years. Real healing requires going deeper. Cutting through the scar tissue. Opening the wound so it can drain. Excavating through performance, shame, wounds, and false beliefs until you hit bedrock truth: You are loved. You are worthy. You are enough. And grace goes all the way down.
 
-[Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3) *(Right-click to open in new tab)*
+[Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
 ---
 

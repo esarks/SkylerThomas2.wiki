@@ -1,10 +1,10 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-08 00:58:53
+last_updated: 2025-10-08 23:01:37
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 1)
-*Last updated: 2025-10-08 00:58:53*
+*Last updated: 2025-10-08 23:01:37*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -15,7 +15,6 @@ last_updated: 2025-10-08 00:58:53
 ---
 
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -85,19 +84,19 @@ This isn't just depression (though it might be that too). This is years of perfo
 
 Ever feel like there's a bottomless hole inside you? Like no matter what you achieve, acquire, or accomplish, it's never enough?
 
-One writer, working through his own darkness, described it this way:
+One writer, reflecting on what truly sustains us in dark times, wrote:
 
-> "There is a deep hole in your being, like an abyss. You will never succeed in filling that hole, because your needs are inexhaustible... Since the hole is so deep and your anguish so total, you run away from it, afraid that you will fall into it. But you cannot run away from yourself."
+> "When we honestly ask ourselves which person in our lives means the most to us, we often find that it is those who, instead of giving advice, solutions, or cures, have chosen rather to share our pain and touch our wounds with a warm and tender hand."
 >
-> — Henri Nouwen, *The Inner Voice of Love*
+> — Henri Nouwen, *Out of Solitude*
 
-He wrote this in a private journal, never intending to publish it. Just trying to talk himself through the darkest season of his life. That bottomless ache that no amount of activity, achievement, or performance can fill.
+This is what the swamp teaches us: we don't need people to fix us. We need people to sit with us. To acknowledge the ache. To stop pretending they have all the answers and simply be present to the pain.
 
 There's an ancient song—thousands of years old—that gives voice to this experience. It's the only one that begins and ends in darkness:
 
-> "I am overwhelmed with troubles and my life draws near to death... You have put me in the lowest pit, in the darkest depths... Why do you reject me and hide your face from me?... The darkness is my closest friend."
+> "I am overwhelmed with troubles and my life draws near to death... You have thrown me into the lowest pit, into the darkest depths... Why do you turn your face from me?... Darkness is my closest friend."
 >
-> — Psalm 88 (The Message)
+> — Psalm 88 (NLT)
 
 The song never resolves. It ends with "darkness is my closest friend." No neat bow. No triumphant turnaround. Just brutal honesty.
 
@@ -125,9 +124,9 @@ I was the leader who felt nothing. The mentor dispensing advice I didn't believe
 
 There's an ancient teaching that flips this whole performance thing on its head:
 
-> "Blessed are the poor in spirit... Blessed are those who mourn... Blessed are the meek... Blessed are those who hunger and thirst for righteousness..."
+> "God blesses those who are poor and realize their need for him... God blesses those who mourn... God blesses those who are humble... God blesses those who hunger and thirst for justice..."
 >
-> — Matthew 5:3-6 (The Message)
+> — Matthew 5:3-6 (NLT)
 
 Translation: blessed are the spiritually bankrupt, the honest grievers, the powerless, the desperate.
 
@@ -205,9 +204,9 @@ So they groaned. They cried out.
 
 And the response?
 
-> "I've taken a good, long look at the affliction of my people in Egypt. I've heard their cries for deliverance from their slave masters; I know all about their pain. And now I have come down to help them, pry them loose from the grip of Egypt..."
+> "I have certainly seen the oppression of my people in Egypt. I have heard their cries of distress because of their harsh slave drivers. Yes, I am aware of their suffering. So I have come down to rescue them from the power of the Egyptians..."
 >
-> — Exodus 3:7-8 (The Message)
+> — Exodus 3:7-8 (NLT)
 
 Not "try harder." Not "fix yourself first."
 
@@ -219,9 +218,9 @@ Then there's this wild story about a guy in the ultimate swamp—literally insid
 
 From that impossible place, he prays:
 
-> "In my distress I called out, and was answered. From deep in the realm of the dead I called for help, and was heard... Those who cling to worthless idols turn away from love... Salvation comes from beyond ourselves."
+> "I cried out to the LORD in my great trouble, and he answered me. I called to you from the land of the dead, and LORD, you heard me!... Those who worship false gods turn their backs on all God's mercies. But I will offer sacrifices to you with songs of praise, and I will fulfill all my vows. For my salvation comes from the LORD alone."
 >
-> — Jonah 2:2-9 (The Message)
+> — Jonah 2:2, 8-9 (NLT)
 
 Even from inside a fish, he names what he'd been doing: "clinging to worthless idols."
 
@@ -231,9 +230,9 @@ The swamp is where you discover that everything you've been clinging to is worth
 
 And there's the fugitive hiding in a cave, writing this:
 
-> "I cry aloud; I lift up my voice for mercy. I pour out my complaint; I tell my trouble... Look and see, there is no one at my right hand; no one is concerned for me. I have no refuge; no one cares for my life..."
+> "I cry out to the LORD; I plead for the LORD's mercy. I pour out my complaints before him and tell him all my troubles... I look for someone to come and help me, but no one gives me a passing thought! No one will help me; no one cares a bit what happens to me."
 >
-> — Psalm 142 (The Message)
+> — Psalm 142:1-2, 4 (NLT)
 
 He doesn't clean up his prayer. Doesn't spiritualize his pain. Doesn't pretend.
 
@@ -249,9 +248,9 @@ There's a letter written two thousand years ago that gets quoted a lot, but usua
 
 But here's the full passage, and it matters:
 
-> "You see, at just the right time, when we were still powerless, love came for the lost. Very rarely will anyone die for a righteous person, though for a good person someone might possibly dare to die. But love demonstrates itself in this: While we were still in our broken patterns, restoration came for us. Since we have now been made right, how much more shall we be saved through this. For if, while we were opposed to what's real, we were reconciled through death, how much more, having been reconciled, shall we be saved through life!"
+> "When we were utterly helpless, Christ came at just the right time and died for us sinners. Now, most people would not be willing to die for an upright person, though someone might perhaps be willing to die for a person who is especially good. But God showed his great love for us by sending Christ to die for us while we were still sinners. And since we have been made right in God's sight by the blood of Christ, he will certainly save us from God's condemnation. For since our friendship with God was restored by the death of his Son while we were still his enemies, we will certainly be saved through the life of his Son."
 >
-> — Romans 5:6-10 (The Message)
+> — Romans 5:6-10 (NLT)
 
 Four words describe where we were when love came: powerless, lost, broken, opposed.
 
@@ -269,27 +268,31 @@ This is why scripture is different from any other approach. It doesn't start wit
 
 This is the scandal:
 
-> "The broken human is not simply an imperfect creature who needs improvement: we are rebels who must lay down our arms. Laying down your arms, surrendering, saying you are sorry, realizing that you have been on the wrong track and getting ready to start life over again from the ground up—that is the only way out of our 'hole.' Here is the scandal and the glory: Love comes to you in the muck. Not after you've cleaned yourself up. Not once you've proven yourself worthy. In the muck. While you're still a rebel. While you're still in the swamp. That's where healing finds you."
+> "Now what was the sort of 'hole' man had got himself into? He had tried to set up on his own, to behave as if he belonged to himself. In other words, fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground floor—that is the only way out of a 'hole.'"
 >
-> — C.S. Lewis, *Mere Christianity* (adapted)
+> — C.S. Lewis, *Mere Christianity*
+
+Here is the scandal and the glory: Love comes to you in the muck. Not after you've cleaned yourself up. Not once you've proven yourself worthy. In the muck. While you're still a rebel. While you're still in the swamp. That's where healing finds you.
 
 Here's the swamp's hidden gift: it forces surrender. I'd tried everything else—more discipline, more service, more belief, more performance, even more "morality" (being good). Nothing worked. So I did the only thing left: I laid down my arms.
 
 And here's the glory: that's exactly when healing shows up. Not after you've cleaned yourself up. In the muck. Mid-swamp. While you're still broken and messy and desperate.
 
-There's an ancient invitation—words spoken by Jesus himself—that speaks directly to this:
+There's an ancient song—a testimony from someone who'd been exactly where you are—that captures this perfectly:
 
-> "Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light."
+> "I waited patiently for the LORD to help me, and he turned to me and heard my cry. He lifted me out of the pit of despair, out of the mud and the mire. He set my feet on solid ground and steadied me as I walked along."
 >
-> — Matthew 11:28-30 (The Message)
+> — Psalm 40:1-2 (NLT)
 
-*Come, all you who are weary and burdened.*
+*Out of the slimy pit. Out of the mud and mire.*
+
+That's the swamp. And the promise isn't that you have to climb out yourself. The promise is that God reaches down into the muck and lifts you out.
 
 Burned out. Swamp-stuck. Performance-exhausted.
 
 Maybe that's you. I know it was me.
 
-And the voice says: Come.
+And the promise is this: He hears the cry. He lifts us out.
 
 Not "clean up first." Not "try harder." Just come. As you are. Muck and all.
 
@@ -574,73 +577,5 @@ Not rescue yet. Just realization.
 *You can't save yourself.*
 
 And maybe—just maybe—that's okay. Maybe admitting "I can't" is the doorway to discovering "there is a way."
-
----
-
-**But here's what I want you to consider.**
-
-Just for a moment. You don't have to commit to anything. You don't have to believe it all right now. Just consider the possibility.
-
-What if that stirring you feel—that restlessness, that longing, that whisper you've been hearing in the quiet moments—what if it's not just last night's pizza? What if it's not your imagination making things up?
-
-What if it's actually something calling to your soul?
-
-What if there's a power greater than yourself—one you might not have considered before—that's been trying to get your attention?
-
-Not a cosmic force. Not karma. Not the universe.
-
-LOVE.
-
-An infinite sort of love that you can't fully comprehend just yet. A love so vast, so personal, so relentless that it won't leave you alone in your swamp. A love that knows your name. That sees you in the muck. That isn't repelled by your mess.
-
-What if God—the Almighty, the Creator, the Source of all that is—is actually capable of calling out to your soul?
-
-What if He's calling right now?
-
-I'm not asking you to believe it all. I'm not asking you to sign up for anything. I'm just asking you to consider: what if?
-
-What if the ache you feel is your soul recognizing a voice it was made to hear?
-
-What if the restlessness is mercy—Love refusing to let you settle for substitutes?
-
-What if the swamp itself—this dark, desperate place—is exactly where Love meets you?
-
-The swamp is still real. The struggle is still real. The pain is still real.
-
-But so is the light.
-
-And so is the Love calling your name.
-
-You've looked up.
-
-And maybe—just maybe—you're starting to hear.
-
----
-
-**And here's the beautiful part.**
-
-You don't have to go through some ritual to access this Love. You don't have to take a class. You don't have to learn the right words or master some technique. You don't have to clean yourself up first.
-
-You can simply cry out. Right now. Right where you are.
-
-"Help me."
-
-That's it. Two words. Not eloquent. Not religious. Just honest.
-
-You can do that any time you wish. In the swamp. In the muck. In the middle of your mess. Right here, even as you read these words.
-
-And know this: His Love is simply waiting for you.
-
-Not judging. Not demanding. Not requiring you to have it all figured out first.
-
-Just waiting.
-
-Ready to meet you exactly where you are—swamp mud and all.
-
-Even now.
-
-Especially now.
-
-That changes everything.
 
 ---

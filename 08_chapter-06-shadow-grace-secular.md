@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-08 00:58:57
+last_updated: 2025-10-08 23:01:44
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 6)
 
-*Last updated: 2025-10-08 00:58:57*
+*Last updated: 2025-10-08 23:01:44*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace
@@ -13,7 +13,6 @@ last_updated: 2025-10-08 00:58:57
 <img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -99,9 +98,9 @@ This is the scandal we don't want to hear: sometimes the answer to "Deliver me f
 
 Consider Psalm 91:1-2:
 
-> "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. I will say of the LORD, 'He is my refuge and my fortress, my God, in whom I trust.'"
+> "Those who live in the shelter of the Most High will find rest in the shadow of the Almighty. This I declare about the LORD: He alone is my refuge, my place of safety; he is my God, and I trust him."
 >
-> — Psalm 91:1-2 (The Message)
+> — Psalm 91:1-2 (NLT)
 
 Notice the language: shelter, shadow, refuge, fortress. Not words of elimination—words of protection. A fortress doesn't remove the enemy; it protects you from the enemy. A shelter doesn't stop the storm; it covers you during it.
 
@@ -155,9 +154,9 @@ Hiding IN is a practice—a lifelong habit of running toward shelter, not away f
 
 Psalm 91 is the bedrock text for understanding shadow grace. Let's look at the full passage:
 
-> "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. I will say of the LORD, 'He is my refuge and my fortress, my God, in whom I trust.' Surely he will save you from the fowler's snare and from the deadly pestilence. He will cover you with his feathers, and under his wings you will find refuge; his faithfulness will be your shield and rampart."
+> "Those who live in the shelter of the Most High will find rest in the shadow of the Almighty. This I declare about the LORD: He alone is my refuge, my place of safety; he is my God, and I trust him. For he will rescue you from every trap and protect you from deadly disease. He will cover you with his feathers. He will shelter you with his wings. His faithful promises are your armor and protection."
 >
-> — Psalm 91:1-4 (The Message)
+> — Psalm 91:1-4 (NLT)
 
 This isn't a one-time transaction. It's a posture. *Dwelling.* *Resting.* Living in the shelter, not just visiting it.
 
@@ -186,9 +185,9 @@ Here's the theological richness we often miss: shadow is proof of light.
 
 You can't have shadow without a light source. The deeper the shadow, the brighter the light casting it. So when we talk about dwelling in the shadow of grace, we're acknowledging something profound: *Reality itself is the light.*
 
-> "The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—of whom shall I be afraid?"
+> "The LORD is my light and my salvation—so why should I be afraid? The LORD is my fortress, protecting me from danger, so why should I tremble?"
 >
-> — Psalm 27:1 (The Message)
+> — Psalm 27:1 (NLT)
 
 The shadow isn't absence of light—it's the shape light makes when it encounters the substance of divine presence. We rest in that shadow, and in doing so, we're closer to the light than we've ever been.
 
@@ -220,17 +219,19 @@ John Ortberg offers this insight:
 
 Resting in the shadow means unhurrying our hearts. Slowing down enough to notice we're covered. Sheltered. Held. We can't experience presence at breakneck speed.
 
-**Want to hear what Jesus said about this?**
+**Want to hear what the psalmist discovered about this?**
 
-This is what Jesus means in Matthew 11:28-30:
+This is the kind of rest David wrote about:
 
-> "Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light."
+> "Let all that I am wait quietly before God, for my hope is in him. He alone is my rock and my salvation, my fortress where I will not be shaken."
 >
-> — Matthew 11:28-30 (The Message)
+> — Psalm 62:5-6 (NLT)
 
-The invitation is to come as we are—weary, burdened, exhausted. Not after we've rested up. Not once we've gotten our act together. Come weary. Come burdened. Come now.
+*Find rest in God.*
 
-And the promise is rest. Soul-deep rest. The kind of rest that comes not from the absence of struggle but from the presence of Love in the struggle.
+Not in having everything figured out. Not in perfect circumstances. Not in the absence of trials. In God alone.
+
+This is soul-rest. The kind of rest that comes not from the absence of struggle but from the presence of God in the struggle. You're weary, burdened, exhausted—but you're sheltered. You're in His shadow. And in that shadow, your soul can find rest.
 
 **6. Resting in the Mystery**
 
@@ -262,9 +263,9 @@ The mystery isn't a problem—it's an invitation. In the shadow, we discover tha
 
 There's a story about a woman named Ruth, a foreign widow gleaning in a field, who encountered a man named Boaz. He spoke a blessing over her that captures the heart of shadow grace:
 
-> "May the LORD repay you for what you have done. May you be richly rewarded by the LORD, the God of Israel, under whose wings you have come to take refuge."
+> "May the LORD, the God of Israel, under whose wings you have come to take refuge, reward you fully for what you have done."
 >
-> — Ruth 2:12 (The Message)
+> — Ruth 2:12 (NLT)
 
 Ruth had left everything—her homeland, her people, her gods—to follow her mother-in-law Naomi and Naomi's God. She was vulnerable, exposed, at risk. But Boaz recognizes that she has come under the wing-shadow of Yahweh. She has sought shelter in the God of Israel.
 

@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-08 02:11:36
+last_updated: 2025-10-08 23:01:47
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 10)
 
-*Last updated: 2025-10-08 02:11:36*
+*Last updated: 2025-10-08 23:01:47*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 10: Deep Roots, Strong Growth
 
 [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -104,8 +103,7 @@ Reactivity is living from your False Self—the wounded, defended, self-protecti
 
 Deep roots grow when you learn to respond from your True Self—the beloved, secure, grounded-in-God version of you.
 
-> "Between stimulus and response there is a space. In that space is our power to choose our response. In our response lies our growth and our freedom."
-> — Viktor Frankl, *Man's Search for Meaning*
+There's a space between what happens to us and how we respond. In that space lies our power to choose. Viktor Frankl called this the essence of human freedom—the ability to choose our response even in the most difficult circumstances.
 
 I've been working on this for years, and I still fail regularly. Someone questions my decision, and I immediately get defensive. Someone misunderstands my motives, and I rush to explain. Someone hurts me, and I want to hurt back.
 

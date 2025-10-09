@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2319
-last_updated: 2025-10-08 02:11:39
+last_updated: 2025-10-08 23:01:48
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 12)
 
-*Last updated: 2025-10-08 02:11:39*
+*Last updated: 2025-10-08 23:01:48*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 12: Nothing is Wasted
 
 [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -114,9 +113,9 @@ Abraham obeys. He takes Isaac up Mount Moriah. He builds the altar. He binds his
 
 And God provides a ram in the thicket. Isaac is spared. The promise is preserved.
 
-> "So Abraham called the name of that place, 'The Lord will provide'; as it is said to this day, 'On the mount of the Lord it shall be provided.'"
+> "Abraham named the place Yahweh-Yireh (which means 'the LORD will provide'). To this day, people still use that name as a proverb: 'On the mountain of the LORD it will be provided.'"
 >
-> — Genesis 22:14 (ESV)
+> — Genesis 22:14 (NLT)
 
 What could have been the most tragic waste—the death of the promised son—becomes instead a revelation of God's character. The Lord provides. Always. Even when it seems impossible.
 

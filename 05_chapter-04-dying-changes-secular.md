@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-08 00:58:55
+last_updated: 2025-10-08 23:01:41
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 4)
-*Last updated: 2025-10-08 00:58:55*
+*Last updated: 2025-10-08 23:01:41*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -28,7 +27,7 @@ And that feels terrifying. It feels like loss. Like defeat. Like the end.
 
 But what if it's not the end? What if it's the beginning?
 
-This chapter is about death—but not the kind you fear. It's about the death that leads to life. The kind of dying that makes space for something new to grow.
+This chapter is about death—but not the kind you need fear, though it might be difficult. It's about the death that leads to life. The kind of dying that makes space for something new to grow.
 
 I'm not going to sugarcoat it: this part is hard. Really hard.
 
@@ -192,7 +191,9 @@ The death of performance means you stop. You rest. You receive. You let yourself
 
 You can't be raised unless you've died. You can't experience transformation unless you've been in the darkness.
 
-There's a Saturday between Friday and Sunday. Between the death and the resurrection, there's a tomb. Dark. Silent. Seemingly final.
+Between death and resurrection, there's a tomb. Dark. Silent. Seemingly final. And most of us are terrified of that in-between space.
+
+We want instant transformation: decision one moment, new life the next. We want to skip the tomb. But there's no resurrection without burial.
 
 C.S. Lewis understood this paradox of death and life:
 
@@ -200,11 +201,15 @@ C.S. Lewis understood this paradox of death and life:
 >
 > — C.S. Lewis, *Mere Christianity* (adapted)
 
-Most of us live on Saturday. We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about transformation theoretically, but we're living in Saturday emotionally.
+This is the hardest part: living in the tomb. You've let the old self die. The false identity is gone. The illusions are shattered. The performance has stopped.
 
-The tomb is part of the journey. You can't skip from Friday to Sunday.
+But the new self hasn't emerged yet. You're in the darkness, waiting. And you don't know how long the darkness will last.
 
-But Saturday doesn't last forever.
+Most of us experience transformation this way: We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about resurrection theoretically, but we're living in the tomb emotionally.
+
+The darkness is part of the journey. You can't skip it. You can't rush it. You have to go through it.
+
+But here's the promise: the tomb is not the end. It never was. It's the passage between who you were and who you're becoming.
 
 *What version of yourself needs to die so your true self can emerge?*
 
@@ -236,9 +241,9 @@ But it's also where the new you is born.
 
 In one of the most honest moments in spiritual literature, Jesus—facing death—prays with brutal vulnerability:
 
-> "Going a little ahead, he fell on his face, praying, 'My Father, if there is any way, get me out of this. But please, not what I want. You, what do you want?'"
+> "He went on a little farther and bowed with his face to the ground, praying, 'My Father! If it is possible, let this cup of suffering be taken away from me. Yet I want your will to be done, not mine.'"
 >
-> — Matthew 26:39 (The Message)
+> — Matthew 26:39 (NLT)
 
 This is crucial: Jesus didn't want to die. He didn't spiritualize it. Didn't pretend it was easy. He asked for another way. He sweat blood, begging for escape.
 
@@ -252,21 +257,21 @@ And because He died that death in the garden before He died the death on the cro
 
 Paul, in his letters, talks about dying constantly.
 
-> "I'm not going to make it sound better than it is. The things I went through—I die every day."
+> "And as for me, why would I risk my life hour by hour? For I swear, dear brothers and sisters, that I face death daily. This is as certain as my pride in what Christ Jesus our Lord has done in you."
 >
-> — 1 Corinthians 15:31 (The Message, adapted)
+> — 1 Corinthians 15:31 (NLT)
 
 Every day, a death to self. Every day, a surrender.
 
-> "I've been crucified with the Anointed One. My ego is no longer central. Christ lives in me. The life you see me living is not 'mine,' but it is lived by faith in God's Son, who loved me and gave himself for me."
+> "My old self has been crucified with Christ. It is no longer I who live, but Christ lives in me. So I live in this earthly body by trusting in the Son of God, who loved me and gave himself for me."
 >
-> — Galatians 2:20 (The Message)
+> — Galatians 2:20 (NLT)
 
 The old Paul is dead. Saul, the persecutor, is gone. A new creation lives.
 
-> "The very credentials these people are waving around as something special, I'm tearing up and throwing out with the trash—along with everything else I used to take credit for. And why? Because of Christ. Yes, all the things I once thought were so important are gone from my life. Compared to the high privilege of knowing Christ Jesus as my Master, firsthand, everything I once thought I had going for me is insignificant—dog dung. I've dumped it all in the trash so that I could embrace Christ and be embraced by him."
+> "I once thought these things were valuable, but now I consider them worthless because of what Christ has done. Yes, everything else is worthless when compared with the infinite value of knowing Christ Jesus my Lord. For his sake I have discarded everything else, counting it all as garbage, so that I could gain Christ."
 >
-> — Philippians 3:7-8 (The Message)
+> — Philippians 3:7-8 (NLT)
 
 Paul had to die to:
 - His reputation (from respected religious leader to rejected outcast)
@@ -276,21 +281,21 @@ Paul had to die to:
 
 But every death brought resurrection. Every loss brought gain. Every tomb preceded new life.
 
-**Owning Our Story:**
+**Choosing Vulnerability:**
 
-Brené Brown speaks to the courage it takes to let go of who we think we should be:
+Brené Brown speaks to what it means to truly be seen:
 
-> "Owning our story can be hard but not nearly as difficult as spending our lives running from it. Embracing our vulnerabilities is risky but not nearly as dangerous as giving up on love and belonging and joy—the experiences that make us the most vulnerable. Only when we are brave enough to explore the darkness will we discover the infinite power of our light."
+> "We cultivate love when we allow our most vulnerable and powerful selves to be deeply seen and known, and when we honor the spiritual connection that grows from that offering with trust, respect, kindness and affection."
 >
 > — Brené Brown, *The Gifts of Imperfection*
 
-This is another kind of death—the death of the story we've been running from. The death of pretending we're not vulnerable. The death of the armor we've worn to protect ourselves.
+This is another kind of death—the death of hiding. The death of presenting only our curated, acceptable selves. The death of the armor we've worn to keep people at a safe distance.
 
-Brown says the risk isn't in embracing vulnerability. The risk is in refusing to embrace it—because that refusal costs us love, belonging, and joy.
+Dying to the false self means letting ourselves be deeply seen and known. Not just our strengths, but our vulnerabilities. Not just our successes, but our failures. Not just who we wish we were, but who we actually are.
 
-The darkness we're afraid to explore? That's where our light is hidden.
+This terrifies us. Because what if we're seen and rejected? What if we're known and found wanting?
 
-The story we're afraid to own? That's where our freedom lives.
+But Brown reveals the truth: love grows from the offering of our vulnerable, powerful selves. The very thing we're afraid will cost us love is actually what cultivates it.
 
 What if the very thing you're most afraid to look at is exactly what needs to die so you can truly live?
 
@@ -306,20 +311,14 @@ You've named the swamp. You've prayed. Have you decided to keep taking the journ
 
 The question isn't whether you believe the spiritual language. The question is: **Are you ready to let the old version of you die so the real you can live?**
 
-An ancient writer named Paul put it like this:
-
-> "I have been crucified and I no longer live, but a new life lives in me. The life I now live in the body, I live by trust in what loved me and gave itself for me."
->
-> — Galatians 2:20 (adapted)
-
-Whether you take this literally or metaphorically, here's what it means for anyone in the swamp:
+An ancient writer named Paul captured this in Galatians 2:20. Whether you take this literally or metaphorically, here's what it means for anyone in the swamp:
 
 Unpack every phrase:
-- **"I have been crucified"** - Something in you has already died. The old self, the false self, the self that's separated from reality—dead.
-- **"I no longer live"** - The old you is gone. This isn't self-improvement. This is death and resurrection.
-- **"But a new life lives in me"** - The resurrection. New life. Not self-generated. Life-generated.
-- **"The life I now live in the body"** - Still human. Still here. Still embodied. But transformed.
-- **"I live by trust in what loved me and gave itself for me"** - The foundation. Not your performance. Love itself. Radical sacrifice.
+- **"My old self has been crucified with Christ"** - Something in you has already died. The old self, the false self, the ego-driven self—crucified.
+- **"It is no longer I who live"** - The old you is no longer running the show. This isn't self-improvement. This is death and resurrection.
+- **"But Christ lives in me"** - The resurrection. New life. Not self-generated. Christ-generated.
+- **"So I live in this earthly body"** - Still human. Still here. Still embodied. But the source has changed.
+- **"By trusting in the Son of God, who loved me and gave himself for me"** - The foundation. Not your performance. Love itself. Radical sacrifice.
 
 This kind of transformation isn't a once-for-all event that happens and never needs to happen again. The symbolic death in baptism, in therapy, in recovery, in spiritual awakening—all of these point to an ongoing reality we live out across our entire lives.
 
@@ -354,6 +353,11 @@ But slowly, painfully, I started to see: Life wasn't destroying me. It was liber
 ---
 
 ## Original Writing from the Blog
+
+![DyingChangesEverything](https://www.skylerthomas.com/wp-content/uploads/2015/02/DyingChangesEverything.png)
+![DyingChangesEverything2](https://www.skylerthomas.com/wp-content/uploads/2015/02/DyingChangesEverything2.png)
+
+*Old Beach Theater, Downtown St. Pete Beach Copyright © 2014 by SkylerThomas*
 
 THUMP thump...THUMP thump...thump... thump...thum
 

@@ -1,17 +1,16 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-08 00:58:57
+last_updated: 2025-10-08 23:01:44
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 7)
 
-*Last updated: 2025-10-08 00:58:57*
+*Last updated: 2025-10-08 23:01:44*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
 
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -103,9 +102,9 @@ But grace shatters that entire system.
 
 The Apostle Paul writes in Ephesians 2:8-9:
 
-> "For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast."
+> "God saved you by his grace when you believed. And you can't take credit for this; it is a gift from God. Salvation is not a reward for the good things we have done, so none of us can boast about it."
 >
-> — Ephesians 2:8-9 (The Message)
+> — Ephesians 2:8-9 (NLT)
 
 Not by works. Not by trying harder. Not by cleaning yourself up first. By grace. Through faith. A gift.
 
@@ -119,9 +118,9 @@ When Jonah fled, he wasn't seeking freedom—he was seeking autonomy. Control. T
 
 In that belly, in that darkness, Jonah cried out:
 
-> "In my distress I called to the LORD, and he answered me. From the depths of the grave I called for help, and you listened to my cry."
+> "I cried out to the LORD in my great trouble, and he answered me. I called to you from the land of the dead, and LORD, you heard me!"
 >
-> — Jonah 2:2 (The Message)
+> — Jonah 2:2 (NLT)
 
 He didn't clean himself up first. Didn't earn the right to be heard. From the grave of his own making, from the consequences of his own rebellion, he cried out.
 
@@ -157,9 +156,9 @@ Real freedom isn't found in throwing off all restraints. Real freedom is found i
 
 Jesus says in John 8:36:
 
-> "So if the Son sets you free, you will be free indeed."
+> "So if the Son sets you free, you are truly free."
 >
-> — John 8:36 (The Message)
+> — John 8:36 (NLT)
 
 Not freedom to do whatever we want. Freedom to become who we were created to be. Freedom from the tyranny of self. Freedom to live in the flow of love instead of fighting against it.
 
@@ -230,9 +229,9 @@ But when we trust—when we simply turn toward the water and step—God's hand r
 
 Paul captures this in Ephesians 2:4-5:
 
-> "But because of his great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in transgressions—it is by grace you have been saved."
+> "But God is so rich in mercy, and he loved us so much, that even though we were dead because of our sins, he gave us life when he raised Christ from the dead. (It is only by God's grace that you have been saved!)"
 >
-> — Ephesians 2:4-5 (The Message)
+> — Ephesians 2:4-5 (NLT)
 
 Made us alive. Not "helped us get a little better." Not "gave us a boost." Made us alive.
 
@@ -276,17 +275,17 @@ There's a famous story Jesus told about a younger son who demanded his inheritan
 
 From that pigpen, he makes a decision:
 
-> "I will set out and go back to my father and say to him: Father, I have sinned against heaven and against you. I am no longer worthy to be called your son; make me like one of your hired servants."
+> "I will go home to my father and say, 'Father, I have sinned against both heaven and you, and I am no longer worthy of being called your son. Please take me on as a hired servant.'"
 >
-> — Luke 15:18-19 (The Message)
+> — Luke 15:18-19 (NLT)
 
 He's not expecting grace. He's expecting to be a servant at best. He's rehearsing his speech, his apology, his offer to earn his way back.
 
 But watch what happens:
 
-> "But while he was still a long way off, his father saw him and was filled with compassion for him; he ran to his son, threw his arms around him and kissed him."
+> "So he returned home to his father. And while he was still a long way off, his father saw him coming. Filled with love and compassion, he ran to his son, embraced him, and kissed him."
 >
-> — Luke 15:20 (The Message)
+> — Luke 15:20 (NLT)
 
 The father doesn't wait for the apology. Doesn't wait for the son to grovel. While the son is still far off, the father runs.
 
@@ -312,23 +311,23 @@ The religious leaders drag a woman caught in adultery before Jesus. The Law says
 
 Jesus bends down and writes in the dust. Then He says:
 
-> "Let any one of you who is without sin be the first to throw a stone at her."
+> "All right, but let the one who has never sinned throw the first stone!"
 >
-> — John 8:7 (The Message)
+> — John 8:7 (NLT)
 
 One by one, the accusers leave. Starting with the oldest—the ones who've lived long enough to know their own sin.
 
 Finally, it's just Jesus and the woman. And Jesus asks:
 
-> "Woman, where are they? Has no one condemned you?" "No one, sir," she said. "Then neither do I condemn you," Jesus declared. "Go now and leave your life of sin."
+> "Then Jesus stood up again and said to the woman, 'Where are your accusers? Didn't even one of them condemn you?' 'No, Lord,' she said. And Jesus said, 'Neither do I. Go and sin no more.'"
 >
-> — John 8:10-11 (The Message)
+> — John 8:10-11 (NLT)
 
-No condemnation. Not "You're forgiven because you promised never to do it again." Not "You're forgiven because you've suffered enough." Just: "Neither do I condemn you."
+No condemnation. Not "You're forgiven because you promised never to do it again." Not "You're forgiven because you've suffered enough." Just: "Neither do I."
 
 That's grace. Unearned. Undeserved. Freely given.
 
-And notice what follows: "Go now and leave your life of sin." Grace doesn't excuse sin—it empowers transformation. It doesn't say, "Keep living however you want." It says, "You're free now. Free from condemnation. Free from the power of sin. So go live like the free person you are."
+And notice what follows: "Go and sin no more." Grace doesn't excuse sin—it empowers transformation. It doesn't say, "Keep living however you want." It says, "You're free now. Free from condemnation. Free from the power of sin. So go live like the free person you are."
 
 **Zacchaeus: Grace That Seeks the Seeker (Luke 19:1-10)**
 
@@ -338,17 +337,17 @@ But he's curious about Jesus. So he climbs a tree to see Him.
 
 Jesus stops under the tree, looks up, and says:
 
-> "Zacchaeus, come down immediately. I must stay at your house today."
+> "Zacchaeus!" he said. "Quick, come down! I must be a guest in your home today."
 >
-> — Luke 19:5 (The Message)
+> — Luke 19:5 (NLT)
 
 The crowd grumbles: "He has gone to be the guest of a sinner."
 
 But Zacchaeus responds to grace with transformation:
 
-> "Look, Lord! Here and now I give half of my possessions to the poor, and if I have cheated anybody out of anything, I will pay back four times the amount."
+> "I will give half my wealth to the poor, Lord, and if I have cheated people on their taxes, I will give them back four times as much!"
 >
-> — Luke 19:8 (The Message)
+> — Luke 19:8 (NLT)
 
 Jesus didn't demand restitution first. He offered relationship first. And the relationship produced transformation.
 
@@ -366,11 +365,7 @@ Zacchaeus wanted to see Jesus more than he wanted to maintain his reputation. He
 
 ## The Core Scripture Truth
 
-Here's the theological bedrock of everything we're exploring:
-
-> "For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast."
->
-> — Ephesians 2:8-9 (The Message)
+Here's the theological bedrock of everything we're exploring in Ephesians 2:8-9:
 
 Let's unpack this verse phrase by phrase, because it changes everything.
 

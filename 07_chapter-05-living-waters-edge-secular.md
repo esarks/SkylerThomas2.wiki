@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2198
-last_updated: 2025-10-08 00:58:56
+last_updated: 2025-10-08 23:01:43
 ---
 
 # Out of the Swamp: How I found TRUTH (Chapter 5)
-*Last updated: 2025-10-08 00:58:56*
+*Last updated: 2025-10-08 23:01:43*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
 
 [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
-*(Right-click to open in new tab)*
 
 ---
 
@@ -240,49 +239,9 @@ Life-giving—without it, we're spiritually dead. Cleansing—it washes away wha
 
 Philip Yancey captures this beautifully:
 
-> "Grace means there is nothing we can do to make God love us more—and nothing we can do to make God love us less. Grace means that God already loves us as much as an infinite God can possibly love."
+> "Jesus replied, "Anyone who drinks this water will soon become thirsty again. But those who drink the water I give will never be thirsty again. It becomes a fresh, bubbling spring within them, giving them eternal life.""
 >
-> — Philip Yancey, *What's So Amazing About Grace?*
-
-The water's edge is where we come face to face with grace. Not as concept. Not as theology. But as reality.
-
-As tangible as the river in front of us. As real as water on skin.
-
-**2. The Edge as the Place of Encounter**
-
-Edges matter in sacred stories. Thresholds. Boundaries. The places where one thing ends and another begins. The water's edge is one of those sacred thresholds—a place where ordinary and extraordinary seem to touch, where people meet what's Real.
-
-**Want to hear a story about this?**
-
-There's an ancient account in the Gospel of John, chapter 4, about a woman who came to a well at noon—the hottest time of day, when nobody else would be there. She was hiding from judgment, carrying shame from five failed marriages.
-
-And she met someone there. Someone who offered her something she didn't expect:
-
-> "When a Samaritan woman came to draw water, Jesus said to her, 'Will you give me a drink?' (His disciples had gone into the town to buy food.) The Samaritan woman said to him, 'You are a Jew and I am a Samaritan woman. How can you ask me for a drink?' (For Jews do not associate with Samaritans.)"
->
-> — John 4:7-9 (The Message)
-
-This encounter happens at high noon—the harshest part of the day. But she comes then precisely because she's avoiding everyone else. Five marriages have failed. She's now living with a man who isn't her husband. The whole town knows. They whisper. Judge.
-
-So she comes when she won't have to face them.
-
-And there, at the well—at the water's edge—she finds Jesus.
-
-He does something scandalous right from the start: He speaks to her. Jews don't speak to Samaritans. Men don't speak to women they're not related to. Rabbis don't speak to women of questionable reputation.
-
-But Jesus does all three. Shatters every social boundary with a simple request: "Will you give me a drink?"
-
-She's shocked. "You are a Jew and I am a Samaritan woman. How can you ask me for a drink?"
-
-But Jesus doesn't engage the cultural debate. He goes deeper: "If you knew the gift of God and who it is that asks you for a drink, you would have asked him and he would have given you living water."
-
-She looks at the well. Deep, stone-lined, requiring a rope and bucket to access. She looks at Jesus. He has no bucket, no rope, nothing to draw with. "Sir, you have nothing to draw with and the well is deep. Where can you get this living water?"
-
-She's thinking practically. Literally. She needs actual water for actual thirst. But Jesus is offering something deeper:
-
-> "Everyone who drinks this water will be thirsty again, but whoever drinks the water I give them will never thirst. Indeed, the water I give them will become in them a spring of water welling up to eternal life."
->
-> — John 4:13-14 (The Message)
+> — John 4:13-14 (NLT)
 
 The conversation shifts. Jesus asks about her husband. She tries to deflect: "I have no husband."
 
@@ -312,9 +271,9 @@ That's what happens at the water's edge.
 
 Or consider another story from the book of Joshua. Ancient Israel stood on the edge of the promised land after wandering forty years. Between them and the promise: the Jordan River. And it's not just flowing—it's flooding:
 
-> "Now the Jordan is at flood stage all during harvest. Yet as soon as the priests who carried the ark reached the Jordan and their feet touched the water's edge, the water from upstream stopped flowing. It piled up in a heap a great distance away... So the people crossed over."
+> "It was the harvest season, and the Jordan was overflowing its banks. But as soon as the feet of the priests who were carrying the Ark touched the water at the river's edge, the water above that point began backing up a great distance away... And all the people crossed over."
 >
-> — Joshua 3:15-16 (The Message)
+> — Joshua 3:15-16 (NLT)
 
 God gives Joshua strange instructions: Have the priests carrying the ark of the covenant step into the water. Not after it parts. Before. While it's still flooding.
 
@@ -402,9 +361,9 @@ Even Jesus was baptized. Think about that. Jesus—who had no sin, no swamp, no 
 
 When John the Baptist tried to stop Him, saying, "I need to be baptized by you, and you're coming to me?" Jesus replied:
 
-> "Let it be so now; it is proper for us to do this to fulfill all righteousness."
+> "It should be done, for we must carry out all that God requires."
 >
-> — Matthew 3:15 (The Message, adapted)
+> — Matthew 3:15 (NLT)
 
 If Jesus—perfect, sinless Jesus—chose baptism as an act of obedience, how much more do we need it?
 
@@ -414,15 +373,15 @@ Baptism isn't optional. It's not a suggestion for "super Christians" or somethin
 
 After His resurrection, Jesus gave this instruction to His followers:
 
-> "Go out and train everyone you meet, far and near, in this way of life, marking them by baptism in the threefold name: Father, Son, and Holy Spirit."
+> "Therefore, go and make disciples of all the nations, baptizing them in the name of the Father and the Son and the Holy Spirit."
 >
-> — Matthew 28:19 (The Message)
+> — Matthew 28:19 (NLT)
 
 And on the day of Pentecost, when people asked Peter, "What should we do?" his answer was clear:
 
-> "Change your life. Turn to God and be baptized, each of you, in the name of Jesus Christ, so your sins are forgiven. Receive the gift of the Holy Spirit."
+> "Each of you must repent of your sins and turn to God, and be baptized in the name of Jesus Christ for the forgiveness of your sins. Then you will receive the gift of the Holy Spirit."
 >
-> — Acts 2:38 (The Message)
+> — Acts 2:38 (NLT)
 
 Baptism is tied to repentance, forgiveness, and the gift of the Holy Spirit. It's not just a symbol—it's a spiritual transaction. A marker. A threshold.
 
@@ -436,9 +395,9 @@ Baptism is the ritual of the water's edge. It's the physical enactment of what h
 
 This isn't just metaphor. Paul says it's mystically, spiritually real:
 
-> "We were therefore buried with him through baptism into death in order that, just as Christ was raised from the dead through the glory of the Father, we too may live a new life. For if we have been united with him in a death like his, we will certainly also be united with him in a resurrection like his."
+> "For we died and were buried with Christ by baptism. And just as Christ was raised from the dead by the glorious power of the Father, now we also may live new lives. Since we have been united with him in his death, we will also be raised to life as he was."
 >
-> — Romans 6:4-5 (The Message)
+> — Romans 6:4-5 (NLT)
 
 When you go under the water, you're united with Christ in His death. When you come up, you're united with Him in His resurrection. Your story becomes part of His story. Your death and resurrection echo His.
 
@@ -490,17 +449,17 @@ This is the tender, terrifying heart of the chapter.
 
 Think about Jesus washing the disciples' feet in John 13:
 
-> "He came to Simon Peter, who said to him, 'Lord, are you going to wash my feet?' Jesus replied, 'You do not realize now what I am doing, but later you will understand.' 'No,' said Peter, 'you shall never wash my feet.' Jesus answered, 'Unless I wash you, you have no part with me.'"
+> "When Jesus came to Simon Peter, Peter said to him, 'Lord, are you going to wash my feet?' Jesus replied, 'You don't understand now what I am doing, but someday you will.' 'No,' Peter protested, 'you will never ever wash my feet!' Jesus replied, 'Unless I wash you, you won't belong to me.'"
 >
-> — John 13:6-8 (The Message)
+> — John 13:6-8 (NLT)
 
 It's the night before His crucifixion. Jesus knows what's coming. And He takes off His outer garment, wraps a towel around His waist, pours water into a basin, and begins washing their feet.
 
-Peter's reaction is classic: "No, you shall never wash my feet!"
+Peter's reaction is classic: "No, you will never ever wash my feet!"
 
 Why? Because it's humiliating. The Master shouldn't serve the servant. The clean shouldn't touch the dirty. This is backwards. Wrong. Uncomfortable.
 
-But Jesus says something profound: "Unless I wash you, you have no part with me."
+But Jesus says something profound: "Unless I wash you, you won't belong to me."
 
 Let that sink in. Unless I wash you. Not "unless you wash yourself." Not "unless you clean up first." Unless I wash you.
 
@@ -542,33 +501,33 @@ You can be stepping toward the water and still be covered in swamp mud. That's n
 
 Here's where I need to be straight with you about something from scripture.
 
-There's an invitation—words spoken by Jesus himself—that speaks directly to this moment:
+There's an ancient invitation—spoken through a prophet centuries before Jesus—that speaks directly to this moment:
 
-> "Come to me, all you who are weary and burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light."
+> "Is anyone thirsty? Come and drink—even if you have no money! Come, take your choice of wine or milk—it's all free!"
 >
-> — Matthew 11:28-30 (The Message)
+> — Isaiah 55:1 (NLT)
 
-*Come, all you who are weary and burdened.*
+*Come, all you who are thirsty.*
 
-Burned out. Swamp-stuck. Performance-exhausted.
+Parched. Desperate. Empty-handed.
 
 That's you. That's me.
 
-And the voice says: Come.
+And the voice says: Come to the waters.
 
-Not "clean up first." Not "try harder." Just come. As you are. Muck and all.
+Not "pay first." Not "earn it." Not "prove you deserve it." Just come. Thirsty. Broke. Covered in swamp mud.
 
-And I will give you rest.
+The water doesn't cost anything. It's free. It's already there, waiting.
 
-And there's another invitation, spoken at a festival in Jerusalem:
+And there's another invitation, spoken by Jesus at a festival in Jerusalem:
 
-> "On the last and greatest day of the festival, Jesus stood and said in a loud voice, 'Let anyone who is thirsty come to me and drink. Whoever believes in me, as Scripture has said, rivers of living water will flow from within them.'"
+> "On the last day, the climax of the festival, Jesus stood and shouted to the crowds, 'Anyone who is thirsty may come to me! Anyone who believes in me may come and drink! For the Scriptures declare, "Rivers of living water will flow from his heart."'"
 >
-> — John 7:37-38 (The Message)
+> — John 7:37-38 (NLT)
 
 Let this sink in slowly.
 
-**"Let anyone who is thirsty come":**
+**"Anyone who is thirsty may come to me":**
 
 Not anyone who's good enough. Not anyone who's cleaned up. Not anyone who's figured it out. Not anyone who's earned it.
 
@@ -576,7 +535,7 @@ Anyone who's thirsty.
 
 Are you thirsty? Parched. Dry. Desperate for something that will actually satisfy. Then you qualify. That's the only requirement: thirst.
 
-**"Come to me and drink":**
+**"Anyone who believes in me may come and drink":**
 
 Not come to religion. Not come to rules. Not come to a system or a program or a set of principles.
 
@@ -584,7 +543,7 @@ Come to Me. Jesus. Person. Presence. The source of living water.
 
 And drink. Receive. Take in. Stop trying to earn it and just receive it. Open your mouth and let the water in. Let it quench the thirst you've been carrying for years.
 
-**"Rivers of living water will flow from within them":**
+**"Rivers of living water will flow from his heart":**
 
 Not a trickle. Rivers. Plural. Not scarcity—abundance. Not barely enough—overflowing.
 
@@ -598,7 +557,7 @@ Living water equals the Holy Spirit. God's very presence dwelling in you. Not vi
 
 This is the promise at the water's edge: You will be filled. Not just cleaned. Filled. With God's Spirit. God's life. God's love. And it will flow from you like a river—life-giving, cleansing, healing—to everyone around you.
 
-The invitation stands: "Let anyone who is thirsty come to me and drink."
+The invitation stands: "Anyone who is thirsty may come to me! Anyone who believes in me may come and drink!"
 
 Come to the water's edge. Come as you are—muddy, ashamed, broken, desperate. Come thirsty. And drink.
 
