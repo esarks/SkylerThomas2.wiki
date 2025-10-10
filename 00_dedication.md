@@ -16,6 +16,8 @@ it's everything.
 
 This is your story too.
 
+And most important, to my loving wife and children who didn't leave me when things got at their worst.  You make life pure joy.
+
 ---
 
 *"You have made us for yourself, O Lord,
