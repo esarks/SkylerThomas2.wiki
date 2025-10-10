@@ -18,7 +18,7 @@ You can stream each song directly from the website, where you'll also find:
 
 ## QR Code Access
 
-*[Note: Include a QR code here that links directly to skylerthomas.com/songs]*
+![Scan to access all songs at skylerthomas.com/songs](songs-qr-code.png)
 
 Scan this QR code with your smartphone camera to instantly access all the songs.
 

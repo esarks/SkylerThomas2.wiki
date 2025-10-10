@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""
+Convert manuscript to DOCX format for Amazon KDP
+Removes all metadata, timestamps, and tags
+"""
+
+from docx import Document
+from docx.shared import Pt, Inches
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+import re
+import os
+
+def clean_markdown_line(line):
+    """Remove markdown formatting and convert to plain text"""
+    # Remove HTML/images
+    line = re.sub(r'<[^>]+>', '', line)
+    # Remove links but keep text (but not image links - they start with !)
+    line = re.sub(r'(?<!\!)\[([^\]]+)\]\([^\)]+\)', r'\1', line)
+    # Keep bold/italic markers for now - we'll handle them in formatting
+    return line.strip()
+
+def is_image_line(line):
+    """Check if line is an image markdown"""
+    return line.strip().startswith('![') and '](' in line
+
+def is_metadata_line(line):
+    """Check if line is metadata that should be skipped"""
+    if line.startswith('---'):
+        return True
+    if line.startswith('wp_post_id:'):
+        return True
+    if line.startswith('last_updated:'):
+        return True
+    if line.startswith('*Last updated:'):
+        return True
+    return False
+
+def parse_markdown_to_docx(md_file, output_docx):
+    """Convert markdown to DOCX with proper formatting"""
+    print(f"\nConverting to DOCX: {os.path.basename(md_file)}")
+
+    # Read markdown
+    with open(md_file, 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+
+    # Create document
+    doc = Document()
+
+    # Set up page (6x9 inches)
+    section = doc.sections[0]
+    section.page_height = Inches(9)
+    section.page_width = Inches(6)
+    section.left_margin = Inches(0.75)
+    section.right_margin = Inches(0.75)
+    section.top_margin = Inches(0.75)
+    section.bottom_margin = Inches(0.75)
+
+    # Define styles
+    style = doc.styles['Normal']
+    font = style.font
+    font.name = 'Times New Roman'
+    font.size = Pt(11)
+
+    # Process lines
+    i = 0
+    in_frontmatter = False
+    skip_next_empty = False
+
+    while i < len(lines):
+        line = lines[i].rstrip()
+
+        # Skip metadata section
+        if line == '---':
+            if not in_frontmatter:
+                in_frontmatter = True
+                i += 1
+                continue
+            else:
+                in_frontmatter = False
+                i += 1
+                skip_next_empty = True
+                continue
+
+        if in_frontmatter or is_metadata_line(line):
+            i += 1
+            continue
+
+        # Skip empty lines right after frontmatter
+        if skip_next_empty and not line:
+            i += 1
+            skip_next_empty = False
+            continue
+
+        skip_next_empty = False
+
+        # Clean the line
+        clean_line = clean_markdown_line(line)
+
+        if not clean_line:
+            i += 1
+            continue
+
+        # Main heading (H1) - Chapter titles
+        if line.startswith('# '):
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            run = p.add_run(clean_line[2:])
+            run.font.size = Pt(20)
+            run.font.bold = True
+            doc.add_paragraph()  # Space after
+            i += 1
+            continue
+
+        # Section heading (H2)
+        elif line.startswith('## '):
+            doc.add_paragraph()  # Space before
+            p = doc.add_paragraph()
+            run = p.add_run(clean_line[3:])
+            run.font.size = Pt(16)
+            run.font.bold = True
+            i += 1
+            continue
+
+        # Subsection (H3)
+        elif line.startswith('### '):
+            p = doc.add_paragraph()
+            run = p.add_run(clean_line[4:])
+            run.font.size = Pt(13)
+            run.font.bold = True
+            i += 1
+            continue
+
+        # Blockquote
+        elif line.startswith('> '):
+            # Collect full blockquote
+            quote_lines = []
+            while i < len(lines) and lines[i].startswith('> '):
+                quote_lines.append(clean_markdown_line(lines[i][2:]))
+                i += 1
+            quote_text = ' '.join(quote_lines)
+
+            p = doc.add_paragraph()
+            p.paragraph_format.left_indent = Inches(0.5)
+            p.paragraph_format.right_indent = Inches(0.5)
+            run = p.add_run(quote_text)
+            run.font.italic = True
+            run.font.size = Pt(10)
+            continue
+
+        # Bullet list
+        elif line.startswith('- ') or line.startswith('* '):
+            p = doc.add_paragraph(clean_line[2:], style='List Bullet')
+            i += 1
+            continue
+
+        # Numbered list
+        elif re.match(r'^\d+\.\s', line):
+            text = re.sub(r'^\d+\.\s', '', clean_line)
+            p = doc.add_paragraph(text, style='List Number')
+            i += 1
+            continue
+
+        # Horizontal rule
+        elif line.startswith('---'):
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.add_run('* * *')
+            i += 1
+            continue
+
+        # Image
+        elif is_image_line(line):
+            # Extract image path: ![alt text](path)
+            match = re.search(r'!\[([^\]]*)\]\(([^\)]+)\)', line)
+            if match:
+                alt_text = match.group(1)
+                image_path = match.group(2)
+
+                # Get the directory of the markdown file
+                md_dir = os.path.dirname(md_file)
+                full_image_path = os.path.join(md_dir, image_path)
+
+                # If image exists, add it to document
+                if os.path.exists(full_image_path):
+                    p = doc.add_paragraph()
+                    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                    run = p.add_run()
+                    # Add image with width of 2.5 inches (good size for QR code)
+                    run.add_picture(full_image_path, width=Inches(2.5))
+                    # Add alt text as caption below
+                    if alt_text:
+                        p = doc.add_paragraph()
+                        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                        run = p.add_run(alt_text)
+                        run.font.size = Pt(9)
+                        run.font.italic = True
+            i += 1
+            continue
+
+        # Regular paragraph
+        else:
+            # Check for bold paragraph (starts with **)
+            if line.startswith('**') and line.endswith('**'):
+                p = doc.add_paragraph()
+                run = p.add_run(clean_line.strip('*'))
+                run.font.bold = True
+                i += 1
+                continue
+
+            # Regular paragraph with possible inline formatting
+            p = doc.add_paragraph()
+
+            # Handle inline bold and italic
+            parts = re.split(r'(\*\*.*?\*\*|\*.*?\*)', clean_line)
+            for part in parts:
+                if not part:
+                    continue
+                if part.startswith('**') and part.endswith('**'):
+                    run = p.add_run(part.strip('*'))
+                    run.font.bold = True
+                elif part.startswith('*') and part.endswith('*'):
+                    run = p.add_run(part.strip('*'))
+                    run.font.italic = True
+                else:
+                    p.add_run(part)
+
+            i += 1
+
+    # Save document
+    doc.save(output_docx)
+    size_kb = os.path.getsize(output_docx) / 1024
+    print(f"✓ Created: {os.path.basename(output_docx)} ({size_kb:.1f} KB)")
+
+def main():
+    """Create DOCX files for KDP publishing"""
+    print("\n" + "="*70)
+    print("CREATING DOCX FILES FOR AMAZON KDP")
+    print("="*70)
+    print("\nFormat: 6\" x 9\" with 0.75\" margins")
+    print("Font: Times New Roman 11pt")
+    print("All metadata and timestamps removed\n")
+
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    kdp_dir = os.path.join(os.path.dirname(base_dir), 'skylerthomas2', 'KDP')
+
+    # Create complete manuscript DOCX
+    complete_md = os.path.join(kdp_dir, 'COMPLETE-MANUSCRIPT.md')
+    output_docx = os.path.join(kdp_dir, 'OUT-OF-THE-SWAMP-COMPLETE.docx')
+
+    if os.path.exists(complete_md):
+        parse_markdown_to_docx(complete_md, output_docx)
+    else:
+        print(f"ERROR: {complete_md} not found")
+
+    print("\n" + "="*70)
+    print("✓ SUCCESS!")
+    print("="*70)
+    print(f"\nCreated: OUT-OF-THE-SWAMP-COMPLETE.docx")
+    print(f"Location: {output_docx}")
+    print("\n📚 This DOCX is ready for Amazon KDP!")
+    print("   - Upload as-is for paperback")
+    print("   - Or import to Kindle Create for ebook")
+    print("="*70 + "\n")
+
+if __name__ == "__main__":
+    main()
