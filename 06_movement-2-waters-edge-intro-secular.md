@@ -1,10 +1,11 @@
 ---
 wp_post_id: 2193
-last_updated: 2025-10-09 00:46:33
+last_updated: 2025-10-10 08:57:57
 ---
 
-# Out of the Swamp: How I found TRUTH (Movement 2)
-*Last updated: 2025-10-09 00:46:33*
+# Out of the Swamp: How I Found Truth (Movement 2)
+
+*Last updated: 2025-10-10 08:57:57*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
@@ -139,5 +140,81 @@ One step at a time.
 Grace is deeper than you know. Wider than you can measure. Stronger than your shame. More faithful than you've dared to hope.
 
 At the water's edge, you're about to discover just how amazing grace really is.
+
+---
+
+## Entering This Movement
+
+Before you wade into these four chapters, pause here at the water's edge. Look at where you've been. Feel where you are. Prepare for what comes next.
+
+**Look back at the swamp.**
+
+You've come through Movement 1. That wasn't easy. You got honest. You named the swamp. You cried out. You made the decision. You let something die.
+
+That took courage. Real courage. Not the kind that pretends to be strong, but the kind that admits weakness.
+
+Don't minimize what you did. Don't rush past it. You stepped out of the swamp. That matters.
+
+**Look at where you are now.**
+
+You're at the edge of the water. Still carrying the mud from the swamp. Still smelling like the muck you just escaped. Still a little shaky from the journey.
+
+You're in liminal space. The in-between. Not swamp anymore, but not healed yet either.
+
+This is uncomfortable. Liminal space always is. Because you're between identities—no longer who you were, not yet who you're becoming.
+
+But this is also sacred space. Because this is where grace does its most transforming work.
+
+**What this movement requires:**
+
+Movement 1 required honesty. You had to stop pretending and get real about the swamp.
+
+Movement 2 requires receptivity. You have to let yourself be washed, held, healed. You have to receive what you can't earn.
+
+That's harder than it sounds.
+
+Because everything in you wants to clean yourself up first. To prove you're worthy of grace. To do something to deserve the healing.
+
+But grace doesn't work that way. Grace says: Come as you are. Receive what you can't earn. Let yourself be loved.
+
+Can you do that?
+
+Can you step into the water without trying to clean yourself up first?
+
+Can you receive grace even though you don't deserve it?
+
+Can you let yourself be known—really known, mud and all—and still believe you're loved?
+
+That's the work of Movement 2.
+
+**The woman at the well knew this.**
+
+She came to draw water at noon—the hottest time of day, when nobody else would be there. She was hiding from judgment, carrying shame from five failed marriages.
+
+And she met Someone there who offered "living water"—water that becomes a spring welling up to eternal life.
+
+She tried to deflect. To change the subject. To avoid being fully known.
+
+But He kept bringing her back to the truth: I see you. All of you. And I'm offering you living water anyway.
+
+Being truly known and truly loved—that's what she discovered at the well.
+
+That's what you're about to discover at the water's edge.
+
+**One question before you begin:**
+
+Are you willing to be known?
+
+Not the version of yourself you present to the world. But the real you. The one who's been hiding in the swamp. The one who's afraid of being rejected. The one who's convinced there's not enough grace for them.
+
+Are you willing to let grace see all of that? And trust that it's enough?
+
+If you are—even tentatively, even uncertainly—then you're ready.
+
+The water is here. The invitation is extended. Grace is waiting.
+
+*Wade in. One step at a time. The water's not going to hurt you. It's going to heal you.*
+
+*When you're ready, turn to Chapter 5: Living Waters Edge.*
 
 ---

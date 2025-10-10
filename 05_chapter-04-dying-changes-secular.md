@@ -1,13 +1,20 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-09 00:46:32
+last_updated: 2025-10-10 08:57:56
 ---
 
-# Out of the Swamp: How I found TRUTH (Chapter 4)
-*Last updated: 2025-10-09 00:46:32*
+# Out of the Swamp: How I Found Truth (Chapter 4)
+
+*Last updated: 2025-10-10 08:57:56*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything
+
+> "I have been crucified with Christ and I no longer live,
+> but Christ lives in me."
+> — Galatians 2:20
+
+---
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
@@ -76,10 +83,9 @@ The writing that follows came from my two deaths—once to my old self, once to 
 Before resurrection, there must be a tomb.
 
 ---
-
 ## Key Themes
 
-**1. Death as Transformation**
+### 1. Death as Transformation
 
 Death in spiritual literature is rarely just biological cessation. It's transformation. Passage. Transition.
 
@@ -91,9 +97,9 @@ Here are the different kinds of death we experience:
 
 Dallas Willard says that transformation requires this kind of death:
 
-> "The greatest issue facing the world today, with all its heartbreaking needs, is whether those who, by profession or culture, are identified as 'people of conscience' will become practitioners of love—students, apprentices—steadily learning how to live the life of wholeness into every corner of human existence. Will they break out of their isolation to be a mighty force for good on earth, drawing the hearts and bodies of the world toward healing with the irresistible power of love?"
+> "The greatest issue facing the world today, with all its heartbreaking needs, is whether those who, by profession or culture, are identified as 'Christians' will become disciples – students, apprentices, practitioners – of Jesus Christ, steadily learning from him how to live the life of the Kingdom of the Heavens into every corner of human existence."
 >
-> — Dallas Willard, *The Divine Conspiracy* (adapted)
+> — Dallas Willard, *The Great Omission*
 
 The death of my performance, the good and the bad, felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled under the weight of my own moral failure, I didn't know who I was.  Would I lose my family?  Would I lose my job? Would I lose my purpose?
 
@@ -107,13 +113,19 @@ But here's what I didn't understand then: God wasn't destroying me out of anger.
 
 The false self had to die so the true self could begin to live.
 
-**2. The Death of the False Self**
+But what exactly has to die? What is it that transformation requires us to release? The answer is painful but freeing: the false self we've been performing has to go.
+
+### 2. The Death of the False Self
 
 The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain. Richard Rohr contrasts the true self (the person you were created to be, your authentic essence) with the false self (the person you think you need to be to survive, to be loved, to matter).
 
-> "The false self is who we think we are. It is our mental self-image and social agreement, which most people spend their whole lives living up to—or down to. It is all a fictional creation. The true self is who we objectively are from the beginning, in the deepest pattern of our being. It is our substantial self, who we are in our unique DNA, and our absolute core, where wholeness dwells. Thus, for the True Self, there is nothing to prove and nothing to protect. It lives in conscious connection with what's Real."
+The false self is who we think we are—our mental self-image and social agreement, which most people spend their whole lives living up to or down to. It is all a fictional creation. The true self is who we objectively are from the beginning, in the deepest pattern of our being.
+
+Richard Rohr writes:
+
+> "There is nothing to prove and nothing to protect. I am who I am and it's enough."
 >
-> — Richard Rohr, *Immortal Diamond* (adapted)
+> — Richard Rohr, *Immortal Diamond*
 
 The false self is built on:
 - What people expect
@@ -129,9 +141,9 @@ The false self says:
 
 Thomas Merton understood this deeply:
 
-> "Every one of us is shadowed by an illusory person: a false self. We are not very good at recognizing illusions, least of all the ones we cherish about ourselves. This is the man I want myself to be but who cannot exist, because Reality does not know anything about him. And to be unknown of Reality is altogether too much privacy. My false and private self is the one who wants to exist outside the reach of truth and love—outside of reality and outside of life. And such a self cannot help but be an illusion."
+> "Every one of us is shadowed by an illusory person: a false self. This is the man I want myself to be but who cannot exist, because God does not know anything about him. And to be unknown of God is altogether too much privacy."
 >
-> — Thomas Merton, *New Seeds of Contemplation* (adapted)
+> — Thomas Merton, *New Seeds of Contemplation*
 
 The death of the false self is terrifying because it feels like losing yourself.
 
@@ -145,7 +157,7 @@ But you're not losing yourself. You're losing the prison you've been living in.
 | Image-management | Authenticity |
 | Exhausting | Life-giving |
 
-**3. Dying to Control, Certainty, Performance**
+### 3. Dying to Control, Certainty, Performance
 
 Control is one of the hardest things to surrender. We want to manage outcomes. Predict futures. Protect ourselves from pain.
 
@@ -161,11 +173,7 @@ The death of control feels like freefall.
 
 But it's not. It's falling into the arms of what's been holding you all along—the reality that you were never actually in control, and that's okay.
 
-Henri Nouwen, in his own descent into vulnerability, wrote:
-
-> "The spiritual life is not a life before, after, or beyond our everyday existence. No, the spiritual life can only be real when it is lived in the midst of the pains and joys of the here and now. We cannot search for spiritual things as if they had nothing to do with the material world. All things—a glass of water, a walk in the woods, a chair, a table—are spiritual. Life is visible and present in all things. To live a spiritual life means to fully claim our daily existence."
->
-> — Henri Nouwen, *The Inner Voice of Love* (adapted)
+The spiritual life can only be real when it is lived in the midst of the pains and joys of the here and now. All things—a glass of water, a walk in the woods, a chair, a table—are spiritual. To live a spiritual life means to fully claim our daily existence, right here in the freefall.
 
 **Dying to Certainty:**
 
@@ -181,13 +189,17 @@ You can't earn love. You can't perform your way to acceptance. Every effort to p
 
 Brennan Manning exposed this trap:
 
-> "My deepest awareness of myself is that I am deeply loved and I have done nothing to earn it or deserve it. The impostor is the false self shaped by others' expectations. The death of the impostor is the beginning of life. We don't have to be smart, successful, or accomplished enough. We simply have to be real."
+> "My deepest awareness of myself is that I am deeply loved by Jesus Christ and I have done nothing to earn it or deserve it."
 >
-> — Brennan Manning, *Abba's Child* (adapted)
+> — Brennan Manning, *The Ragamuffin Gospel*
+
+The impostor is the false self shaped by others' expectations. The death of the impostor is the beginning of life. We don't have to be smart, successful, or accomplished enough. We simply have to be real.
 
 The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're human.
 
-**4. Why Resurrection Requires a Tomb**
+Letting go of control, certainty, and performance creates space for something new. But there's a space between the death and the new life—a tomb we must enter before resurrection can come.
+
+### 4. Why Resurrection Requires a Tomb
 
 You can't be raised unless you've died. You can't experience transformation unless you've been in the darkness.
 
@@ -197,9 +209,9 @@ We want instant transformation: decision one moment, new life the next. We want 
 
 C.S. Lewis understood this paradox of death and life:
 
-> "The principle runs through all life from top to bottom. Give up yourself, and you will find your real self. Lose your life and you will save it. Submit to death, death of your ambitions and favourite wishes every day and death of your whole body in the end: submit with every fibre of your being, and you will find eternal life. Keep back nothing. Nothing that you have not given away will ever be really yours. Nothing in you that has not died will ever be raised from the dead. Look for yourself, and you will find in the long run only hatred, loneliness, despair, rage, ruin, and decay. But look for what's Real and you will find it, and with it everything else thrown in."
+> "The principle runs through all life from top to bottom. Give up your self, and you will find your real self. Lose your life and you will save it. Submit to death, death of your ambitions and favourite wishes every day and death of your whole body in the end: submit with every fibre of your being, and you will find eternal life. Keep back nothing. Nothing that you have not given away will ever be really yours. Nothing in you that has not died will ever be raised from the dead. Look for yourself, and you will find in the long run only hatred, loneliness, despair, rage, ruin, and decay. But look for Christ and you will find Him, and with Him everything else thrown in."
 >
-> — C.S. Lewis, *Mere Christianity* (adapted)
+> — C.S. Lewis, *Mere Christianity*
 
 This is the hardest part: living in the tomb. You've let the old self die. The false identity is gone. The illusions are shattered. The performance has stopped.
 
@@ -214,16 +226,13 @@ But here's the promise: the tomb is not the end. It never was. It's the passage 
 *What version of yourself needs to die so your true self can emerge?*
 
 ---
-
 ## Stories of Death and Transformation
 
 **The Phoenix Process:**
 
-Elizabeth Lesser calls this "the phoenix process"—the experience of going through fire and being transformed:
+Elizabeth Lesser, in *Broken Open: How Difficult Times Can Help Us Grow*, calls this "the phoenix process"—the experience of going through fire and being transformed.
 
-> "If you're in a spiritual crash, you have to decide whether to resist it or surrender to it. This is the holy ground of transformation—the dark, messy, terrifying part of the journey where you let the old you die so the new you can be born."
->
-> — Elizabeth Lesser, *Broken Open: How Difficult Times Can Help Us Grow*
+If you're in a spiritual crash, you have to decide whether to resist it or surrender to it. This is the holy ground of transformation—the dark, messy, terrifying part of the journey where you let the old you die so the new you can be born.
 
 The spiritual crash. That's what the swamp is. That's what brought you to this chapter.
 
@@ -239,17 +248,27 @@ But it's also where the new you is born.
 
 **Jesus in Gethsemane:**
 
-In one of the most honest moments in spiritual literature, Jesus—facing death—prays with brutal vulnerability:
+It's night. The Passover meal is finished. Jesus leads His disciples to an olive grove called Gethsemane—a familiar place, a place He's gone before to pray. But tonight is different. Tonight, the weight of what's coming presses down on Him with crushing force.
+
+He takes Peter, James, and John a little farther into the garden. And then He tells them something He's never said before: "My soul is crushed with grief to the point of death."
+
+Not "I'm concerned about tomorrow." Not "This will be difficult." Soul-crushed. To the point of death.
+
+He leaves them and goes a little farther—alone now—and falls face-down on the ground. In one of the most honest moments in all of spiritual literature, Jesus prays with brutal vulnerability:
 
 > "He went on a little farther and bowed with his face to the ground, praying, 'My Father! If it is possible, let this cup of suffering be taken away from me. Yet I want your will to be done, not mine.'"
 >
 > — Matthew 26:39 (NLT)
 
-This is crucial: Jesus didn't want to die. He didn't spiritualize it. Didn't pretend it was easy. He asked for another way. He sweat blood, begging for escape.
+This is crucial: Jesus didn't want to die. He didn't spiritualize it. Didn't pretend it was noble or easy. He asked for another way—desperately, repeatedly. Luke says His sweat became like drops of blood falling to the ground. The anguish was so intense it manifested physically.
 
-But then: "Not what I want. You, what do you want?"
+"If it is possible... take this cup away."
 
-That's the death that changes everything. The death of His will. His preference. His desire to avoid pain. Surrendered to a larger reality, a deeper trust.
+He's begging for escape. For a different plan. For relief from what He knows is coming: betrayal, abandonment, torture, the cross. And beyond the physical suffering—the spiritual horror of bearing the full weight of humanity's sin, of being separated from the Father.
+
+But then, in the midst of that crushing anguish: "Yet I want your will to be done, not mine."
+
+That's the death that changes everything. Not the death on the cross—that comes later. This is the death in the garden. The death of His will. His preference. His desire to avoid pain. Surrendered to a larger reality, a deeper trust.
 
 And because He died that death in the garden before He died the death on the cross, resurrection was possible.
 
@@ -300,7 +319,6 @@ But Brown reveals the truth: love grows from the offering of our vulnerable, pow
 What if the very thing you're most afraid to look at is exactly what needs to die so you can truly live?
 
 ---
-
 ## A Deeper Truth
 
 All these stories—from Elizabeth Lesser to Jesus to Paul to Brené Brown—point to the same reality: transformation requires death. Not metaphorical "letting go" or positive thinking. Actual death of something that's been alive in you.
@@ -329,7 +347,6 @@ The child who committed to change believed. The teenager questioned. The young a
 Each stage of life requires its own deaths, its own resurrections. We're not repeating the initial transformation—we're living into the fullness of what that transformation means, layer by layer, death by death, resurrection by resurrection.
 
 ---
-
 ## The Wayfarer Moment
 
 **You can't be resurrected until you're willing to die. Transformation requires surrender of the self we've been protecting.**
@@ -340,9 +357,11 @@ But the wayfarer learns: Death is passage. The tomb isn't the end; it's the womb
 
 Richard Rohr describes this transformative death:
 
-> "We do not think ourselves into new ways of living, we live ourselves into new ways of thinking. The most courageous thing we will ever do is to bear humbly the mystery of our own reality. Your False Self is who you think you are. Your True Self is who you are in the deepest pattern of existence. The goal is to die before you die, so that when you finally do die, you've learned how to die. This dying isn't death, it's freedom."
+> "We do not think ourselves into new ways of living, we live ourselves into new ways of thinking."
 >
-> — Richard Rohr, *Falling Upward* (adapted)
+> — Richard Rohr, *Falling Upward*
+
+The most courageous thing we will ever do is to bear humbly the mystery of our own reality. Your False Self is who you think you are. Your True Self is who you are in the deepest pattern of existence. The goal is to die before you die, so that when you finally do die, you've learned how to die. This dying isn't death, it's freedom.
 
 I didn't want the old me to die. I liked him. He was successful. Respected. Put-together. Sure, he was exhausted and empty inside, but at least he looked good.
 
@@ -351,96 +370,23 @@ When reality started dismantling that version of me—taking away the platforms,
 But slowly, painfully, I started to see: Life wasn't destroying me. It was liberating me. The old me was a prison. And love loved me too much to leave me there.
 
 ---
-
-## Original Writing from the Blog
-
-![DyingChangesEverything](https://www.skylerthomas.com/wp-content/uploads/2015/02/DyingChangesEverything.png)
-![DyingChangesEverything2](https://www.skylerthomas.com/wp-content/uploads/2015/02/DyingChangesEverything2.png)
-
-*Old Beach Theater, Downtown St. Pete Beach Copyright © 2014 by SkylerThomas*
-
-THUMP thump...THUMP thump...thump... thump...thum
-
-I gasp for air
-This is it
-My last breath
-As I exhale slowly
-
-My eyelids close
-My vision fades
-Silence crashes into the room
-Like rolling thunder
-
-The walls melt
-Like ice cream on a hot summer day
-
-What is that noise?
-What is that blinding light?
-As the thin veil between this life and the next
-Is split from top to bottom
-
-Tick tock...Tick tock...tock...tock...toc
-
-*Clock time stops now*
-
-They're standing around me
-Some busy
-Some just watching
-
-And some…
-...aren't flesh and blood
-
-Who are they?
-These orbs of light
-Floating around my bed
-As if preparing me for flight
-Seeing if I am dead?
-Pulling me through the veil without a fight
-
-*Eternal time is now*
-
-"CLEAR!" ...&nbsp;BAMB!!!
-
-My head jerks back
-I'm thrust as if shot out of a canon
-I'm traveling through a tunnel
-Swirling flashes
-Faster...faster...at the speed of light
-I gasp for air
-The veil is sealed once again
-
-Where am I, now???
-
-Some things cannot be unseen...
-...unheard
-...unfelt
-
-And I will never be the same...because...
-
-Almost dying changes nothing
-Dying changes everything
-
----
-
 ## Song Integration
 
-I wrote this piece trying to capture what it feels like when everything stops—when you're at the edge of life itself. The slowing heartbeat. The fading vision. The silence that crashes like thunder. I wanted to feel the moment when clock time—our measured existence—finally stops. The writing explores physical death—someone in crisis on the ER table, the thin veil between this world and the next, the transition into the spiritual realm.
+"Dying Changes Everything" confronts us with the most paradoxical truth in spiritual transformation: we must die to live, lose ourselves to find ourselves, descend into the tomb before experiencing resurrection. The chapter teaches that transformation requires actual death of the false self, and the song gives voice to this terrifying yet liberating reality.
 
-But the song talks about a different kind of death entirely. A spiritual death. A death to self.
+The chorus—*"Almost dying changes nothing, dying changes everything"*—crystallizes the chapter's core teaching. This distinction is theologically crucial. Almost dying is flirtation with transformation without commitment. It's touching the edge of surrender but pulling back, acknowledging what needs to die but refusing to let it actually expire. And as the song declares, this changes nothing. The chapter illustrates this through multiple frameworks: the death of the false self, the death of control, the death of performance-based identity. In each case, partial death is insufficient. The song's insistence on complete death echoes Paul's radical statement in Galatians 2:20: "I have been crucified with Christ and I no longer live." Not "I'm working on dying." Not "I'm mostly dead." But "I no longer live." This is total death, and only this kind makes resurrection possible.
 
-Here's the crucial theme: when we undergo transformation, that death must be complete. Total. The old self—the false self, the impostor, the performance-driven pretender—must fully die. Because if the old patterns are revived, nothing changes. Almost dying changes nothing. You return to the same brokenness, the same swamp.
+The opening verse—*"I'm sinking deep, the waters rising, lost inside this broken place"*—evokes baptismal theology. Romans 6:3-4 teaches that baptism represents being buried with Christ in death so we might rise with Him in new life. The waters that feel like drowning are actually the waters of transformation. They close over the old self completely, suffocating what was, creating space for what will be. "Drowning in my own disgrace" names the spiritual reality precipitating this death—not some abstract false self but the actual mess we've made, the patterns we've established, the shame we've accumulated. But the whisper—*"Child, you will be found"*—reveals this as mercy. God enters the waters with us, guides us through the death, promises discovery on the other side.
 
-Real transformation requires real death.
+The theological tension is profound: we must go under completely (full immersion, total death) while trusting Love will not let us stay under (resurrection is promised). We want to keep one foot on solid ground, one part protected from dying. But the song insists: complete submersion or no transformation.
 
-The last thing we want in our spiritual death is to revive the old patterns. That's the danger of partial surrender, of "almost dying." You go through the pain of dying without experiencing the transformation that comes from complete death. It's like CPR bringing someone back before the healing can happen—returning them to the same broken body, the same dying state.
+The chorus continues: *"I release the chains I'm clutching, now I rise on healing's wings."* This sequence matters theologically. Release precedes rising. We don't rise by our own power; we rise because we've finally stopped clutching the chains anchoring us to the swamp, to the false self. The chains we clutch are paradoxically both bondage and false security—familiar even as they kill us. The chapter teaches through Richard Rohr that transformation happens through subtraction, not addition. The song embodies this: "I release" is the action required of us. "Now I rise" is what grace does in response. "Spirit lifts me from the waters, breath of heaven fills my lungs" invokes Genesis 2:7—new creation theology. We're not being resuscitated to our old life but breathed into existence as new creations.
 
-The song captures this truth: "Almost dying changes nothing / Dying changes everything."
+Verse two—*"The veil is torn, the light is breaking"*—references Jesus' death when the temple veil tore (Matthew 27:51), symbolizing direct access to God's presence. In our death to self, the veil between false identity and true identity is torn. "Flames of mercy burn around me" connects to the refiner's fire from Malachi 3:2-3—not punishment but purification, burning away what is false while preserving what is true.
 
-So while the prose explores the mystery of physical death and crossing the veil, the song confronts us with an even harder question: Are you willing to let the old self die completely? Are you willing to stay dead to that false self, even when revival of the old patterns feels easier than embracing the new life?
+"No more running, no more hiding, I am free, I'm found again" speaks to the death of the impostor. The false self runs and hides, maintains performance, protects the image. But in complete death, this exhausting pattern finally ends. We stop running because there's nothing left to protect. We stop hiding because we've been fully seen and are still loved.
 
-That's when "Dying Changes Everything" took its final shape. The heartbeat imagery became the song's pulse—the life force of the old self fading. The "tick tock" of time became the countdown to total surrender. And the silence that crashes became the moment when love's voice breaks through the death: "Child, you will be found."
-
-The song needed to go where the prose couldn't—from dying to rising, yes, but more importantly, from incomplete death to complete transformation. From the waters of change closing over the old self to the breath of new life filling reborn lungs.
+This song serves as Movement One's climax because it names the hardest truth: transformation requires death—actual death of who we thought we were, what we thought we needed, how we thought life worked. And on the other side of that death, in the tomb, in the Saturday waiting, resurrection begins. The song doesn't rush past the tomb but honors the complete submersion, the staying dead to what needs to stay dead. Yet it also refuses to leave us there. "Dying changes everything" because death is not the end—it's passage, transformation, the doorway to life we couldn't access any other way.
 
 ### Song: "Dying Changes Everything"
 
@@ -523,7 +469,14 @@ Love, You're my only song
 Dying changed it all
 
 ---
+## Key Takeaways
 
+- **Almost dying changes nothing; dying changes everything.** Partial surrender keeps you in the swamp with a different view. Complete death to the false self is what resurrection requires.
+- **The tomb is not the end—it's passage.** Saturday's darkness between death and resurrection is where trust is tested. You can't skip the waiting, but the waiting isn't wasted.
+- **What dies stays dead.** Don't resuscitate old patterns, false identities, or survival mechanisms. Let what needs to die remain buried so new life can emerge.
+- **You can't resurrect yourself.** Transformation isn't self-improvement—it's being made alive by God's power. Your job is to surrender; His job is to raise you.
+
+---
 ## Reflections for the Road
 
 These aren't homework. They're invitations. Gentle questions to help you engage with the deaths you're facing—or avoiding.
@@ -577,7 +530,6 @@ Take as much time as you need. Saturday can't be rushed. But it also can't be av
    What new life might be emerging from this death? What new self might be born from this tomb?
 
 ---
-
 ## Practice: The Burial Ritual
 
 Find a quiet place. Somewhere you can be honest. Somewhere you can grieve.
@@ -609,7 +561,6 @@ You've named the death. You've released it. Now you wait. In the tomb. On Saturd
 But you're not alone. And Sunday is coming.
 
 ---
-
 ## Closing Image
 
 The tomb. Silent. Dark. Waiting.
@@ -640,11 +591,23 @@ And love is the force that raises the dead.
 
 So you wait. You grieve. You trust.
 
+This is not passivity. This is not giving up. This is the hardest work there is—letting go of what you desperately wanted to keep, releasing what you thought defined you, surrendering control over outcomes you can't control anyway.
+
 *Take a breath.*
 
 You let what needs to die stay dead.
 
-And you keep your face turned toward Sunday—toward transformation you can't yet see but believe is coming.
+No resuscitation of the old self. No resurrection of the false identity. No revival of the patterns that brought you to the swamp in the first place.
+
+Dead stays dead.
+
+But death is not the last word.
+
+And you keep your face turned toward Sunday—toward transformation you can't yet see but believe is coming anyway.
+
+Saturday is dark. Saturday is silent. Saturday is waiting.
+
+But Saturday is not forever.
 
 Because dying changes everything.
 

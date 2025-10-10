@@ -1,10 +1,11 @@
 ---
 wp_post_id: 2144
-last_updated: 2025-10-09 00:46:27
+last_updated: 2025-10-10 08:57:48
 ---
 
-# Out of the Swamp - How I found TRUTH - Introduction
-*Last updated: 2025-10-09 00:46:27*
+# Out of the Swamp: How I Found Truth (Introduction)
+
+*Last updated: 2025-10-10 08:57:48*
 
 ## The Wayfarer's Anthem
 
@@ -132,8 +133,6 @@ Then my world crumbled into pieces I could hardly recognize.
 
 ## The Crisis and the Promise
 
-Here's what happened to me:
-
 It was more than burnout. It was a moral breakdown—an unraveling of the life I'd tried to hold together. My performance-based identity collapsed. I crossed boundaries those closest to me couldn't accept. As a leader, husband, and father, I lost the trust that defined my identity.
 
 What remained? Shame. Emptiness. And the desperate hope that I could still be loved.
@@ -146,9 +145,7 @@ Love meets us exactly where we are. Not where we should be. Not where we pretend
 
 ## My Story of Burnout
 
-Want to know what it looked like for me?
-
-Everything looked right from the outside. Working harder. Mentoring people at work. Involvement in community. Being a good family man. People looked to us as examples of service and commitment.
+Everything looked right from the outside. Working harder. Mentoring people at work. Involvement in community. Being a good family man. People looked to me as an example of service and commitment.
 
 But underneath? Relationships fracturing in ways I couldn't control or understand.
 

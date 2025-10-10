@@ -1,14 +1,22 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-09 00:46:38
+last_updated: 2025-10-10 08:58:03
 ---
 
-# Out of the Swamp: How I found TRUTH (Chapter 10)
+# Out of the Swamp: How I Found Truth (Chapter 10)
 
-*Last updated: 2025-10-09 00:46:38*
+*Last updated: 2025-10-10 08:58:03*
 
-### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
+### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 10: Deep Roots, Strong Growth
+
+> "Blessed is the one who trusts in the LORD...
+> They will be like a tree planted by the water...
+> Its leaves are always green; it has no worries...
+> and never fails to bear fruit."
+> — Jeremiah 17:7-8
+
+---
 
 [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
@@ -80,10 +88,9 @@ The question isn't "What do I look like on the surface?"
 The question is "What's happening underground?"
 
 ---
-
 ## Key Themes
 
-**1. The Work of Putting to Death**
+### 1. The Work of Putting to Death
 
 Before roots can go deep into what belongs, they have to let go of what doesn't. This is the paradox at the heart of spiritual growth: deep roots require dying.
 
@@ -132,7 +139,9 @@ You release it so your roots can grow deep into grace rather than staying tangle
 > "To forgive is to set a prisoner free and discover that the prisoner was you."
 > — Lewis B. Smedes, *Forgive and Forget*
 
-**2. The Work of Cultivating What Belongs**
+Putting things to death is only half the work of sending roots deep. The other half is actively cultivating what belongs—replacing what dies with what brings life.
+
+### 2. The Work of Cultivating What Belongs
 
 Putting to death is only half the work. The other half is cultivating what belongs—the virtues, practices, and postures that create conditions for deep roots.
 
@@ -156,7 +165,9 @@ Connection is where roots deepen.
 
 Forgiveness isn't a one-time decision. It's a daily practice. Sometimes an hourly practice. You choose to release the offense again and again until one day you realize it no longer has power over you.
 
-**3. The Tree by Streams of Water**
+These practices of putting to death and cultivating life create the conditions for deep roots. And Psalm 1 paints the picture of what a deeply rooted life looks like.
+
+### 3. The Tree by Streams of Water
 
 Psalm 1 paints a picture of flourishing that captures everything deep roots make possible:
 
@@ -178,7 +189,9 @@ Notice the progression:
 
 Stay rooted. The fruit will come. Not forced. Not manufactured. Organic. In season.
 
-**4. Roots Take Time**
+This picture of the tree by streams of water is beautiful. But here's what we need to understand: roots like these don't grow overnight. They require something most of us struggle with: time.
+
+### 4. Roots Take Time
 
 Here's what nobody tells you about deep roots: they take time. Years. Sometimes decades.
 
@@ -204,12 +217,19 @@ And it's worth it. Because when the drought comes—and it will come—deep root
 > — Martin Luther, *Lectures on Romans*
 
 ---
-
 ## Stories of Roots and Growth
 
 **The Parable of the Sower (Matthew 13:1-23)**
 
-Jesus tells a story about a farmer scattering seed. Some falls on the path—birds eat it. Some falls on rocky ground—it sprouts quickly but withers because it has no root. Some falls among thorns that choke it. And some falls on good soil and produces a crop.
+Picture a farmer at sunrise, walking through his field with a bag of seed slung across his shoulder. He reaches in, pulls out a handful, and with a practiced motion scatters it in a wide arc. The seeds catch the light as they fly—some landing on the hardened path where people walk, some on the rocky outcropping at the field's edge, some among the tangle of thistles and thornbushes, and some on the rich, dark soil he's spent years cultivating.
+
+The birds descend immediately on the path—quick, efficient, merciless. The seed never had a chance. Hard ground, no penetration, gone.
+
+The rocky ground is more deceptive. Within days, bright green shoots push through the thin layer of soil. It looks promising—fast growth, visible progress. But underneath, the roots hit stone. They can't go deep. They spread sideways, searching for depth that isn't there. When the sun climbs high and hot, these plants are the first to wilt. No water reaches them. The shallow soil heats up. They brown, curl, die. Speed isn't the same as strength.
+
+The thorny ground also shows promise at first. The seeds germinate, the plants grow. But so do the weeds. Thorns that were cut back last season return with a vengeance, growing faster, reaching higher. They don't kill the good plants outright—they just crowd them out. Steal their light. Choke their growth. The plants survive but never thrive, never fruit. They're strangled slowly by competition for resources.
+
+But the good soil—this is different. The seeds sink in. The roots go down, spreading through soil that's been broken up, enriched, prepared. When the sun beats down, these roots reach moisture. When storms come, these roots hold firm. The plants grow steadily—not frantically, but surely. And when harvest comes, they're heavy with grain. Thirty, sixty, a hundred times what was planted.
 
 The rocky ground is particularly relevant here:
 
@@ -229,29 +249,33 @@ The disciplines are how you cultivate the soil of your soul so roots can go deep
 
 **The Vine and the Branches (John 15:1-8)**
 
-Jesus uses agricultural imagery to describe the Christian life:
+Walk through a vineyard in late summer and you'll see the vine—thick, gnarled, ancient—with branches spreading out in all directions. Run your hand along a healthy branch and you can feel it: firm, supple, alive. The connection point where branch meets vine is seamless, organic. Sap flows from the vine through that connection, carrying nutrients, water, life itself.
+
+Pick up a branch that's been cut off and the difference is immediate. It looks similar at first—same shape, same leaves. But touch it and you feel the brittleness. The leaves are already starting to brown at the edges. Give it a few days and it's completely dead, fit only for burning.
 
 > "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing."
 >
 > — John 15:5
 
-The key word is "remain"—or "abide." This is the language of roots. Branches don't try to produce fruit. They remain connected to the vine. And fruit happens naturally.
+The key word is "remain"—or "abide." This is the language of roots, of connection that sustains life. Branches don't try to produce fruit through effort or willpower. They remain connected to the vine. And fruit happens naturally, inevitably, organically.
 
-You don't manufacture fruit through effort. You remain connected to Jesus through sustained practices of prayer, Scripture, worship, community. And fruit—love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control—grows organically.
+You don't manufacture fruit through striving. You remain connected through sustained practices—prayer that keeps the conversation going, Scripture that keeps the life flowing, worship that keeps the heart open, community that keeps the connection strong. And fruit—love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control—grows the way grapes grow on a branch: not by trying, but by remaining.
 
-But remaining requires intentionality. Branches can be cut off. They can be pruned. They can wither if they don't stay connected to the vine.
+But remaining requires intentionality. A branch doesn't have to work to stay connected, but it can be cut off if diseased. It can be pruned to produce more fruit. It can even choose to pull away from the vine. The vinedresser tends the branches carefully, cutting away what's dead, trimming back what's unproductive, ensuring that every branch that remains produces as much fruit as possible.
 
-The unforced rhythms of grace aren't passive. They're active cooperation with God's life flowing into you. You position yourself. You remain. You abide. And the fruit comes.
+The unforced rhythms of grace aren't passive—they're active cooperation with God's life flowing into you. You position yourself under the flow. You remain in the connection. You abide in the relationship. And the fruit comes, not from your effort but from His life in you.
 
 **Jeremiah's Promise (Jeremiah 17:7-8)**
 
-The prophet Jeremiah expands on Psalm 1's imagery with even stronger promises:
+Picture two trees in the same region during a drought year. The first tree stands alone in an open field, dependent entirely on rainfall. Its roots spread wide but shallow, searching for moisture that isn't there. As the rainless months stretch on, its leaves yellow, then brown. It drops them early, conserving what little moisture remains. It survives, barely, but produces no fruit this year. Maybe next year, if the rains return.
+
+The second tree looks different even from a distance. Its leaves are deep green, almost glossy. It stands tall, full, healthy—not because it's stronger or more resilient by nature, but because of where it's planted: right by a stream. You can see its roots at the water's edge, thick and gnarled, disappearing into the mud. Those roots don't just touch the water—they're in it, drawing constantly from a source that doesn't depend on weather patterns.
 
 > "But blessed is the one who trusts in the LORD, whose confidence is in him. They will be like a tree planted by the water that sends out its roots by the stream. It does not fear when heat comes; its leaves are always green. It has no worries in a year of drought and never fails to bear fruit."
 >
 > — Jeremiah 17:7-8
 
-Notice the difference: Jeremiah emphasizes trust and resilience.
+This is Jeremiah's promise, and it's built on trust and resilience.
 
 **Trust as the foundation.** Your roots go where your trust is. If you trust yourself, roots stay shallow—limited by your capacity. If you trust God, roots go deep—accessing an infinite source.
 
@@ -262,7 +286,6 @@ Notice the difference: Jeremiah emphasizes trust and resilience.
 When you're deeply rooted in God, you don't become fruitless in hard seasons. The fruit might look different—not abundance, but endurance; not productivity, but presence. But you never fail to bear it.
 
 ---
-
 ## The Core Scripture Truth
 
 **John 15:5-8** - "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing. If you do not remain in me, you are like a branch that is thrown away and withers... This is to my Father's glory, that you bear much fruit, showing yourselves to be my disciples."
@@ -298,7 +321,6 @@ This is the theological anchor: remain in Jesus. Let His words remain in you. An
 Deep roots make abiding possible. And abiding makes fruit inevitable.
 
 ---
-
 ## The Wayfarer Moment
 
 **Learning to trust the hidden work.**
@@ -340,40 +362,40 @@ But I don't panic anymore. Because I know: the roots are there. They're deep. An
 This is the invitation: trust the hidden work. Keep showing up. Keep practicing the disciplines. Keep remaining in Jesus. The fruit will come. In season. When roots are ready.
 
 ---
+## Psalm 1 (NLT)
 
-## Psalm 1 (The Message)
-
-> How well God must like you—
->     you don't hang out at Sin Saloon,
->     you don't slink along Dead-End Road,
->     you don't go to Smart-Mouth College.
+> Oh, the joys of those who do not
+>     follow the advice of the wicked,
+>     or stand around with sinners,
+>     or join in with mockers.
+> But they delight in the law of the LORD,
+>     meditating on it day and night.
+> They are like trees planted along the riverbank,
+>     bearing fruit each season.
+> Their leaves never wither,
+>     and they prosper in all they do.
 >
-> Instead you thrill to God's Word,
->     you chew on Scripture day and night.
-> You're a tree replanted in Eden,
->     bearing fresh fruit every month,
-> Never dropping a leaf,
->     always in blossom.
+> But not the wicked!
+>     They are like worthless chaff, scattered by the wind.
+> They will be condemned at the time of judgment.
+>     Sinners will have no place among the godly.
+> For the LORD watches over the path of the godly,
+>     but the path of the wicked leads to destruction.
 >
-> You're not at all like the wicked,
->     who are mere windblown dust—
-> Without defense in court,
->     unfit company for innocent people.
->
-> God charts the road you take.
->     The road they take leads to nowhere.
+> — Psalm 1 (NLT)
 
 ---
-
 ## Song Integration
 
-This song emerged during a season when I was learning that transformation happens underground before it's visible above the surface.
+The counselor looked at me and said, "You're doing all the right things, but your roots haven't gone deep enough yet."
 
-I'd been practicing the rhythms for months. Showing up to prayer even when I didn't feel like it. Reading Scripture even when it felt dry. Staying connected to community even when I wanted to withdraw.
+I didn't want to hear that. I'd been practicing the rhythms for months. Showing up to prayer even when I didn't feel like it. Reading Scripture even when it felt dry. Staying connected to community even when I wanted to withdraw.
 
 But I couldn't see results. I still struggled with the same issues. Still reacted defensively. Still battled pride. Still felt the pull of isolation.
 
 I was discouraged, wondering: *Is any of this working? Am I actually growing? Or am I just going through the motions?*
+
+The answer, I discovered, was that transformation happens underground before it's visible above the surface.
 
 Then I read Psalm 1. And Jeremiah 17. And something clicked.
 
@@ -402,7 +424,6 @@ When I sing this now, it reminds me: the work happening underground is just as r
 In season. When roots are ready.
 
 ---
-
 ## Lyrics: I Will Trust You Lord
 
 **[Verse 1]**
@@ -462,7 +483,14 @@ Deeply rooted, always faithful
 In Your hands, I belong
 
 ---
+## Key Takeaways
 
+- **Roots determine resilience.** Surface growth impresses, but deep roots sustain. When drought comes, shallow plants wither while deeply rooted trees stay green—not through effort, but through connection to living water.
+- **Put pride, reactivity, isolation, and bitterness to death.** These keep roots shallow. Replace them with humility, responsiveness, connection, and forgiveness to create conditions for deep growth.
+- **Remain in the vine; fruit follows naturally.** You don't manufacture spiritual fruit through striving. You stay connected to Jesus through sustained practices, and transformation flows from that abiding relationship.
+- **Trust the hidden work.** The most important growth happens underground, unseen and unmeasured. Keep showing up, keep practicing, keep remaining—the roots are going deeper than you realize.
+
+---
 ## Reflections for the Road
 
 **Questions for the Journey:**
@@ -471,27 +499,28 @@ In Your hands, I belong
 - Where are you trying to manufacture fruit instead of remaining in the vine? Are you striving to be more loving? Trying harder to be joyful? White-knuckling your way to peace?
 - What does "fruit in season" mean for you right now? Not every season is fruitful. Some are for growth. Some for pruning. Some for rest. What season are you in?
 
+---
+
 ## Practice: Cultivating Deep Roots
 
 Here's a simple framework for sending roots deep through spiritual disciplines:
 
-**1. Daily: Drink from the stream**
+### 1. Daily: Drink from the stream
 Choose one practice that connects you to God daily. Morning prayer and Scripture. Lectio divina. Journaling. Listening prayer in silence. The practice matters less than the consistency.
 
-**2. Weekly: Sabbath rest**
+### 2. Weekly: Sabbath rest
 Set aside one day (or a few hours) each week for Sabbath. Not as legalism. As gift. Stop striving so you can receive rest. Stop producing so you can receive belovedness.
 
-**3. Monthly: Solitude and silence**
+### 3. Monthly: Solitude and silence
 Once a month, create extended space for solitude. A few hours. A half day. A full day if possible. Intentional time alone with God. Away from noise, hurry, screens, people. Listen. Rest. Let God search your heart.
 
-**4. Seasonally: Examine your roots**
+### 4. Seasonally: Examine your roots
 Every few months, review: Are my roots going deeper? Or am I staying shallow? Am I more reactive or more responsive? More isolated or more connected? More bitter or more forgiving?
 
-**5. Community: Grow in groves**
+### 5. Community: Grow in groves
 Trees don't grow in isolation. Their roots intertwine with other roots. You need community. Real community. Where you can confess struggles, receive prayer, offer encouragement, practice forgiveness, serve together.
 
 ---
-
 ## Closing Image
 
 You're standing at the base of an ancient tree. Massive. Towering. Its canopy spreads wide, providing shade for acres.

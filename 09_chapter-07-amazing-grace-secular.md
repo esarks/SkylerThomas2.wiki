@@ -1,14 +1,20 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-09 00:46:35
+last_updated: 2025-10-10 08:58:00
 ---
 
-# Out of the Swamp: How I found TRUTH (Chapter 7)
+# Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-10-09 00:46:35*
+*Last updated: 2025-10-10 08:58:00*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
+
+> "For it is by grace you have been saved, through faith—
+> and this is not from yourselves, it is the gift of God."
+> — Ephesians 2:8
+
+---
 
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 
@@ -85,10 +91,9 @@ The writing that follows came from my encounter with scandalous grace. When I'd 
 Grace, in fact, had just begun.
 
 ---
-
 ## Key Themes
 
-**1. The Scandal of Grace: For the Undeserving**
+### 1. The Scandal of Grace: For the Undeserving
 
 Grace is scandalous precisely because it's for people who don't deserve it. If you deserved it, it wouldn't be grace—it would be payment. A transaction. You do X, you get Y.
 
@@ -136,7 +141,7 @@ Philip Yancey writes powerfully about this scandal:
 
 Grace is dangerous precisely because it refuses to play by our rules. It doesn't wait for worthiness. It doesn't demand payment. It just gives—freely, scandalously, outrageously.
 
-**2. Trading True Freedom for False Freedom**
+### 2. Trading True Freedom for False Freedom
 
 The writing from the blog captures this perfectly:
 
@@ -172,7 +177,7 @@ True freedom isn't found in ruling our own throne—it's found in bowing before 
 
 The pathway to this freedom is counterintuitive: it requires us to step off our dead-end road and run toward the very One we've been fleeing from.
 
-**3. From the Grave to the Water's Edge**
+### 3. From the Grave to the Water's Edge
 
 The progression in the writing is crucial:
 
@@ -195,7 +200,7 @@ The water of life is right there. Close enough to see. Close enough to reach. Bu
 
 Will we stay on the familiar path, even though it's killing us? Or will we step off into the unknown, trusting that Love will catch us?
 
-**4. The Decision: Fleeing or Embracing**
+### 4. The Decision: Fleeing or Embracing
 
 *"Would I turn around and walk away / Fleeing from the water's edge / Or would I leave my road and run to Him / Embracing His freedom pledge"*
 
@@ -217,7 +222,7 @@ That's all grace requires. Not perfection. Not performance. Just trust.
 
 Trust that God is who He says He is. Trust that grace is real. Trust that the water won't reject you.
 
-**5. The Lifting: God's Hand Raises Us**
+### 5. The Lifting: God's Hand Raises Us
 
 *"With each step I took, I felt His hand / Lifting me out of my grave"*
 
@@ -241,7 +246,7 @@ You can't resurrect yourself. You can only be resurrected. And that's what God d
 
 From death to life. From grave to grace. From wretch to beloved.
 
-**6. Addressing Objections: Cheap Grace vs. Costly Grace**
+### 6. Addressing Objections: Cheap Grace vs. Costly Grace
 
 Whenever we talk about grace being free, unearned, and given to the undeserving, someone will object: "But doesn't that make grace cheap? Doesn't that give people license to sin?"
 
@@ -264,7 +269,6 @@ Costly grace says: "You're forgiven, and because of that, you're free to become 
 The grace extended at the water's edge is costly grace. It cost Jesus His life. And it will cost us our old life—the one built on autonomy and self-rule. But what we gain in exchange is life itself. Real life. Abundant life. Eternal life.
 
 ---
-
 ## Stories of Scandalous Grace
 
 **Want to hear more stories about this kind of grace?**
@@ -362,7 +366,6 @@ John Ortberg captures this perfectly:
 Zacchaeus wanted to see Jesus more than he wanted to maintain his reputation. He climbed a tree—ridiculous for a wealthy tax collector. And Jesus saw him, called him down, and offered relationship. That's grace—meeting us in our ridiculous, desperate seeking and saying, "Come down. I want to be with you."
 
 ---
-
 ## The Core Scripture Truth
 
 Here's the theological bedrock of everything we're exploring in Ephesians 2:8-9:
@@ -406,7 +409,6 @@ Andrew Murray beautifully expresses this:
 We don't come to grace because we're good enough. We come because we're desperate enough. And that desperation—that acknowledgment of our wretchedness—is the beginning of transformation.
 
 ---
-
 ## The Wayfarer Moment
 
 **When grace stops being doctrine and becomes your story.**
@@ -432,87 +434,35 @@ That's when grace stopped being a hymn they sang and became their testimony.
 Not theological theory. Personal history.
 
 ---
-
-## Original Writing from the Blog
-
-Amazing Grace how sweet the sound
-That saved a wretch like me
-But I trampled on that gift of life
-Refusing to be set free
-
-I traded it in for my version of freedom
-Ruling others from my own throne
-Instead of following the Master's plan
-I wrote one of my own
-
-I failed to see that it was a lie
-A folly from the master of deceit
-I thought I invented it on my own
-How the system I would cheat
-
-I learned the art of hiding out
-And dodging from my own shame
-Never taking responsibility
-Everyone else was to blame
-
-But in the end I was the fool
-For freedom I did not understand
-Freedom is not free you see
-It didn't work out how I planned
-
-The freedom I was living
-Turned out to make me a slave
-Rather than bringing life to me
-It buried me in my own grave
-
-He led me down a dead end path
-So He could show me His vision
-It stopped way short of the water of life
-And I had to make a decision
-
-Would I turn around and walk away
-Fleeing from the water's edge
-Or would I leave my road and run to Him
-Embracing His freedom pledge
-
-I stepped off that dead end road
-And simply trusted He would save
-With each step I took, I felt His hand
-Lifting me out of my grave
-
-Amazing Grace how sweet the sound
-That saved a wretch like me
-I once was lost but now I'm found
-Was blind but now I see
-
----
-
 ## Song Integration
 
-This writing came out of a time when I'd been living what I thought was freedom—making my own choices, ruling my own life, writing my own plan. I'd grown up knowing the truth, but I'd convinced myself I could improve on it. Make it work better for me.
+The first time I truly understood John Newton's "Amazing Grace," I was standing at a dead end of my own making, and the word "wretch" suddenly stopped being offensive and started being honest. This isn't a song about minor mistakes. This is about moral catastrophe, actively participating in your own destruction, deserving condemnation and receiving grace instead.
 
-The lie was subtle: "You don't have to rebel completely. Just tweak the plan a little. Take what works, leave what doesn't. You're smart enough to figure this out."
+To understand this hymn, you need to know who wrote it. John Newton was a slave trader. He commanded ships transporting kidnapped Africans across the Atlantic in horrific conditions. He profited from human suffering on an industrial scale. When a violent storm nearly sank his ship in 1748, Newton cried out to God. That moment began a long transformation—but even after his conversion, he continued in the slave trade for years. Only later, after entering ministry, did he become an active abolitionist, working with William Wilberforce to end the slave trade in Britain. When Newton called himself a wretch, he wasn't being dramatic. He was being factual.
 
-But autonomy is a dead-end road. It doesn't look like a dead end at first. It looks like freedom, like possibility, like the open road. But eventually, it stops. It hits a wall. And you realize you're standing in a grave of your own making.
+Modern Christianity has a complicated relationship with "wretch." Some hymnals have softened it: "that saved and strengthened me" or "that saved a soul like me." But the softening misses the point entirely. Grace only makes sense if we're honest about what we're being saved from. If we're basically good people who just need a little help, grace isn't amazing—it's redundant. But if we're wretches—so far gone we can't save ourselves, having actively participated in evil—then grace isn't just nice. It's necessary. It's scandalous. It's amazing.
 
-For me, that moment came when I couldn't hide anymore. When the consequences of my choices caught up with me. When the shame I'd been dodging finally cornered me and I had to face the truth: I'd trampled on grace. I'd taken the gift of life and thrown it away for a counterfeit.
+The word "wretch" isn't about self-loathing. It's about honest assessment. Romans 3:23 doesn't say "all have stumbled a little"—it says "all have sinned and fall short of the glory of God." All. Every single one. We're all wretches in need of grace. And that's good news. Because if grace is only for the basically good, most of us are disqualified. But if grace is for wretches, we all qualify.
 
-I expected condemnation. I deserved it. If there's a line between "forgivable" and "too far gone," I was sure I'd crossed it.
+The original writing from my blog captures the journey: "I traded it in for my version of freedom / Ruling others from my own throne." This is the Genesis 3 temptation: "You will be like God"—the seductive belief that we can define reality for ourselves, that autonomy is the highest good. So I took the gifts I'd been given and threw them away for my version of freedom. And my version of freedom turned out to be slavery. "The freedom I was living / Turned out to make me a slave / Rather than bringing life to me / It buried me in my own grave."
 
-But standing at that dead end, I heard the invitation: Turn around. The water is here.
+Sometimes God lets us exhaust our own options. He doesn't intervene the moment we start running. He lets the path we've chosen reveal its true nature. He lets us hit the dead end. Not because He's cruel, but because that's when we're finally ready to listen. The dead-end path isn't punishment. It's mercy.
 
-I looked back over my shoulder and saw it. The water's edge. Living water. Clean, clear, flowing. And Jesus standing there, arms open, saying: "Come. Just trust Me. I'll lift you out."
+"I stepped off that dead end road / And simply trusted He would save / With each step I took, I felt His hand / Lifting me out of my grave." *Simply trusted.* Not "I cleaned myself up and then approached." Just trust. That's all grace requires. Not perfection, not performance. And the miracle: with each step toward the water, I felt His hand. Not after I arrived. *With each step.* He met me in the moving. Grace active, present, immediate.
 
-I didn't deserve it. But grace isn't about what I deserve. It's about who He is.
+The three verses I recorded trace the journey. Verse 1: The Rescue—"Amazing grace, how sweet the sound / That saved a wretch like me." All passive voice—things done *to* me, not *by* me. Grace is the actor. I'm the recipient. Verse 2: The Fear and Relief—grace teaches holy fear (appropriate awe) and relieves fear (terror of condemnation). Both. Verse 3: The Testimony—"'Tis grace hath brought me safe thus far / And grace will lead me home." Looking back: I didn't survive through my own strength. Looking forward: grace *will* lead me home. Certainty.
 
-So I stepped off the dead-end road. One step. Then another. And with each step, I felt His hand. Lifting me. Carrying me. Raising me from the grave I'd dug.
-
-The old hymn became my testimony: *I once was lost but now I'm found. Was blind but now I see.*
-
-This writing is my re-telling of that hymn. My personal declaration of what grace did for me when I was too far gone to save myself.
+"Amazing Grace" has endured for centuries because we're all wretches, and we all need grace. The scandal isn't just that grace saved me once. The scandal is that grace keeps saving me—daily, hourly, every time I turn from the dead-end path and move toward the water's edge.
 
 ---
+## Key Takeaways
 
+- **Grace is for wretches, not nice people.** If you deserved it, it wouldn't be grace—it would be payment. The scandal is that God loves you while you're still a mess, not after you clean up.
+- **You traded true freedom for false freedom.** Autonomy isn't liberty—it's slavery in disguise. Real freedom comes through surrender to the One who died to set you free.
+- **Grace is costly, not cheap.** It cost Christ His life and will cost you your old life built on self-rule. But what you gain is life itself—abundant, eternal, real.
+- **Your dead-end road is grace's invitation.** When your self-made path stops short of living water, that's not failure—it's God showing you where the real source is. Step off and run toward it.
+
+---
 ## Reflections for the Road
 
 These questions aren't homework. They're invitations to encounter grace personally.
@@ -536,7 +486,6 @@ These questions aren't homework. They're invitations to encounter grace personal
    Don't rush this. Imagine standing far off, still in your filth, rehearsing your apology. And then imagine seeing the Father—not waiting sternly at the door, but running toward you with arms open. What would that do to your heart?
 
 ---
-
 ## Practice: Writing Your Grace Story
 
 Grace becomes real when it becomes personal. When it's not just doctrine but story.
@@ -559,7 +508,6 @@ And then, if possible, share it with someone. Not to impress them. Just to decla
 Because when grace stops being doctrine and becomes your story, it changes everything.
 
 ---
-
 ## Closing Image
 
 You're standing in the water now. Not all the way in yet—just ankle-deep. But you're in.
