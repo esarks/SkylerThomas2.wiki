@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:58:01
 
 [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
+![Scan to listen: Dig a Little Deeper](qr-ch08-dig-deeper.png)
+
+
 ---
 
 **An Invitation to Go Deeper**

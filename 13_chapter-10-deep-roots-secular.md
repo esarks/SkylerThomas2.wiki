@@ -20,6 +20,9 @@ last_updated: 2025-10-10 08:58:03
 
 [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
+![Scan to listen: I Will Trust You Lord](qr-ch10-trust-you-lord.png)
+
+
 ---
 
 **An Invitation to Go Deeper**

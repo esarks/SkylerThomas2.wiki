@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:57:56
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
+![Scan to listen: Dying Changes Everything](qr-ch04-dying-changes.png)
+
+
 ---
 
 **An Invitation to Consider**

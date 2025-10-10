@@ -20,6 +20,9 @@ last_updated: 2025-10-10 08:57:59
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 
+![Scan to listen: In the Shadow of Your Grace](qr-ch06-shadow-grace.png)
+
+
 ---
 
 **An Invitation to Reflect**

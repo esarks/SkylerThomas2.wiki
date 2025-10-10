@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:58:04
 
 [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
 
+![Scan to listen: Nothing is Wasted](qr-ch12-nothing-wasted.png)
+
+
 ---
 
 **An Invitation to Believe the Impossible**

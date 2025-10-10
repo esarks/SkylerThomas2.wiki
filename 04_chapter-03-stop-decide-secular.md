@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:57:56
 
 [STOP!! And Make a Decision](https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3)
 
+![Scan to listen: STOP!! And Make a Decision](qr-ch03-stop.png)
+
+
 ---
 
 **An Invitation to Consider**

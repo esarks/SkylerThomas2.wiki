@@ -1,9 +1,5 @@
 # Dedication
 
-*[Note: Customize this section with your personal dedication]*
-
----
-
 To those still in the swamp,
 who haven't yet heard the call.
 

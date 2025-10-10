@@ -19,6 +19,9 @@ last_updated: 2025-10-10 08:58:05
 
 [Devil's On The Run](https://www.skylerthomas.com/wp-content/uploads/2025/07/Devils-On-The-Run-III-Remix-Remastered-Remix.mp3)
 
+![Scan to listen: Devil's On The Run](qr-ch13-devils-run.png)
+
+
 ---
 
 **An Invitation to Stand**

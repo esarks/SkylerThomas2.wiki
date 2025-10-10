@@ -19,6 +19,9 @@ last_updated: 2025-10-10 08:58:02
 
 [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
 
+![Scan to listen: Mindful Bliss of Grace](qr-ch09-mindful-bliss.png)
+
+
 ---
 
 **An Invitation to Rest**

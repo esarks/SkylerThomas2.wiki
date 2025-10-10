@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:58:04
 
 [Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
 
+![Scan to listen: Redemption Story](qr-ch11-redemption-story.png)
+
+
 ---
 
 **An Invitation to See**

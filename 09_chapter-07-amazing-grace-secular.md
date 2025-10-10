@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:58:00
 
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 
+![Scan to listen: Amazing Grace](qr-ch07-amazing-grace.png)
+
+
 ---
 
 **An Invitation to Receive**

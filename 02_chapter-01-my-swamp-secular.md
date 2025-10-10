@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:57:53
 
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 
+![Scan to listen: I Will Rise](qr-ch01-i-will-rise.png)
+
+
 ---
 
 **Before you read this chapter, I want you to know something.**

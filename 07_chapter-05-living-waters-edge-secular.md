@@ -19,6 +19,9 @@ last_updated: 2025-10-10 08:57:58
 
 [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 
+![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
+
+
 ---
 
 Have you ever stood at a threshold between your old life and something new? Not knowing if you're ready. Not sure you're worthy. Covered in the evidence of where you've been, wondering if you're clean enough to step forward?

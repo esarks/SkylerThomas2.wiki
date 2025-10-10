@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:58:06
 
 [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 
+![Scan to listen: This Moment is Enough](qr-ch14-this-moment.png)
+
+
 ---
 
 **An Invitation to Be Here**

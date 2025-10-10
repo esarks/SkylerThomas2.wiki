@@ -1,5 +1,3 @@
-# Copyright Page
-
 **Out of the Swamp: How I Found Truth**
 *A Wayfarer's Journey Through Grace*
 

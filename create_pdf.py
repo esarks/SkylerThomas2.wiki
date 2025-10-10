@@ -113,17 +113,24 @@ def parse_markdown_to_pdf(md_file, output_pdf):
     i = 0
     in_frontmatter = False
     skip_next_empty = False
+    first_h1 = True  # Track if this is the first H1 (no page break before it)
 
     while i < len(lines):
         line = lines[i].rstrip()
 
-        # Skip metadata section
-        if line == '---':
-            if not in_frontmatter:
+        # Skip metadata section (only at start of sections, not horizontal rules)
+        # Frontmatter detection: --- followed by key:value lines, then ---
+        if line == '---' and i < len(lines) - 1:
+            # Check if next line looks like frontmatter (key: value)
+            next_line = lines[i + 1].strip() if i + 1 < len(lines) else ""
+            is_frontmatter_start = ':' in next_line and not next_line.startswith('#')
+
+            if is_frontmatter_start and not in_frontmatter:
                 in_frontmatter = True
                 i += 1
                 continue
-            else:
+            elif in_frontmatter:
+                # Closing frontmatter
                 in_frontmatter = False
                 i += 1
                 skip_next_empty = True
@@ -183,7 +190,10 @@ def parse_markdown_to_pdf(md_file, output_pdf):
         # Main heading (H1)
         if line.startswith('# '):
             text = clean_text(line[2:])
-            story.append(PageBreak())
+            # Only add page break if this is NOT the first H1 (don't want blank first page)
+            if not first_h1:
+                story.append(PageBreak())
+            first_h1 = False
             story.append(Paragraph(text, h1_style))
             story.append(Spacer(1, 0.2*inches))
             i += 1

@@ -69,13 +69,19 @@ def parse_markdown_to_docx(md_file, output_docx):
     while i < len(lines):
         line = lines[i].rstrip()
 
-        # Skip metadata section
-        if line == '---':
-            if not in_frontmatter:
+        # Skip metadata section (only at start of sections, not horizontal rules)
+        # Frontmatter detection: --- followed by key:value lines, then ---
+        if line == '---' and i < len(lines) - 1:
+            # Check if next line looks like frontmatter (key: value)
+            next_line = lines[i + 1].strip() if i + 1 < len(lines) else ""
+            is_frontmatter_start = ':' in next_line and not next_line.startswith('#')
+
+            if is_frontmatter_start and not in_frontmatter:
                 in_frontmatter = True
                 i += 1
                 continue
-            else:
+            elif in_frontmatter:
+                # Closing frontmatter
                 in_frontmatter = False
                 i += 1
                 skip_next_empty = True
@@ -92,6 +98,36 @@ def parse_markdown_to_docx(md_file, output_docx):
             continue
 
         skip_next_empty = False
+
+        # Check for image BEFORE cleaning (images need special handling)
+        if is_image_line(line):
+            # Extract image path: ![alt text](path)
+            match = re.search(r'!\[([^\]]*)\]\(([^\)]+)\)', line)
+            if match:
+                alt_text = match.group(1)
+                image_path = match.group(2)
+
+                # Get the directory of the markdown file
+                md_dir = os.path.dirname(md_file)
+                full_image_path = os.path.join(md_dir, image_path)
+
+                # If image exists, add it to document
+                if os.path.exists(full_image_path):
+                    p = doc.add_paragraph()
+                    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                    run = p.add_run()
+                    # Add image with width of 2.5 inches (good size for QR code)
+                    run.add_picture(full_image_path, width=Inches(2.5))
+                    # Add alt text as caption below
+                    if alt_text:
+                        p = doc.add_paragraph()
+                        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                        run = p.add_run(alt_text)
+                        run.font.size = Pt(9)
+                        run.font.italic = True
+                    print(f"  Added image: {image_path}")
+            i += 1
+            continue
 
         # Clean the line
         clean_line = clean_markdown_line(line)
@@ -165,35 +201,6 @@ def parse_markdown_to_docx(md_file, output_docx):
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.add_run('* * *')
-            i += 1
-            continue
-
-        # Image
-        elif is_image_line(line):
-            # Extract image path: ![alt text](path)
-            match = re.search(r'!\[([^\]]*)\]\(([^\)]+)\)', line)
-            if match:
-                alt_text = match.group(1)
-                image_path = match.group(2)
-
-                # Get the directory of the markdown file
-                md_dir = os.path.dirname(md_file)
-                full_image_path = os.path.join(md_dir, image_path)
-
-                # If image exists, add it to document
-                if os.path.exists(full_image_path):
-                    p = doc.add_paragraph()
-                    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                    run = p.add_run()
-                    # Add image with width of 2.5 inches (good size for QR code)
-                    run.add_picture(full_image_path, width=Inches(2.5))
-                    # Add alt text as caption below
-                    if alt_text:
-                        p = doc.add_paragraph()
-                        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                        run = p.add_run(alt_text)
-                        run.font.size = Pt(9)
-                        run.font.italic = True
             i += 1
             continue
 

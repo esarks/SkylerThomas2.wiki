@@ -1,5 +1,4 @@
-# Out of the Swamp
-# How I Found Truth
+# Out of the Swamp: How I Found Truth
 
 ## A Wayfarer's Journey Through Grace
 

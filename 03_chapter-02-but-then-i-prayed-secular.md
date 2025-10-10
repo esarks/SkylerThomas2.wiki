@@ -18,6 +18,9 @@ last_updated: 2025-10-10 08:57:55
 
 [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
 
+![Scan to listen: But Then I Prayed](qr-ch02-but-then-i-prayed.png)
+
+
 ---
 
 **An Invitation to Consider**
