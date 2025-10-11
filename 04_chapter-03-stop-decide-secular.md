@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2187
-last_updated: 2025-10-10 08:57:56
+last_updated: 2025-10-11 09:44:58
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 3)
 
-*Last updated: 2025-10-10 08:57:56*
+*Last updated: 2025-10-11 09:44:58*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: STOP!! And Make a Decision
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:57:56
 
 [STOP!! And Make a Decision](https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3)
 
-![Scan to listen: STOP!! And Make a Decision](qr-ch03-stop.png)
+**Listen at:** http://go.skylerthomas.com/8vYOR0
 
+![Scan to listen: STOP!! And Make a Decision](qr-ch03-stop.png)
 
 ---
 

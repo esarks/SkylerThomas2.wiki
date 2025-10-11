@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-10 08:58:02
+last_updated: 2025-10-11 09:45:12
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 9)
 
-*Last updated: 2025-10-10 08:58:02*
+*Last updated: 2025-10-11 09:45:12*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 9: Unforced Rhythms of Grace
@@ -19,8 +19,9 @@ last_updated: 2025-10-10 08:58:02
 
 [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
 
-![Scan to listen: Mindful Bliss of Grace](qr-ch09-mindful-bliss.png)
+**Listen at:** http://go.skylerthomas.com/jYgQNf
 
+![Scan to listen: Mindful Bliss of Grace](qr-ch09-mindful-bliss.png)
 
 ---
 

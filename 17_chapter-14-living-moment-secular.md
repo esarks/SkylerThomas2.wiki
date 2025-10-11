@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2321
-last_updated: 2025-10-10 08:58:06
+last_updated: 2025-10-11 09:45:19
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 14)
 
-*Last updated: 2025-10-10 08:58:06*
+*Last updated: 2025-10-11 09:45:19*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 14: Living in the Moment
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:58:06
 
 [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 
-![Scan to listen: This Moment is Enough](qr-ch14-this-moment.png)
+**Listen at:** http://go.skylerthomas.com/jIthAe
 
+![Scan to listen: This Moment is Enough](qr-ch14-this-moment.png)
 
 ---
 

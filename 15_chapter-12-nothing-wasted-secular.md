@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2319
-last_updated: 2025-10-10 08:58:04
+last_updated: 2025-10-11 09:45:16
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 12)
 
-*Last updated: 2025-10-10 08:58:04*
+*Last updated: 2025-10-11 09:45:16*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 12: Nothing is Wasted
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:58:04
 
 [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
 
-![Scan to listen: Nothing is Wasted](qr-ch12-nothing-wasted.png)
+**Listen at:** http://go.skylerthomas.com/smBjeW
 
+![Scan to listen: Nothing is Wasted](qr-ch12-nothing-wasted.png)
 
 ---
 

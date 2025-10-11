@@ -7,7 +7,7 @@ import qrcode
 import os
 import re
 
-# Song data from each chapter
+# Song data from each chapter - QR codes point to full MP3 URLs
 songs = [
     {
         'file': '02_chapter-01-my-swamp-secular.md',

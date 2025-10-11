@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2198
-last_updated: 2025-10-10 08:57:58
+last_updated: 2025-10-11 09:45:02
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 5)
 
-*Last updated: 2025-10-10 08:57:58*
+*Last updated: 2025-10-11 09:45:02*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
@@ -19,8 +19,9 @@ last_updated: 2025-10-10 08:57:58
 
 [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 
-![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
+**Listen at:** http://go.skylerthomas.com/nXiDRV
 
+![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
 
 ---
 

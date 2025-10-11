@@ -16,12 +16,6 @@ You can stream each song directly from the website, where you'll also find:
 - Additional devotional content
 - Links to download or purchase the songs
 
-## QR Code Access
-
-![Scan to access all songs at skylerthomas.com/songs](songs-qr-code.png)
-
-Scan this QR code with your smartphone camera to instantly access all the songs.
-
 ## Song List
 
 Here are all 14 songs featured in this book, in order of appearance:

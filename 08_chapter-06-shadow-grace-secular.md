@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-10 08:57:59
+last_updated: 2025-10-11 09:45:03
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-10-10 08:57:59*
+*Last updated: 2025-10-11 09:45:03*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace
@@ -20,8 +20,9 @@ last_updated: 2025-10-10 08:57:59
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 
-![Scan to listen: In the Shadow of Your Grace](qr-ch06-shadow-grace.png)
+**Listen at:** http://go.skylerthomas.com/wqg9eX
 
+![Scan to listen: In the Shadow of Your Grace](qr-ch06-shadow-grace.png)
 
 ---
 

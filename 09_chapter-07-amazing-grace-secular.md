@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-10 08:58:00
+last_updated: 2025-10-11 09:45:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-10-10 08:58:00*
+*Last updated: 2025-10-11 09:45:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:58:00
 
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 
-![Scan to listen: Amazing Grace](qr-ch07-amazing-grace.png)
+**Listen at:** http://go.skylerthomas.com/UCBWc5
 
+![Scan to listen: Amazing Grace](qr-ch07-amazing-grace.png)
 
 ---
 

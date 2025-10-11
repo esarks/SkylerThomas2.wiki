@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2150
-last_updated: 2025-10-10 08:57:55
+last_updated: 2025-10-11 09:44:56
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 2)
 
-*Last updated: 2025-10-10 08:57:55*
+*Last updated: 2025-10-11 09:44:56*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:57:55
 
 [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
 
-![Scan to listen: But Then I Prayed](qr-ch02-but-then-i-prayed.png)
+**Listen at:** http://go.skylerthomas.com/swI2s8
 
+![Scan to listen: But Then I Prayed](qr-ch02-but-then-i-prayed.png)
 
 ---
 

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2320
-last_updated: 2025-10-10 08:58:05
+last_updated: 2025-10-11 09:45:17
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 13)
 
-*Last updated: 2025-10-10 08:58:05*
+*Last updated: 2025-10-11 09:45:17*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 13: Devil's On The Run
@@ -19,8 +19,9 @@ last_updated: 2025-10-10 08:58:05
 
 [Devil's On The Run](https://www.skylerthomas.com/wp-content/uploads/2025/07/Devils-On-The-Run-III-Remix-Remastered-Remix.mp3)
 
-![Scan to listen: Devil's On The Run](qr-ch13-devils-run.png)
+**Listen at:** http://go.skylerthomas.com/xSXwkH
 
+![Scan to listen: Devil's On The Run](qr-ch13-devils-run.png)
 
 ---
 

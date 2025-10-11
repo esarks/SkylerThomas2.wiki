@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2318
-last_updated: 2025-10-10 08:58:04
+last_updated: 2025-10-11 09:45:15
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 11)
 
-*Last updated: 2025-10-10 08:58:04*
+*Last updated: 2025-10-11 09:45:15*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 11: Redemption's Story
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:58:04
 
 [Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
 
-![Scan to listen: Redemption Story](qr-ch11-redemption-story.png)
+**Listen at:** http://go.skylerthomas.com/MN36D4
 
+![Scan to listen: Redemption Story](qr-ch11-redemption-story.png)
 
 ---
 

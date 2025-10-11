@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-10 08:58:01
+last_updated: 2025-10-11 09:45:08
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-10 08:58:01*
+*Last updated: 2025-10-11 09:45:08*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:58:01
 
 [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
-![Scan to listen: Dig a Little Deeper](qr-ch08-dig-deeper.png)
+**Listen at:** http://go.skylerthomas.com/i0kY88
 
+![Scan to listen: Dig a Little Deeper](qr-ch08-dig-deeper.png)
 
 ---
 

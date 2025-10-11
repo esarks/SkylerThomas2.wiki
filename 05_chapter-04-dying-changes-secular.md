@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-10 08:57:56
+last_updated: 2025-10-11 09:45:00
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 4)
 
-*Last updated: 2025-10-10 08:57:56*
+*Last updated: 2025-10-11 09:45:00*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:57:56
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
-![Scan to listen: Dying Changes Everything](qr-ch04-dying-changes.png)
+**Listen at:** http://go.skylerthomas.com/7U8VKi
 
+![Scan to listen: Dying Changes Everything](qr-ch04-dying-changes.png)
 
 ---
 

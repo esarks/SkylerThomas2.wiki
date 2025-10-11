@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-10 08:58:03
+last_updated: 2025-10-11 09:45:13
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 10)
 
-*Last updated: 2025-10-10 08:58:03*
+*Last updated: 2025-10-11 09:45:13*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 10: Deep Roots, Strong Growth
@@ -20,8 +20,9 @@ last_updated: 2025-10-10 08:58:03
 
 [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
-![Scan to listen: I Will Trust You Lord](qr-ch10-trust-you-lord.png)
+**Listen at:** http://go.skylerthomas.com/DxCmnx
 
+![Scan to listen: I Will Trust You Lord](qr-ch10-trust-you-lord.png)
 
 ---
 

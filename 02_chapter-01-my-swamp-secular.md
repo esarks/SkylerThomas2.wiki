@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-10 08:57:53
+last_updated: 2025-10-11 09:44:55
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-10 08:57:53*
+*Last updated: 2025-10-11 09:44:55*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -18,8 +18,9 @@ last_updated: 2025-10-10 08:57:53
 
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 
-![Scan to listen: I Will Rise](qr-ch01-i-will-rise.png)
+**Listen at:** http://go.skylerthomas.com/8o4Etw
 
+![Scan to listen: I Will Rise](qr-ch01-i-will-rise.png)
 
 ---
 
