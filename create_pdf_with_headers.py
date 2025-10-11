@@ -302,8 +302,8 @@ def parse_markdown_to_pdf(md_file, output_pdf):
                 story.append(PageBreak())
             first_h1 = False
 
-            # Add chapter marker for Introduction only (since it doesn't have an H3)
-            if 'Introduction' in text:
+            # Add chapter marker for Introduction, Epilogue, and About the Author
+            if 'Introduction' in text or 'Epilogue' in text or 'About' in text:
                 story.append(ChapterMarker(text))
 
             story.append(Paragraph(text, h1_style))

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-11 09:45:08
+last_updated: 2025-10-11 13:12:50
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-11 09:45:08*
+*Last updated: 2025-10-11 13:12:50*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper

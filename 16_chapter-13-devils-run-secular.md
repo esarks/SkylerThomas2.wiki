@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2320
-last_updated: 2025-10-11 09:45:17
+last_updated: 2025-10-11 13:13:15
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 13)
 
-*Last updated: 2025-10-11 09:45:17*
+*Last updated: 2025-10-11 13:13:15*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 13: Devil's On The Run
