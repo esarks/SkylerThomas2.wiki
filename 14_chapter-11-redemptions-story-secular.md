@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2318
-last_updated: 2025-10-11 13:13:05
+last_updated: 2025-10-11 17:15:45
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 11)
 
-*Last updated: 2025-10-11 13:13:05*
+*Last updated: 2025-10-11 17:15:45*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 11: Redemption's Story
@@ -130,6 +130,7 @@ This is the promise for you: the years you spent in the swamp aren't wasted. God
 Christine Caine writes:
 
 > "Nothing is wasted in the economy of God. Not a tear, not a heartbreak, not a disappointment."
+>
 > — Christine Caine, *Undaunted*
 
 This isn't wishful thinking—it's the pattern we see throughout Scripture. Every loss, every wound, every seemingly meaningless season becomes raw material for God's redemptive work.
@@ -174,6 +175,7 @@ Until finally, in the fullness of time, the Seed comes: Jesus, born of a woman, 
 Redemption wasn't an afterthought. It was promised from the beginning. John Piper writes:
 
 > "The gospel is not a new plan. It is the revelation of God's eternal purpose—the mystery hidden for ages but now revealed."
+>
 > — John Piper, *God is the Gospel*
 
 Before the foundation of the world, God knew. Before sin entered, redemption was planned. This is the depth of His love.

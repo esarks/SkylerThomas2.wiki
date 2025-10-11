@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2321
-last_updated: 2025-10-11 13:13:48
+last_updated: 2025-10-11 17:15:47
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 14)
 
-*Last updated: 2025-10-11 13:13:48*
+*Last updated: 2025-10-11 17:15:47*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 14: Living in the Moment
@@ -159,6 +159,7 @@ Living in the moment doesn't mean being oblivious to the future. It means trusti
 Corrie ten Boom, who lived through the horrors of a Nazi concentration camp, learned this truth:
 
 > "Worry does not empty tomorrow of its sorrow. It empties today of its strength."
+>
 > — Corrie ten Boom, *Clippings from My Notebook*
 
 If anyone had reason to worry about tomorrow, it was Corrie. But she discovered that borrowing tomorrow's troubles only robs today of the grace needed to live it well.

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-11 13:11:35
+last_updated: 2025-10-11 17:15:36
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-11 13:11:35*
+*Last updated: 2025-10-11 17:15:36*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -151,13 +151,11 @@ Exhaustion whispers: *You're too tired to move. The swamp is killing you, but at
 
 Identity whispers: *If you're not the strong one, the competent one, the leader—who are you?*
 
-Dallas Willard explains why the swamp is so exhausting. We cannot transform ourselves. We cannot make ourselves into the people we need to be. Every self-help program, every technique, every discipline—pursued as self-salvation—will fail. Not because the practices are bad, but because we're asking them to do something they cannot do: save us.
+One spiritual teacher explains why the swamp is so exhausting:
 
-As Willard writes in *The Great Omission*:
-
-> "Grace is not opposed to effort; it is opposed to earning."
-
-You cannot earn transformation by trying harder. But you can position yourself where transformation happens.
+> "We cannot transform ourselves. We cannot make ourselves into the people we need to be. Every self-help program, every technique, every discipline—pursued as self-salvation—will fail. Not because the practices are bad, but because we're asking them to do something they cannot do: save us. Grace is not opposed to effort; it is opposed to earning. You cannot earn transformation by trying harder. But you can position yourself where transformation happens."
+>
+> — Dallas Willard, *The Great Omission*
 
 Here's the swamp's hidden curriculum: the self-salvation project is a lie.
 

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2144
-last_updated: 2025-10-11 13:11:27
+last_updated: 2025-10-11 17:15:34
 ---
 
 # Out of the Swamp: How I Found Truth (Introduction)
 
-*Last updated: 2025-10-11 13:11:27*
+*Last updated: 2025-10-11 17:15:34*
 
 ## The Wayfarer's Anthem
 
