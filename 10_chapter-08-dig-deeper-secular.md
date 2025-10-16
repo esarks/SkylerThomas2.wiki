@@ -1,18 +1,17 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-11 17:15:42
+last_updated: 2025-10-15 22:42:10
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-11 17:15:42*
+*Last updated: 2025-10-15 22:42:10*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
 
-> "They will be like a tree planted by the water
-> that sends out its roots by the stream."
-> — Jeremiah 17:8
+> "You will seek me and find me when you seek me with all your heart."
+> — Jeremiah 29:13
 
 ---
 
@@ -30,11 +29,7 @@ You've journeyed through seven chapters now. You've named the swamp, cried out, 
 
 You've been washed. The surface mud is gone. You look better. Smell better. Function better.
 
-But now I need to ask you something uncomfortable:
-
 **Are you willing to let grace go deeper than the surface?**
-
-Because here's what I've learned: Getting clean isn't the same as getting healed.
 
 It's like the sign in the doctor's office: "Do you want to be right, or do you want to be well?"
 
@@ -78,7 +73,7 @@ To heal that wound, you have to open it again. You have to cut through the scar 
 
 You can't numb this. Real healing requires you to feel. To face. To dig.
 
-The writing that follows came from my season of excavation. When I discovered that time doesn't heal all wounds—it just buries them deeper. The only way to true healing was through the pain I'd been avoiding for years.
+The song in this chapter came from my season of excavation. When I discovered that time doesn't heal all wounds—it just buries them deeper. The only way to true healing was through the pain I'd been avoiding for years.
 
 Grace doesn't just wash the surface. Grace goes deep. All the way down to the bedrock truth of who you are beneath the wounds, beneath the scars, beneath the lies you've believed about yourself.
 
@@ -109,8 +104,6 @@ Grace doesn't skim the surface. It goes all the way down. Down to the root. Down
 
 But grace isn't afraid of your depth.
 
-Grace dives. Grace excavates.
-
 Grace says: "Show me the wound. I know how to heal it."
 
 Philip Yancey writes:
@@ -135,7 +128,7 @@ You're not building a new self from scratch. You're uncovering your true self—
 
 Dallas Willard writes in *Renovation of the Heart*:
 
-> "Actions are not impostions on who we are, but are expressions of who we are. They come out of our heart and the inner realities it supervises and interacts with."
+> "Actions are not impositions on who we are, but are expressions of who we are. They come out of our heart and the inner realities it supervises and interacts with."
 >
 > — Dallas Willard, *Renovation of the Heart*
 
@@ -193,8 +186,6 @@ These beliefs formed in moments of pain. And they've been running our lives ever
 
 **Layer 5: Bedrock Truth**
 
-All the way down, beneath all the layers, is the bedrock truth:
-
 You are loved. You are worthy. You are enough. You are beloved.
 
 This truth was true before the wounds. It remained true through the wounds. And it's true now, underneath all the layers.
@@ -208,8 +199,6 @@ Jesus tells a parable in Matthew 13:
 > "The Kingdom of Heaven is like a treasure that a man discovered hidden in a field. In his excitement, he hid it again and sold everything he owned to get enough money to buy the field."
 >
 > — Matthew 13:44 (NLT)
-
-The treasure is there. Already in the field. The work isn't creating the treasure—it's finding it.
 
 Once you find it, you'll give up everything to possess it. Not out of obligation. Out of joy.
 
@@ -268,116 +257,7 @@ A.W. Tozer captures this beautifully:
 Surface religion settles for low thoughts—a manageable concept that confirms our preferences. Deep transformation requires digging down to encounter what's truly Real—infinite, holy, transcendent, and yet intimately near. When we behold rightly, we cannot remain unchanged.
 
 ---
-## Stories of Digging Deeper
-
-**Want to hear some ancient stories about this kind of excavation?**
-
-**Isaac Re-Digging the Wells (Genesis 26:18)**
-
-Picture the scene: Isaac is living in the Negev, the dry southern desert where his father Abraham once dwelt. Water is life here—without wells, there's no survival. No water for people, no water for flocks, no way to stay in the land.
-
-Abraham had done the hard work years before. He'd dug deep wells, found water, established a life. But after Abraham died, enemies came and filled in every single well. They hauled dirt and rocks, stopped up the openings, buried the sources. It was sabotage—an attempt to drive Isaac out, to reclaim the land, to erase Abraham's legacy.
-
-Isaac could have left. Could have said, "The wells are gone. The work is undone. I'll start somewhere else."
-
-But he didn't. The text says:
-
-> "He reopened the wells his father had dug, which the Philistines had filled in after Abraham's death. Isaac also restored the names Abraham had given them."
->
-> — Genesis 26:18 (NLT)
-
-Isaac had to dig again. Shovel by shovel, stone by stone, removing the fill, excavating through layers of debris until he hit the original well shaft. The wells had been there. His father had done the work. Water had flowed. But over time, they'd been deliberately stopped up, buried, hidden.
-
-Now Isaac had to re-dig them. Hard, sweaty, exhausting work. Digging through sabotage. Excavating through enemy interference. Going back to what was true from the beginning.
-
-This is the work of excavation. The well was dug. Your true identity was established. The truth about you was set. The well is there.
-
-But over the years, enemies have filled it in. Trauma, lies, shame, false beliefs—they've stopped up the well.
-
-Digging deeper means re-opening the wells. Going back to what was true from the beginning. Excavating through all the fill until you hit water again.
-
-And when you do, the water is still there.
-
-Still living. Still life-giving.
-
-**Deep Calls to Deep (Psalm 42:7)**
-
-The psalmist writes:
-
-> "I hear the tumult of the raging seas as your waves and surging tides sweep over me."
->
-> — Psalm 42:7 (NLT)
-
-There's a depth in Reality that calls to the depth in you. Not the surface you. Not the performed you. The real you. The deep you.
-
-Love doesn't want your mask. It wants your heart. Doesn't want your performance. Wants your presence.
-
-The only way to give access to your depth is to dig. To go below the surface. To cut through the scar tissue and invite healing into the wound.
-
-Deep calls to deep. The depth of Love is reaching for the depth of your need.
-
-When they meet, healing happens.
-
-Timothy Keller writes:
-
-> "We never become safe from temptation. We become holy not by avoiding sin, but by loving God. When we flee to God in our fear and brokenness, we find that He can use even our darkest moments to draw us deeper into His love."
->
-> — Timothy Keller, *Walking with God Through Pain and Suffering*
-
-The deep waters aren't a place to avoid—they're the place where we encounter Love most profoundly. When we stop running from our depths and instead invite healing into them, transformation becomes possible.
-
-**The Woman at the Well Going Deeper (John 4)**
-
-It's noon—the hottest part of the day. No one comes to the well at noon if they can help it. You come in the morning or evening when it's cooler, when the other women are there, when drawing water becomes a social event.
-
-But this woman comes at noon. Alone. Because she can't face the other women. Can't bear the stares, the whispers, the judgment. Five marriages. Five. And the man she's with now isn't even her husband. Everyone knows. Everyone talks.
-
-So she comes when no one else is there.
-
-Except today, there's a Jewish man sitting by the well. A Jew. In Samaria. Jews don't come here. And they definitely don't talk to Samaritan women.
-
-But He does. "Give me a drink."
-
-The conversation starts surface-level, defensive:
-
-Woman: "You're a Jew. I'm a Samaritan. Why are you even talking to me?"
-
-Jesus could have stayed at that level—cultural barriers, religious differences, safe territory. But He goes deeper:
-
-Jesus: "If you knew who was asking, you'd ask me for living water."
-
-Woman: "You don't have a bucket. Where's this water coming from?"
-
-Still surface. Still literal. Still protected. But Jesus goes deeper:
-
-Jesus: "Everyone who drinks this water will be thirsty again, but whoever drinks the water I give will never thirst."
-
-Woman: "Sir, give me this water!"
-
-Getting closer. She's starting to want something. But Jesus goes even deeper:
-
-Jesus: "Go call your husband."
-
-There it is. The question she dreads. The reality she can't escape.
-
-Woman: "I don't have a husband."
-
-She states it simply. Flatly. Hoping that ends it.
-
-Jesus: "You're right. You've had five husbands, and the man you're with now isn't your husband."
-
-Now we're at the wound. The shame. The thing she came at noon to avoid facing. The thing everyone in town whispers about. The reason she's alone.
-
-And Jesus—He doesn't condemn her. Doesn't lecture her. Doesn't pull back in disgust. He just sees her. Fully. Knows her completely. And still offers her living water.
-
-From this depth—the place of wound and shame and honesty—she encounters Jesus as the Messiah. And everything changes. She leaves her water jar behind and runs back to town, no longer hiding, and tells everyone: "Come see a man who told me everything I ever did!"
-
-That's what happens when we let truth go deep. Transformation flows from depth, not surface.
-
----
 ## The Core Scripture Truth
-
-Here's the promise that makes digging possible:
 
 > "If you look for me wholeheartedly, you will find me."
 >
@@ -404,55 +284,31 @@ But if you never dig deeper—if you stay in the shallows, protecting the depths
 
 Because grace doesn't just want to clean you. Grace wants to heal you. And healing requires depth.
 
-The wayfarer moment in this chapter is the moment you decide:
-
-I'm not going to keep protecting this wound. I'm not going to keep numbing this pain. I'm not going to keep living with scar tissue that fools me into thinking I'm healed when I'm just covered up.
-
 I'm going to dig. Open the wound. Let it drain. I'm going to invite healing into the deepest, most protected places and trust that grace is sufficient even there.
-
-*Take a breath.*
-
-This is terrifying. Because what if the wound is too deep? What if the pain is too much? What if you open it and you can't survive it?
 
 But here's the promise: you don't dig alone. Love is the excavator. It has the skill to go deep without destroying you. It knows exactly how deep to dig and exactly how to heal what it uncovers.
 
-Proverbs 20:5 says:
-
-> "Though good advice lies deep within the heart, a person with understanding will draw it out."
->
-> — Proverbs 20:5 (NLT)
-
 God has the insight. He knows how to draw out what's buried. And when He does, transformation happens. Not surface transformation. Deep, lasting, bedrock transformation.
 
----
 ## Song Integration
 
 "Time heals all wounds"—it sounds like truth until you discover something painful: time doesn't heal wounds. Time just buries them deeper under layers of scar tissue until we've convinced ourselves we're fine when we're actually just numb.
 
 "Dig a Little Deeper" emerged from that season of excavation—when I learned you can't heal what you won't feel, and you can't feel what you keep buried.
 
-My counselor, Dr. Petit, explained it with devastating clarity: "It's been said time heals all wounds...yet for the untreated or poorly treated wound, time will infect then scar. For the unset or improperly set bone, time will knit then lame." This is medically accurate. A wound left untreated doesn't heal—it becomes infected and forms scar tissue over the infection. A broken bone left unset knits back together in the wrong position, leaving you permanently lame.
+My counselor, Dr. Tom Petit, explained it with devastating clarity:
 
-The same is true spiritually and emotionally. Time doesn't heal soul wounds. Proper treatment does. And proper treatment requires digging—opening the wound, draining the infection, then giving time as the servant of healing rather than as the supposed healer itself. For years, I'd been functioning around my wounds rather than healing them. I looked healed. I sounded healed. But I was just well-rehearsed at hiding.
+> "It's been said time heals all wounds...yet for the untreated or poorly treated wound, time will infect then scar. For the unset or improperly set bone, time will knit then lame. Treat the wound properly, set the bone right, then time becomes a servant of healing and ceases to be its enemy. As it is with the body so it is with the soul, the interaction, the conversation, and the relationship."
+>
+> — Dr. Tom Petit
 
-The turning point came when my counselor helped me distinguish between the "reactive self" and the "real self." After moments when I'd reacted poorly, he would ask: "What specifically was reactive? Once that becomes clear, we can explore why that's a trigger." That question opened the door to excavation. Triggers aren't random. They're connected to wounds. To disarm the trigger, you have to heal the wound. But to heal the wound, you have to open it.
+This is medically accurate. A wound left untreated doesn't heal—it becomes infected and forms scar tissue over the infection. A broken bone left unset knits back together in the wrong position, leaving you permanently lame.
 
-This terrified me. The wound was covered, scarred over. Opening it meant feeling the original pain again. Meant acknowledging how deep it went. Meant admitting I wasn't as healed as I'd been pretending to be.
-
-The song begins by calling out the platitude: "They say that time can heal what's broke, but it just whispers empty hope." Time as healer is an empty promise. The pre-chorus captures the breaking point: "I tried to fake it 'til I made it, but I can't outrun what's breaking me." The decision to stop running and start digging.
-
-The chorus is theologically crucial: "So I'm gonna dig a little deeper, down where the hurting hides. Open the scar so grace can reach, the pain that's buried deep inside." We don't dig just to feel the pain—we dig so grace can reach what's been inaccessible. As long as the wound is buried under scar tissue, grace can't touch it. But when we expose it to light and truth, grace can do its healing work. "It's gonna hurt, I know it will, and healing starts when I finally feel."
-
-Verse two introduces the promise that makes excavation possible: "Truth won't run, it stands its ground, and mercy whispers through the sound: 'You're not alone, I'm still right here, even in your tears.'" Presence in the pain. God doesn't wait until we're healed to show up. He meets us in the mess, in the tears, in the raw exposed wound. Not after them, not despite them, but in them.
-
-The bridge confesses dependence: "I can't do this on my own, but I was never meant to be alone." We can't heal ourselves. We need divine help and human help—counselors, friends, community. "You reach into the mess I've made, and call my broken heart by name." God doesn't wait for us to clean up before reaching in. He reaches into the chaos and calls our hearts by name—identity based not on our wounds but on whose we are.
-
-The final chorus testifies: "So I dig a little deeper, You meet me in the pain. You wash my wounds with holy light, and I am whole again. It hurts, but I can feel again." The paradox of healing: the pain doesn't disappear, but it's no longer the only reality. God's presence in the pain is also real. And presence transforms pain from something that destroys to something that refines.
-
-Since writing this song, excavation has become a rhythm, not a one-time event. But I'm no longer afraid of the digging. The deeper I go, the more grace I find. Time doesn't heal all wounds. But grace—when we're willing to dig deep enough to let it reach us—heals what time cannot.
+The same is true spiritually and emotionally. Time doesn't heal soul wounds. Proper treatment does. And proper treatment requires digging—opening the wound, draining the infection, then giving time as the servant of healing rather than as the supposed healer itself.
 
 ---
-## Lyrics: Dig a Little Deeper
+
+## Song Lyrics: (Dig a Little Deeper)
 
 **Verse 1**
 They say that time can heal what's broke,
@@ -480,68 +336,6 @@ I'm gonna dig, dig a little deeper,
 'Til I find my soul.
 
 ---
-
-**Verse 2**
-The night comes calling like before,
-I see those shadows on my door.
-Every memory wakes again,
-I feel the weight I can't defend.
-
-Truth won't run, it stands its ground,
-And mercy whispers through the sound:
-"You're not alone, I'm still right here,
-Even in your tears."
-
-**Pre-Chorus**
-I've tried to numb it, tried to drown it,
-But grace keeps reaching down for me.
-
-**Chorus**
-So I'm gonna dig a little deeper,
-Down where the hurting hides.
-Open the scar so grace can reach,
-The pain that's buried deep inside.
-It's gonna hurt, I know it will,
-And healing starts when I finally feel.
-I'm gonna dig, dig a little deeper,
-'Til I find my soul.
-
----
-
-**Verse 3 (The Turning Point)**
-Morning breaks, the light comes in,
-A softer voice beneath my skin.
-The chains I wore begin to slide,
-As mercy breathes me back to life.
-
-I feel Your love in every breath,
-A quiet peace where fear once slept.
-I'm not the same, I'm waking new,
-The pain is real — but so are You.
-
----
-
-**Bridge**
-I can't do this on my own,
-But I was never meant to be alone.
-You reach into the mess I've made,
-And call my broken heart by name.
-You say, "Come and drink from the well that won't run dry."
-And for the first time, I believe — I'm alive.
-
----
-
-**Final Chorus**
-So I dig a little deeper,
-You meet me in the pain.
-You wash my wounds with holy light,
-And I am whole again.
-It hurts, but I can feel again,
-I can laugh, I can cry again.
-'Cause I dug, I dug a little deeper,
-And I found You there within.
-
----
 ## Key Takeaways
 
 - **Time doesn't heal wounds—proper treatment does.** Scars can fool you into thinking you're healed when you're just covered up. Real healing requires excavation, not just waiting.
@@ -551,8 +345,6 @@ And I found You there within.
 
 ---
 ## Reflections for the Road
-
-These aren't questions to answer quickly. They're invitations to dig.
 
 **Questions for the Journey:**
 
@@ -568,46 +360,6 @@ These aren't questions to answer quickly. They're invitations to dig.
 
    You can't do this alone. Who can you trust to sit with you in the pain without trying to fix it too quickly? If you don't have anyone, who could you ask God to bring into your life?
 
-4. **Read Psalm 42 slowly. What is the "deep" that's calling to the "deep" in you right now?**
-
-   Don't rush past this. Let the imagery sink in. Waterfalls. Waves. Depths. What is Love inviting you into? What is it calling out of you?
-
----
-## Practice: Excavation Journaling
-
-This is hard work. Don't rush it. Set aside unhurried time—maybe a whole afternoon or evening. Find a quiet place where you won't be interrupted.
-
-Bring your journal. And pray this prayer:
-
-**"God, I invite You to excavate. Show me the layers I've been living under. Help me dig through performance, shame, wounds, and false beliefs until I hit bedrock truth. I trust that Your grace is deep enough to reach all the way down. Give me courage to not turn away from what You uncover. And help me know I'm not alone in this. Amen."**
-
-Then work through these layers, one at a time:
-
-**Layer 1: Performance**
-- How do I perform for others? What version of myself do I present?
-- What am I afraid people will see if I stop performing?
-
-**Layer 2: Shame**
-- What do I believe about myself that I'm ashamed of?
-- Complete this sentence: "If people really knew _______ about me, they would _______."
-
-**Layer 3: Wounds**
-- What are the significant wounds I carry? (Name them. Be specific.)
-- How have these wounds shaped the way I relate to God, to others, to myself?
-
-**Layer 4: False Beliefs**
-- What conclusions did I draw from my wounds?
-- What lies do I believe about my worth, my identity, my belovedness?
-
-**Layer 5: Bedrock Truth**
-- Beneath all the layers, what is the truth God speaks over me?
-- What does Scripture say about my identity?
-
-Write honestly. Don't edit. Don't make it sound spiritual. Just dig.
-
-And when you hit bedrock—when you uncover the truth underneath all the layers—receive it. Let it sink in. Let it be the foundation you build on.
-
----
 ## Closing Image
 
 You're in the water now, and it's deeper than before. Not ankle-deep anymore. Waist-deep. The current is stronger here, pulling at you, but also holding you.
@@ -615,31 +367,5 @@ You're in the water now, and it's deeper than before. Not ankle-deep anymore. Wa
 And you're doing something you've never done before: you're digging. Not on dry land where you can control the excavation. In the water. Letting the current carry away what you unearth.
 
 You dig through performance—the mask you've worn for so long it feels like your face. You lift it off and hand it to the current. It floats away downstream.
-
-You dig through shame—the voice that's been screaming "you're not enough" for years. You name it as a lie, and the water washes it away.
-
-You dig through the wounds—the places where you were hurt, betrayed, abandoned. You open them to the light and air, and you feel the sting. But you also feel the water, clean and living, flowing into the wound. Washing out the infection. Beginning to heal what's been festering in the dark.
-
-You dig through the false beliefs—"I'm broken beyond repair," "I'm too much," "I'm not enough," "If they really knew me, they'd leave"—and as each one surfaces, you hold it up to the light. And in the light, you see it for what it is: a lie. Not bedrock. Not truth. Just debris.
-
-And finally—finally—you hit bedrock.
-
-Solid. Unshakeable. True.
-
-*Take a breath.*
-
-You are loved. You are worthy. You are enough. You are beloved. Not because of what you do. Because of who you are. Who you've always been, underneath.
-
-The water is deeper here. But you're not drowning. You're standing. On bedrock. And the current that once felt threatening now feels like an embrace.
-
-You've dug a little deeper. And what you found—what was there all along—is grace. Deep, abiding, bedrock grace.
-
-Great is His faithfulness. New every morning. Deep enough to reach the deepest wound. Strong enough to carry you through the healing.
-
-You're not done digging. There's always more to uncover. Always deeper to go.
-
-But you're not afraid anymore. Because you know now: the deeper you dig, the more grace you find.
-
-And grace, you're discovering, has no bottom.
 
 ---

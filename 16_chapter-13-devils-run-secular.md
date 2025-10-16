@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2320
-last_updated: 2025-10-11 17:15:46
+last_updated: 2025-10-15 22:43:15
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 13)
 
-*Last updated: 2025-10-11 17:15:46*
+*Last updated: 2025-10-15 22:43:15*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 13: Devil's On The Run
@@ -127,8 +127,6 @@ The devil's primary weapon isn't force—it's deception. He can't take your salv
 
 And if he can get you to believe the lies, he can render you ineffective.
 
-His strategy is always the same: make you doubt who you are in Christ.
-
 *"You're not really forgiven."*
 *"God is still angry with you."*
 *"You've failed too many times."*
@@ -160,8 +158,6 @@ No sin is too big for grace—grace is bigger than all of them combined (Romans 
 When you stand in these truths, the lies lose their power. The accusations fall flat. The enemy has nothing to work with.
 
 Because truth always defeats lies. And grace always trumps accusation.
-
-A.W. Tozer offers a sobering reminder:
 
 > "The devil is a better theologian than any of us and is a devil still."
 > — A.W. Tozer, *The Knowledge of the Holy*
@@ -226,102 +222,6 @@ Stand firm in freedom. Don't go back to slavery. Don't pick up chains that Chris
 The devil is on the run. And you're free to live like it.
 
 ---
-## Stories of Spiritual Warfare
-
-**Jesus' Temptation in the Wilderness (Matthew 4:1-11)**
-
-Forty days. Forty nights. No food. No shelter. Just Jesus, alone in the wilderness—a barren landscape of stone and sand, scorching heat by day, bitter cold by night. The same wilderness where Israel wandered for forty years. The same kind of testing ground where God's people failed again and again.
-
-Jesus is hungry. Not the kind of hunger you feel when you skip lunch. The kind that makes your stomach cramp, your head swim, your vision blur. His body is screaming for food. Every stone looks like bread. And that's exactly when the enemy shows up.
-
-*"If you are the Son of God, command these stones to become bread."*
-
-If. That word is a knife. The Father just spoke at Jesus' baptism: "This is my beloved Son." But now the devil plants doubt: *If* you are... *If* God really loves you, why are you starving? *If* you're really His Son, why doesn't He provide? Prove it. Use your power. Take care of yourself.
-
-Jesus' response cuts through the fog of hunger with clarity: "It is written: 'Man shall not live on bread alone, but on every word that comes from the mouth of God.'"
-
-The second test shifts location—suddenly they're at the highest point of the temple in Jerusalem, hundreds of feet above the ground. People below look like ants. The drop is dizzying.
-
-*"If you are the Son of God, throw yourself down from the temple."*
-
-Again, *if*. But this time the devil quotes Scripture—Psalm 91, God's promise of protection. See? God will catch you. He has to. It's promised. Test it. Prove it. Force God's hand.
-
-Jesus doesn't flinch: "It is also written: 'Do not put the Lord your God to the test.'"
-
-The third temptation is the most brazen. The devil shows Jesus all the kingdoms of the world in an instant—their wealth, their power, their glory. Everything Jesus came to redeem, offered as a shortcut.
-
-*"All this I will give you if you will bow down and worship me."*
-
-No more *if*. Now it's a straight-up offer: Skip the cross. Avoid the suffering. Take the kingdom now. Just bow.
-
-Jesus' final response is sharp, decisive: "Away from me, Satan! For it is written: 'Worship the Lord your God, and serve him only.'"
-
-And the devil left. Fled. Ran.
-
-This is the pattern for every believer. The enemy will attack your identity in Christ. He'll offer shortcuts. He'll tempt you to doubt God's promises.
-
-Your response? Stand on truth. Speak Scripture. Resist with confidence.
-
-And he will flee. Just like he fled from Jesus.
-
-**Peter Sinking (Matthew 14:22-33)**
-
-The storm hits in the middle of the night. Wind howling. Waves crashing over the bow. The disciples are straining at the oars, trying to keep the boat from capsizing. They're experienced fishermen—they've been through storms before. But this one is different. Relentless. Exhausting. And Jesus isn't with them.
-
-Then, in the pre-dawn darkness, they see something impossible: a figure walking on the water. Their first reaction isn't faith—it's terror. "It's a ghost!" But then they hear His voice cutting through the wind: "Take courage! It is I. Don't be afraid."
-
-Peter, impulsive as always, shouts back: "Lord, if it's you, tell me to come to you on the water."
-
-"Come."
-
-One word. One invitation. And Peter—reckless, passionate Peter—climbs over the side of the boat. His foot touches the surface. And it holds. He takes another step. Still holding. He's walking on water. Actually walking on water.
-
-For a few glorious moments, Peter is doing the impossible. Eyes locked on Jesus. Faith overriding physics.
-
-Then he notices the wind. Feels the spray of the waves hitting his legs. Hears the roar of the storm around him. His brain catches up with what he's doing—*I'm standing on water, this is insane, I'm going to drown*—and the moment he shifts his focus from Jesus to the circumstances, he starts to sink.
-
-Not slowly. Fast. Water up to his knees, his waist, his chest. Panic floods in.
-
-And he cries out: "Lord, save me!"
-
-Three words. Not a theological treatise. Not a confession of unworthiness. Not an apology for his lack of faith. Just a desperate, drowning cry.
-
-And immediately—not after Peter proved himself, not after Peter had a better attitude, not after Peter pulled himself together and deserved it—immediately, Jesus reached out His hand and caught him.
-
-That's the pattern. Not "get yourself together and then call on Jesus." But "call on Jesus from the middle of your sinking."
-
-The enemy wants you to think you have to fix yourself before God will help you. But Jesus reaches out immediately when you cry out.
-
-> "We are not necessarily doubting that God will do the best for us; we are wondering how painful the best will turn out to be."
-> — C.S. Lewis, *Letters to Malcolm*
-
-**The Fall of Satan (Revelation 12:7-12)**
-
-Picture the scene: war breaks out in heaven. Not a skirmish. Not a disagreement. War. Michael and his angels arrayed against the dragon and his forces. The ancient serpent, the one who deceived Eve in the garden, the accuser who has stood before God's throne day and night bringing charges against His people—he thought he could win.
-
-But he couldn't. "He was not strong enough."
-
-> "Then war broke out in heaven... But he was not strong enough, and they lost their place in heaven. The great dragon was hurled down—that ancient serpent called the devil, or Satan... The accuser of our brothers and sisters, who accuses them before our God day and night, has been hurled down."
->
-> — Revelation 12:7-10
-
-Not escorted out. Not gently removed. Hurled. Thrown down like a defeated enemy. The one who claimed to be like God, the one who promised Eve she could be like God, the one who has been accusing God's children for millennia—cast out. Expelled. Defeated.
-
-And the response of heaven? Not relief. Not cautious celebration. A victory shout: "Now have come the salvation and the power and the kingdom of our God, and the authority of his Messiah!"
-
-The accuser is cast down. His accusations no longer stand. His authority is revoked. His place in heaven is gone. The victory is complete, cosmic, irreversible.
-
-And the call to believers?
-
-> "They triumphed over him by the blood of the Lamb and by the word of their testimony; they did not love their lives so much as to shrink from death."
->
-> — Revelation 12:11
-
-You overcome by the blood of the Lamb (Christ's finished work) and the word of your testimony (standing in truth).
-
-Christ's victory + your faith = the devil on the run.
-
----
 ## The Core Scripture Truth
 
 **Colossians 2:13-15** - "And having disarmed the powers and authorities, he made a public spectacle of them, triumphing over them by the cross."
@@ -348,8 +248,6 @@ You're holding ground that's already been won. Standing in victory that's alread
 
 This is spiritual warfare from rest. From confidence. From the unforced rhythms of grace.
 
-The devil is on the run. Not because you're strong, but because Christ is victorious.
-
 And in Him, you share that victory.
 
 ---
@@ -361,33 +259,13 @@ For years, I felt like I was barely holding on. Every temptation was a potential
 
 I was fighting for victory—trying to earn it, prove it, secure it through my effort and willpower.
 
-But I kept losing. Or at best, barely winning. And the exhaustion was crushing.
-
-Then I encountered Colossians 2:15. "Having disarmed the powers and authorities, he made a public spectacle of them, triumphing over them by the cross."
-
 Wait. The enemy is already disarmed? Already defeated? Already on the run?
-
-It didn't feel that way. It felt like he was winning. Gaining ground. Stealing my peace, my joy, my confidence.
-
-But the truth wasn't about how it felt. It was about what Christ accomplished.
 
 And slowly—so slowly—I began to shift. From fighting for victory to fighting from victory. From desperation to confidence. From fear to faith.
 
-I started speaking truth to the lies. Not hoping the truth would work, but knowing it would.
-
-*"You say I'm not forgiven. But Scripture says I am—completely, fully, eternally."*
-*"You say God is angry with me. But Scripture says His wrath was satisfied at the cross."*
-*"You say I'll never be free. But Scripture says whom the Son sets free is free indeed."*
-
 And every time I stood on truth, the lies lost their power. The accusations fell flat. The enemy fled.
 
-Not because I was strong. But because I was standing on ground he couldn't touch.
-
-I'm still learning this. Still growing in it. There are days when the lies feel louder than the truth. Days when I forget that the victory is already won.
-
 But more and more, I'm living from victory instead of for it. Resisting from rest instead of from fear. Standing in confidence because Christ has already triumphed.
-
-The devil is on the run. And I'm learning to live in the freedom of that reality.
 
 ## Song Integration
 
@@ -395,22 +273,9 @@ The attack came when I thought I was finally safe. I'd been out of the swamp, wa
 
 Then something happened. I was reading Colossians 2, barely able to focus, when verse 15 leaped off the page: *"Having disarmed the powers and authorities, he made a public spectacle of them, triumphing over them by the cross."* Three words stopped me: **Disarmed. Public spectacle. Triumphed.** In that moment, I realized what I'd been doing wrong.
 
-I'd been fighting **for** victory—like the outcome was in doubt, like I had to win through my strength, my determination, my spiritual disciplines. But that's not how it works. The victory is already won. The enemy is already defeated. Jesus didn't just wound him—He disarmed him, stripped him of his weapons, made a public spectacle of his defeat, triumphed over every power of darkness. **Past tense. Done. Finished.**
-
-I don't fight **for** victory. I fight **from** victory. The devil isn't a threat I have to overcome. He's a defeated foe I resist from a position of victory. This shift changed everything. When you're fighting **for** victory, you fight from fear, from desperation, from weakness. But when you're fighting **from** victory, you fight from confidence, from rest, from strength—not your own, but Christ's.
-
-This is a declaration, a proclamation, a battle cry. When you're in spiritual warfare, you don't whisper or hedge. You declare truth—loudly, boldly, with authority. The song does exactly this. It's aggressive, confrontational, declarative. Each line hits like a punch. Because that's what truth does to lies—it demolishes them.
-
-The chorus declares: *"The devil is a liar, he's done. Ain't no grace where he's from. Devil's on the run—'cause I'm saved by grace."* Three truths: (1) The devil is a liar—everything he says is deception, every accusation false. (2) He's done—past tense, finished, defeated. Not "will be done someday." Done now. (3) Devil's on the run—he's the one fleeing, not me. Because I'm saved by grace. Notice: the reason for his defeat isn't my strength. It's grace. Always grace.
-
-The bridge goes back to the source: *"Oh the blood! Oh the Lamb! Crushed the devil with a mighty hand."* The victory wasn't won in my bedroom during a spiritual battle. It was won at Calvary two thousand years ago when Jesus shed His blood and crushed the serpent's head. Everything I'm declaring in this song is grounded in that finished work—not in my effort or discipline, but in His blood, His sacrifice, His triumph.
-
-Since writing this song, my approach to spiritual warfare has completely changed. I used to enter battles with anxiety. Now I enter with declarations: "Devil, you're already defeated. Christ disarmed you. You have no power here." I used to fight from fear. Now I fight from rest. Because the outcome isn't in doubt. I used to beg God for victory. Now I thank Him for victory already won and resist the enemy from that position of confidence.
-
-You don't fight to become victorious. You fight because you already are. You don't resist the devil hoping he'll flee. You resist him knowing he must flee because he's already defeated. You don't beg for freedom. You stand in the freedom Christ already won. The devil is on the run. Not someday. Right now.
-
 ---
-## Lyrics: Devil's On The Run
+
+## Song Lyrics: (Devil's On The Run)
 
 **[Verse 1]**
 Devil on the run
@@ -521,12 +386,8 @@ Jesus won — and I'm saved by grace
 
 ---
 
-## Practice: Truth Declarations
-
-One of the most powerful practices for spiritual warfare is declaring truth over the enemy's lies. Here's how:
-
 ### 1. Identify the lie
-What is the enemy whispering to you? What accusation feels most powerful? Write it down.
+What is the enemy whispering to you?. What accusation feels most powerful?.
 
 ### 2. Find the countering truth
 Search Scripture for the truth that directly counters the lie. For example:
@@ -535,13 +396,13 @@ Search Scripture for the truth that directly counters the lie. For example:
 - Lie: "You'll never be free." Truth: John 8:36, Galatians 5:1
 
 ### 3. Declare the truth out loud
-Don't just think it. Speak it. "Enemy, you say I'm not forgiven. But God's Word says that if I confess my sins, He is faithful and just to forgive me. I am forgiven—completely, fully, eternally. Your lie has no power here."
+Don't just think it.. Speak it..
 
 ### 4. Stand firm
-The lie will come back. That's what the enemy does. But every time it returns, declare the truth again.
+The lie will come back.. That's what the enemy does..
 
 ### 5. Thank God for the victory
-End by thanking God for the victory that's already been won. For the truth that sets you free. For the armor He provides. For the fact that in Christ, the devil is on the run.
+End by thanking God for the victory that's already been won.. For the truth that sets you free..
 
 ---
 ## Closing Image
@@ -552,30 +413,4 @@ The victory was secured long before you arrived. The cross was the decisive blow
 
 Your role wasn't to win. It was to stand. To hold the ground that Christ won. To resist an enemy who has no choice but to flee.
 
-And as you look across the battlefield, you see the truth: the devil is on the run.
-
-Not because you're powerful, but because Christ is victorious. Not because you fought hard, but because Jesus fought perfectly.
-
-You can see him now—the enemy, scrambling, fleeing, powerless. All the lies exposed. All the accusations silenced. All the weapons stripped away.
-
-He has nothing left. No authority. No claim. No ground to stand on.
-
-And you? You're standing in Christ. Clothed in His righteousness. Protected by His armor. Empowered by His Spirit. Living in His victory.
-
-The battle isn't to defeat the enemy. Christ did that at the cross.
-
-The battle is to believe it. To stand in it. To live from it.
-
-And when you do—when you really stand in the truth of Christ's victory—the devil has no choice but to run.
-
-Because he's already beaten. Already disarmed. Already on the run.
-
-And in Christ, you're on the winning side.
-
-You whisper the truth that's become your anthem: "Jesus won. The devil lost. And I'm saved by grace."
-
-And the enemy, hearing that truth, does the only thing he can do.
-
-He runs.
-
-Every single time.
+---

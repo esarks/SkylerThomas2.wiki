@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2319
-last_updated: 2025-10-11 17:15:46
+last_updated: 2025-10-15 22:43:12
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 12)
 
-*Last updated: 2025-10-11 17:15:46*
+*Last updated: 2025-10-15 22:43:12*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 12: Nothing is Wasted
@@ -169,8 +169,6 @@ One of the most profound ways God ensures nothing is wasted is by transforming o
 >
 > — 2 Corinthians 1:3-4
 
-Your pain isn't wasted when it becomes the bridge to someone else's healing.
-
 Your struggle isn't wasted when it becomes the testimony that gives someone else hope.
 
 Your scars aren't wasted when they become the proof that wounds can heal.
@@ -202,65 +200,6 @@ Counting the cost means asking: If my future self could speak to me today, what 
 This isn't anxiety about the future. It's wisdom. It's stewarding today in light of tomorrow. It's believing that even this moment—this choice, this breath, this step—matters eternally.
 
 Nothing wasted means: this day counts. This conversation counts. This choice counts. Because God is redeeming not just your past, but your present and future too.
-
----
-## Stories of Redemption
-
-**Joseph: From Pit to Palace (Genesis 37-50)**
-
-Joseph's story is one of the clearest pictures of "nothing is wasted" in all of Scripture.
-
-Betrayed by his brothers. Sold into slavery. Falsely accused. Imprisoned. For years, it looked like total waste.
-
-But God was weaving a story of redemption. The pit led to Potiphar's house. Prison led to the palace. And ultimately, Joseph's suffering positioned him to save not just Egypt, but his own family—the very ones who betrayed him.
-
-His words to his brothers capture the heart of "nothing is wasted":
-
-> "You intended to harm me, but God intended it for good to accomplish what is now being done, the saving of many lives."
->
-> — Genesis 50:20
-
-What others meant for evil, God meant for good.
-
-Not that God caused the harm. But that He redeemed it. He took what was meant for destruction and turned it into salvation.
-
-Nothing was wasted—not the betrayal, not the slavery, not the false accusations, not the imprisonment. All of it was being woven into a story of redemption.
-
-**The Cross: Ultimate Redemption of Waste (Luke 23:33-43)**
-
-If you want to see God's power to redeem waste, look at the cross.
-
-The most brutal, degrading, seemingly wasteful death imaginable. A young rabbi, full of potential, executed as a common criminal. Three years of ministry, ended. Disciples scattered. Hope crushed.
-
-Wasted. That's what it looked like.
-
-But that's not what it was. The cross wasn't waste—it was the hinge of history. The moment when all waste, all sin, all brokenness was gathered up and transformed.
-
-> "Having disarmed the powers and authorities, he made a public spectacle of them, triumphing over them by the cross."
->
-> — Colossians 2:15
-
-Death swallowed up in victory. The grave robbed of its power.
-
-If God can redeem the cross—if He can take the most wasteful, brutal death and make it the source of eternal life—then nothing in your life is beyond His redemptive reach.
-
-No season is too wasted. No pain is too great. No loss is too final.
-
-In God's economy, nothing is wasted. Not even death itself.
-
-**The Wasteland Restored (Joel 2:25-27)**
-
-After devastating judgment—locusts that destroyed everything—God makes a promise:
-
-> "I will repay you for the years the locusts have eaten—the great locust and the young locust, the other locusts and the locust swarm... You will have plenty to eat, until you are full, and you will praise the name of the LORD your God, who has worked wonders for you."
->
-> — Joel 2:25-26
-
-The years the locusts have eaten. The wasted years. The seasons of devastation and loss.
-
-God doesn't just stop the locusts. He repays. He restores. He redeems the wasted years.
-
-This is the promise: no season is so wasted that God can't redeem it. The years you think are lost—God will restore them. Not by turning back time. But by redeeming what was, transforming it, using it for His purposes.
 
 ---
 ## The Core Scripture Truth
@@ -300,33 +239,11 @@ I would look back and see waste. Just waste. And the weight of it was crushing.
 
 But slowly—so slowly—I began to see differently. Not because the facts changed. But because my understanding of God's character deepened.
 
-I started to ask different questions. Not "Why did I waste so much time?" but "Where was grace at work even when I couldn't see it?"
-
-And the answers surprised me.
-
-The years in the swamp taught me what I couldn't learn anywhere else: my desperate need for grace.
-
 The mistakes taught me compassion for others who struggle.
-
-The broken relationships taught me the cost of pride and the beauty of humility.
-
-Even the wasted years became the very years that prepared me for the work I'm doing now.
-
-Nothing was wasted. Not because I deserved redemption. But because God specializes in it.
 
 I began doing timeline work—intentionally looking back at my life and tracing the thread of grace through every season. The joyful seasons and the painful ones. The seasons of growth and the seasons of wandering.
 
-And in every season, I found the same thing: God was there. Working. Weaving. Redeeming.
-
-This didn't erase the pain. It didn't undo the consequences. But it reframed the story.
-
-What looked like waste became raw material for transformation.
-
 What felt like lost years became the very years that made me who I am.
-
-I'm learning to live from this truth: in the economy of God, nothing is wasted. Not the struggles. Not the failures. Not even the years I spent running from Him.
-
-All of it—every moment, every tear, every broken piece—God is redeeming. Repurposing. Transforming into something eternally valuable.
 
 And if God can redeem my wasteland, He can redeem yours too.
 
@@ -336,38 +253,15 @@ My therapist laid out the timeline of my life across the table and asked, "Do yo
 
 I didn't. All I saw were the wasted years.
 
-We'd been doing timeline work for weeks—mapping my life in seasons, marking the joyful ones and the painful ones, tracing the patterns of growth and wandering.
+The years I spent in addiction. The relationships I destroyed. The opportunities I squandered. The people I hurt. The potential I buried. All I could see was waste—years that could have been productive, holy, fruitful, but instead were consumed by my brokenness and sin.
 
-And I kept coming back to the same question: "Were those years wasted?"
+But she kept pointing: "Look at this season. What did you learn here? And here—who did you meet that changed everything? And this moment when you thought you were furthest from God—look what happened next." Slowly, reluctantly, I began to see it. The thread. Not a straight line of progress, but a meandering path of grace that wove through even my darkest seasons, redeeming what I thought was irredeemable.
 
-The years in toxic relationships. The job I stayed at too long. The ministry that blew up. The friendships that died. The opportunities I missed.
-
-Were they wasted?
-
-My first answer was always yes. Those years contributed nothing. They're just gone.
-
-But as I sat with it—as I traced the thread of grace through even the darkest seasons—I started to see something different.
-
-The toxic relationships taught me about boundaries, about self-worth, about the danger of deriving identity from someone else.
-
-The job I stayed at too long taught me resilience, taught me what I don't want, taught me to recognize when it's time to leave.
-
-The ministry that blew up taught me about burnout, about the cost of performance-based faith, about God's grace when everything falls apart.
-
-None of it was wasted. All of it was being redeemed.
-
-The song poured out as a declaration: "You will provide. You always do. Even when I walk through fire, You stay in the flame."
-
-Not because the fire isn't real. Not because it doesn't hurt. But because God doesn't waste it. He uses it. Redeems it. Transforms it.
-
-The chorus became my theology: "In the economy of Your love, nothing is wasted."
-
-Not "almost nothing." Nothing.
-
-Every tear. Every failure. Every lost year. God is weaving it into redemption.
+"Nothing is Wasted" came from that session and countless ones after it. The song captures the scandalous promise of Romans 8:28—that God works ALL things together for good. Not just the good things. Not just the obedient seasons. Not just the victories. ALL things. Every failure becomes a lesson. Every wound becomes a source of compassion. Every wasted year becomes raw material in God's hands. This isn't cheap positivity or spiritual bypass. This is the costly, mysterious, relentless work of a Redeemer who refuses to let any part of our story—even the parts we're ashamed of—go unredeemed.
 
 ---
-## Lyrics: Nothing is Wasted
+
+## Song Lyrics: (Nothing is Wasted)
 
 **[Verse 1]**
 You asked me to let go of what I held too tight
@@ -463,21 +357,17 @@ You are God... and nothing is wasted
 
 ---
 
-## Practice: The Timeline Exercise
-
-Here's how to do timeline work:
-
 ### 1. Draw your timeline
 On a large piece of paper, draw a horizontal line representing your life from birth to now. Mark major life events.
 
 ### 2. Mark the spiritual seasons
-Using different colors, mark seasons of growth, wandering, suffering, joy. Be honest. Don't spiritualize everything.
+Using different colors, mark seasons of growth, wandering, suffering, joy.. Be honest..
 
 ### 3. Look for the thread of grace
-Go back over your timeline and look for moments of grace—even in the hardest seasons. Where did God show up? Use another color to mark these moments.
+Go back over your timeline and look for moments of grace—even in the hardest seasons.. Where did God show up?.
 
 ### 4. Name what you're learning
-For each major season, write a one-sentence summary of what you learned or how you grew. Even the painful seasons. Even the "wasted" years.
+For each major season, write a one-sentence summary of what you learned or how you grew.. Even the painful seasons..
 
 ### 5. Write a prayer of redemption
 End by asking God to redeem every season. To use even the wasted years for His glory and your good.
@@ -491,26 +381,4 @@ And as you look back down the mountain at the path you've climbed, you see somet
 
 Every step—even the ones that felt like backsliding. Every turn—even the wrong ones. Every season—even the wasted ones. They all led here.
 
-Nothing was wasted.
-
-Not the swamp. Not the struggle. Not the years of wandering. All of it—every single moment—was woven into the tapestry of your story. A tapestry of redemption.
-
-You can see the ram in the thicket now. The provision that came at just the right moment. Not when you expected. Not how you imagined. But exactly when and how it was needed.
-
-And you understand: this is who God is. The God who provides. The God who redeems. The God who ensures that in His economy, nothing is ever wasted.
-
-You whisper the words that Abraham whispered centuries ago: "On the mountain of the Lord, it will be provided."
-
-And you know—deep in your bones, deeper than doubt, deeper than regret—it's true.
-
-God has provided. God is providing. God will provide.
-
-And because of that, nothing you've experienced, nothing you've suffered, nothing you've lost is wasted.
-
-It's all raw material for redemption. All part of the story. All woven into the unforced rhythms of grace.
-
-Nothing is wasted.
-
-On the mountain of the Lord, provision is made.
-
-And in the economy of God, nothing—absolutely nothing—is wasted.
+---

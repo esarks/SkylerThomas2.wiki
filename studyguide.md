@@ -1454,7 +1454,10 @@ From the chapter poem:
 **Truth:** Properly treated wounds heal. Untreated wounds infect and scar.
 
 **Dr. Petit's Wisdom (from the chapter):**
-"It's been said time heals all wounds...yet for the untreated or poorly treated wound, time will infect then scar. Treat the wound properly, set the bone right, then time becomes a servant of healing."
+
+> "It's been said time heals all wounds...yet for the untreated or poorly treated wound, time will infect then scar. For the unset or improperly set bone, time will knit then lame. Treat the wound properly, set the bone right, then time becomes a servant of healing and ceases to be its enemy. As it is with the body so it is with the soul, the interaction, the conversation, and the relationship."
+>
+> — Dr. Petit
 
 **Digging Through the Layers:**
 1. **Performance** (what we show)

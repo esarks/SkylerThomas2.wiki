@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2144
-last_updated: 2025-10-11 17:15:34
+last_updated: 2025-10-15 22:41:35
 ---
 
 # Out of the Swamp: How I Found Truth (Introduction)
 
-*Last updated: 2025-10-11 17:15:34*
+*Last updated: 2025-10-15 22:41:35*
 
 ## The Wayfarer's Anthem
 
@@ -45,73 +45,21 @@ But I'm not going to ask you to believe it all right now. I'm just asking you to
 
 **This is what I mean by "spirituality" instead of "religion":**
 
-Religion says: Follow the rules, perform well, measure up, and maybe you'll be acceptable.
+Religion says: Follow the rules, perform well, and maybe you'll be acceptable.
 
-Spirituality says: You're already known. Already seen. Already loved. Now come find out what that means.
+Spirituality says: You're already known, seen, and loved. Now come find out what that means.
 
-I talk about **God** not as some distant cosmic force or angry judge, but as the source of the love you've been searching for your whole life. The kind of love that doesn't depend on your performance. That doesn't quit when you mess up. That runs toward you, not away from you.
+I talk about **God** as the source of love that doesn't depend on performance. **Jesus** as God in human skin, showing what Love looks like. **The Spirit** as God's presence that can live in you and transform you from the inside out.
 
-I talk about **Jesus** not as a religious figure on a stained-glass window, but as God choosing to step into human skin. To live our life. To feel our pain. To show us what Love looks like with hands and feet. He didn't come to start a religion. He came for people who were drowning—people like you and me.
+**Why would this matter to you?** Because maybe you've tried everything else—achievement, relationships, morality—and it's all come up short. Not because you're doing it wrong, but because you were designed for something deeper.
 
-I talk about **the Spirit** not as some spooky religious concept, but as the presence of God that can actually live in you. That whispers truth when you're believing lies. That gives you strength when you have none left. That transforms you from the inside out.
+An old theologian named Augustine said it: *"Our hearts are restless until they rest in You."*
 
-**Why would any of this matter to you?**
+That restlessness? That's your soul telling you there's something real to find.
 
-Because maybe you've tried everything else.
+**This book is for the messy, the broken, the burned-out, the skeptical, the searching.** Questions are allowed. Doubt is part of the journey. You don't have to have it figured out.
 
-Maybe you've tried achieving your way to meaning. Working harder. Making more money. Finding the right relationship. Filling the void with whatever you could find. Maybe you've even tried to just be a better person through morality (whatever that is). And if you're honest, it's all come up short.
-
-Not because you're doing it wrong. But because you were designed for something deeper. Something that doesn't break when life breaks. Something that doesn't end when your heart stops.
-
-An old theologian named Augustine said it like this: *"Our hearts are restless until they rest in You."*
-
-That restlessness you feel? That ache for more? That's not a flaw. That's your soul telling you there's something real to find.
-
-**Here's what I'm NOT doing:**
-
-I'm not trying to get you to join a church (though finding a good community later might help).
-
-I'm not asking you to become religious (please don't).
-
-I'm not going to quote a bunch of Bible verses at you like proof-texts (though I will tell you some ancient stories that might surprise you).
-
-**Here's what I AM doing:**
-
-I'm inviting you to consider that the God you might have given up on never gave up on you.
-
-I'm showing you what it looked like when I stopped running and started being honest.
-
-I'm suggesting that the swamp you're in might be the exact place where you finally meet Love.
-
-**If you're thinking:** *"I don't know if I buy any of this God stuff..."*
-
-Good. Questions are allowed here. Doubt is part of the journey. You don't have to have it all figured out to keep reading.
-
-**If you're thinking:** *"I've been hurt by religious people..."*
-
-I'm sorry. Truly. The system fails people all the time. Hypocrites are real. Church can wound. But please don't confuse the failure of religious people with who God actually is.
-
-**If you're thinking:** *"Why should I give this a try?"*
-
-Because you picked up this book for a reason. Something in you is still searching. Still hoping. Still wondering if there might be more.
-
-And I'm here to tell you: I believe there is.
-
-Not religion. Not performance. Not rules.
-
-But a Love that wades into your swamp.
-
-A grace that meets you exactly where you are.
-
-A Life that doesn't end when this one does.
-
-**This book is for the messy, the broken, the burned-out, the skeptical, the searching.**
-
-It's for people who know they don't have it all together and are tired of pretending otherwise.
-
-If that's you, keep reading.
-
-Let's walk together.
+If that's you, keep reading. Let's walk together.
 
 ---
 
@@ -185,27 +133,13 @@ Not in victory, but in the swamp. Not with all the answers, but with the honesty
 
 ### The Years of Performance
 
-For years, I'd been what one writer called "the impostor"—the false self shaped by others' expectations rather than who I really was. He wrote:
+For years, I'd been living as an impostor—shaped by others' expectations rather than who I really was. A leader who felt nothing. Giving advice I didn't believe. The "strong one" who was actually drowning.
 
-> "The impostor is a liar, a phony, a hypocrite. It is the self presented to the world to gain approval, to win esteem, to be admired. But it's not who you really are. Living as an impostor means living a lie..."
->
-> — Brennan Manning, *Abba's Child*
+More money. Recognition. People saying, "Your teaching has really helped me." And all the while, exhaustion grew beneath the performance like water undermining a foundation.
 
-That was me.
+Then the façade cracked. In a counseling session I finally said: "I don't know if I believe any of this anymore."
 
-As "a leader" who felt nothing. I was giving advice I didn't believe. The person quoting wisdom while drowning in doubt. The "strong one" who was actually drowning.
-
-The years kept accumulating. More money. Recognition. People saying, "Your teaching has really helped me." Being seen as a technical expert at work. And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
-
-Then came the moment when the façade cracked.
-
-I can still see it clearly—the counseling session where I finally said out loud: "I don't know if I believe any of this anymore."
-
-The words hung in the air like a confession at a trial.
-
-I waited for condemnation.
-
-But what came instead was terrifying freedom. The freedom of admitting: "I can't do this anymore."
+I waited for condemnation. But what came instead was terrifying freedom. The freedom of admitting: "I can't do this anymore."
 
 ---
 
@@ -345,39 +279,15 @@ And honesty is where healing begins.
 
 **A Word About "Scandal"**
 
-Throughout this book, I'm going to use the word "scandal" a lot. And I want you to understand why.
+When I say love is "scandalous," I mean it operates on principles that violate the economy we know—earning, deserving, performing, paying back. I'm not talking about scandal in the tabloid sense.
 
-A scandal breaks the rules. It violates expectations. It offends sensibilities. It makes people uncomfortable because it doesn't fit the system they've built.
+In every system humans create, love has conditions. But real love says: "I love you covered in swamp mud. I forgive you before you've proven you've changed. I call you 'beloved' when you're still a mess."
 
-When I say love is "scandalous," I don't mean it's shocking in a tabloid sense. I mean it operates on principles that completely violate the economy we know—the economy of earning, deserving, performing, and paying back.
+This is offensive to our sense of fairness. That's the scandal. Love isn't just nice—it's revolutionary.
 
-**The scandal is this:** In every system humans create, love has conditions. Acceptance has requirements. Forgiveness has limits. Acceptance has to be earned.
+If you could earn it, it wouldn't be free. If you deserved it, it wouldn't be love. If you had to clean up first, it wouldn't be scandalous—it would be sensible.
 
-But love doesn't have to work that way.
-
-Love says:
-- "I love you when you're covered in swamp mud." (Scandalous—shouldn't I have to clean up first?)
-- "I forgive you before you've proven you've changed." (Scandalous—shouldn't I have to earn it?)
-- "I call you 'beloved' when you're still a mess." (Scandalous—shouldn't I have to deserve that title?)
-- "I meet you in the muck and call it holy ground." (Scandalous—how can failure be holy?)
-
-This is offensive to our sense of fairness. It violates our understanding of justice. It breaks every rule we have about how love should work.
-
-**That's the scandal.**
-
-Love isn't just nice. It's not just generous. It's revolutionary. Dangerous. World-upending.
-
-If you could earn it, it wouldn't be free—it would be payment.
-If you deserved it, it wouldn't be love—it would be obligation.
-If you had to clean up first, it wouldn't be scandalous—it would be sensible.
-
-But love doesn't do sensible. Love does scandalous.
-
-Throughout this book, when you see the word "scandal," remember: it's not a problem. It's the point.
-
-The scandal is what makes it love. The scandal is what makes it real. The scandal is what makes it for you.
-
-Because if love only came to the deserving, you and I would still be in the swamp.
+But love doesn't do sensible. Love does scandalous. Because if love only came to the deserving, you and I would still be in the swamp.
 
 ---
 
@@ -411,35 +321,11 @@ In the swamp. In the muck. In the middle of our mess.
 
 ## The Wayfarer Identity
 
-So who is a wayfarer?
+So who is a wayfarer? Someone on a journey, often weary. Not someone who has arrived, but someone honest enough to admit they're still on the road.
 
-Someone on a journey, often weary. A pilgrim. A traveler. A wanderer.
+Wayfarers know: the road is long and we're not there yet. We'll walk through swamps and dark valleys. We don't travel alone. The point isn't arrival—it's learning to walk authentically. Questions are allowed, doubt is part of the journey.
 
-Not someone who has arrived, but someone honest enough to admit they're still on the road. Not someone perfect, but someone willing to keep walking.
-
-The metaphor of journey saturates human wisdom:
-
-- Abraham, called to leave everything familiar and go to a land he would discover as he went
-- Ancient peoples, wandering years in the wilderness learning to trust
-- Jesus, who had no place to lay his head
-- The early spiritual seekers, who called their path "The Way"
-- Ancient writers who described believers as "foreigners and strangers on earth" seeking "a better country"
-
-Wayfarers know:
-
-- **The road is long and we're not there yet** — We're still becoming who we're meant to be
-- **We'll walk through swamps, deserts, and dark valleys** — Ancient wisdom promises the valley, not just green pastures
-- **We don't travel alone** — The promise: *"I am with you always"*
-- **The point isn't arrival; it's learning to walk authentically** — The call is to "walk humbly"
-- **Authenticity matters more than appearance** — *"People look at the outward appearance, but the heart is what matters"*
-- **Questions are allowed, doubt is part of the journey** — Even the faithful sent messengers asking, *"Are you the one, or should we expect someone else?"*
-- **We're all just beggars telling other beggars where to find bread** — Martin Luther
-
-One teacher describes this wayfaring path:
-
-> "The spiritual life is not a life of success but a life of faithfulness. It's not about never falling, but about getting back up. It's not about perfection, but about direction."
->
-> — Richard Rohr, *Falling Upward*
+The spiritual life is not about success but faithfulness. Not about never falling, but getting back up. Not about perfection, but direction.
 
 ---
 

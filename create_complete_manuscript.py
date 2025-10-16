@@ -37,8 +37,6 @@ def combine_manuscript():
         '17_chapter-14-living-moment-secular.md',
         '99_epilogue.md',
         '99_about-author.md',
-        '99_acknowledgments.md',
-        '99_how-to-access-songs.md',
     ]
 
     print("\n" + "="*70)

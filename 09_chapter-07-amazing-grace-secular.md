@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-11 17:15:41
+last_updated: 2025-10-15 22:42:08
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-10-11 17:15:41*
+*Last updated: 2025-10-15 22:42:08*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
@@ -76,11 +76,9 @@ And here's what makes it so hard to receive: we've been conditioned to believe g
 
 But that's not grace. That's mercy. That's fairness. That's getting what we've worked for.
 
-Grace is different. Grace is scandalous.
-
 Grace is for wretches.
 
-Not people who stumbled—people who ran. Not people who tried their best—people who didn't even try. Not people who deserve it—people who absolutely, categorically, objectively do not.
+Not people who stumbled—people who ran. Not people who tried their best—people who didn't even try. Not people who deserve it—people who absolutely, categorically, objectively do not.  As that age-old hymn proclaims:
 
 *"Amazing grace, how sweet the sound, that saved a wretch like me."*
 
@@ -90,7 +88,7 @@ This chapter is about receiving what you don't deserve. About standing at the ed
 
 The water is what cleans you up.
 
-The writing that follows came from my encounter with scandalous grace. When I'd trampled on every gift, ignored every warning, chosen my way instead of the right way—and discovered grace wasn't done with me.
+The song in this chapter came from my encounter with scandalous grace. When I'd trampled on every gift, ignored every warning, chosen my way instead of the right way—and discovered grace wasn't done with me.
 
 Grace, in fact, had just begun.
 
@@ -147,7 +145,7 @@ Grace is dangerous precisely because it refuses to play by our rules. It doesn't
 
 ### 2. Trading True Freedom for False Freedom
 
-The writing from the blog captures this perfectly:
+The writing that came before the song lyrics captures this perfectly:
 
 *"I traded it in for my version of freedom / Ruling others from my own throne / Instead of following the Master's plan / I wrote one of my own."*
 
@@ -162,8 +160,6 @@ The freedom we think we've found leads us down a dead-end path.
 And at the end of that path? A grave. Not physical death necessarily, but spiritual death. Isolation. Emptiness. The slow suffocation of a soul trying to live on its own terms.
 
 Real freedom isn't found in throwing off all restraints. Real freedom is found in surrender.
-
-Jesus says in John 8:36:
 
 > "So if the Son sets you free, you are truly free."
 >
@@ -182,8 +178,6 @@ True freedom isn't found in ruling our own throne—it's found in bowing before 
 The pathway to this freedom is counterintuitive: it requires us to step off our dead-end road and run toward the very One we've been fleeing from.
 
 ### 3. From the Grave to the Water's Edge
-
-The progression in the writing is crucial:
 
 - *"The freedom I was living / Turned out to make me a slave"*
 - *"Rather than bringing life to me / It buried me in my own grave"*
@@ -242,8 +236,6 @@ Paul captures this in Ephesians 2:4-5:
 >
 > — Ephesians 2:4-5 (NLT)
 
-Made us alive. Not "helped us get a little better." Not "gave us a boost." Made us alive.
-
 That's resurrection language. That's dead-to-life language. That's grace language.
 
 You can't resurrect yourself. You can only be resurrected. And that's what God does when you step toward the water. He doesn't just wash you. He raises you.
@@ -273,110 +265,9 @@ Costly grace says: "You're forgiven, and because of that, you're free to become 
 The grace extended at the water's edge is costly grace. It cost Jesus His life. And it will cost us our old life—the one built on autonomy and self-rule. But what we gain in exchange is life itself. Real life. Abundant life. Eternal life.
 
 ---
-## Stories of Scandalous Grace
-
-**Want to hear more stories about this kind of grace?**
-
-**The Prodigal Son: From the Pigpen to the Father's Embrace (Luke 15:11-32)**
-
-There's a famous story Jesus told about a younger son who demanded his inheritance early (essentially wishing his father dead), left home, squandered everything in wild living, and ended up in a pigpen, so desperate he's eating pig food.
-
-From that pigpen, he makes a decision:
-
-> "I will go home to my father and say, 'Father, I have sinned against both heaven and you, and I am no longer worthy of being called your son. Please take me on as a hired servant.'"
->
-> — Luke 15:18-19 (NLT)
-
-He's not expecting grace. He's expecting to be a servant at best. He's rehearsing his speech, his apology, his offer to earn his way back.
-
-But watch what happens:
-
-> "So he returned home to his father. And while he was still a long way off, his father saw him coming. Filled with love and compassion, he ran to his son, embraced him, and kissed him."
->
-> — Luke 15:20 (NLT)
-
-The father doesn't wait for the apology. Doesn't wait for the son to grovel. While the son is still far off, the father runs.
-
-And when the son tries to give his speech, the father cuts him off. He calls for the best robe, a ring, sandals. He throws a party.
-
-This is scandalous grace. The son deserves nothing. He's squandered everything. He's come home smelling like pigs. But the father doesn't care about what he deserves. The father cares about who he is: his son.
-
-Grace isn't based on worthiness. It's based on relationship. And in God's economy, you're a son or daughter not because you've earned it but because He's declared it.
-
-Henri Nouwen, in his profound meditation on this parable, *The Return of the Prodigal Son*, writes:
-
-> "The father's love is unconditional... There are no 'ifs.' The love of the father is given, not as the reward for effort, but as a pure gift. The younger son did not deserve that love... But the father gives it anyway. The love of the father is free; it is not dependent on any behavior, performance, or result. It simply is."
->
-> — Henri Nouwen, *The Return of the Prodigal Son*
-
-Nouwen spent hours contemplating Rembrandt's painting of this scene, and he discovered something profound: the father's hands on the son's shoulders aren't just holding—they're blessing. One hand is strong and masculine, the other gentle and feminine. Together they represent the fullness of God's love: both strength and tenderness, justice and mercy, power and compassion.
-
-The son comes home to be a servant. The father makes him a son. That's grace.
-
-**The Woman Caught in Adultery: No Condemnation (John 8:1-11)**
-
-The religious leaders drag a woman caught in adultery before Jesus. The Law says she should be stoned. They're testing Jesus, trying to trap Him.
-
-Jesus bends down and writes in the dust. Then He says:
-
-> "All right, but let the one who has never sinned throw the first stone!"
->
-> — John 8:7 (NLT)
-
-One by one, the accusers leave. Starting with the oldest—the ones who've lived long enough to know their own sin.
-
-Finally, it's just Jesus and the woman. And Jesus asks:
-
-> "Then Jesus stood up again and said to the woman, 'Where are your accusers? Didn't even one of them condemn you?' 'No, Lord,' she said. And Jesus said, 'Neither do I. Go and sin no more.'"
->
-> — John 8:10-11 (NLT)
-
-No condemnation. Not "You're forgiven because you promised never to do it again." Not "You're forgiven because you've suffered enough." Just: "Neither do I."
-
-That's grace. Unearned. Undeserved. Freely given.
-
-And notice what follows: "Go and sin no more." Grace doesn't excuse sin—it empowers transformation. It doesn't say, "Keep living however you want." It says, "You're free now. Free from condemnation. Free from the power of sin. So go live like the free person you are."
-
-**Zacchaeus: Grace That Seeks the Seeker (Luke 19:1-10)**
-
-Zacchaeus is a chief tax collector—a collaborator with Rome, a thief who's grown rich by extorting his own people. He's hated. Despised. Excluded.
-
-But he's curious about Jesus. So he climbs a tree to see Him.
-
-Jesus stops under the tree, looks up, and says:
-
-> "Zacchaeus!" he said. "Quick, come down! I must be a guest in your home today."
->
-> — Luke 19:5 (NLT)
-
-The crowd grumbles: "He has gone to be the guest of a sinner."
-
-But Zacchaeus responds to grace with transformation:
-
-> "I will give half my wealth to the poor, Lord, and if I have cheated people on their taxes, I will give them back four times as much!"
->
-> — Luke 19:8 (NLT)
-
-Jesus didn't demand restitution first. He offered relationship first. And the relationship produced transformation.
-
-That's how grace works. It doesn't wait for us to fix ourselves. It meets us where we are, offers relationship, and then—out of that relationship—transformation flows.
-
-John Ortberg captures this perfectly:
-
-> "Grace is the offer of God's ceaseless presence and irrational love. The only thing you have to do is to want to be with Jesus more than you want anything else."
->
-> — John Ortberg, *The Me I Want to Be*
-
-Zacchaeus wanted to see Jesus more than he wanted to maintain his reputation. He climbed a tree—ridiculous for a wealthy tax collector. And Jesus saw him, called him down, and offered relationship. That's grace—meeting us in our ridiculous, desperate seeking and saying, "Come down. I want to be with you."
-
----
 ## The Core Scripture Truth
 
-Here's the theological bedrock of everything we're exploring in Ephesians 2:8-9:
-
 Let's unpack this verse phrase by phrase, because it changes everything.
-
-**"By grace you have been saved":**
 
 Grace is the means. Not effort. Not goodness. Not trying really hard. Grace.
 
@@ -423,40 +314,71 @@ Because grace isn't just a doctrine. It's an encounter.
 
 The wayfarer moment is when you stop understanding grace in the abstract and start experiencing it in the specific. When it's not just "God loves the world" but "God loves me." Not just "Jesus died for sinners" but "Jesus died for me."
 
-This is what happened in the story from the blog. The writer wasn't learning about grace for the first time. They'd grown up knowing the truth, been taught the faith, knew the path they should follow.
+How do you break free from yourself? From the bondage that keeps you captive to the need to look good?
 
-But they'd trampled on that gift. Traded it for autonomy. Ruled from their own throne. And ended up in a grave of their own making.
+That's when grace stopped being doctrine and became decision. The dead-end road behind me. The water in front of me. And a whisper: "Walk off the dead end toward the water. The water is here. Just trust Me."
 
-The wayfarer moment came when they stood at the dead end of their self-made path and heard the whisper: "Turn around. The water is here. Just trust Me."
-
-And they did. One step. Then another. And with each step, they felt God's hand lifting them out of the grave.
-
-That's when grace stopped being a hymn they sang and became their testimony.
-
-*I once was lost but now I'm found. Was blind but now I see.*
-
-Not theological theory. Personal history.
-
----
 ## Song Integration
 
-The first time I truly understood John Newton's "Amazing Grace," I was standing at a dead end of my own making, and the word "wretch" suddenly stopped being offensive and started being honest. This isn't a song about minor mistakes. This is about moral catastrophe, actively participating in your own destruction, deserving condemnation and receiving grace instead.
+"Amazing Grace" emerged from standing at that dead-end road, the place where my false freedom had led me into bondage. The chapter walks through the theological framework—grace for wretches, trading autonomy for surrender, the choice at the water's edge—and the song gives voice to what that moment feels like when grace stops being doctrine and becomes your story.
 
-To understand this hymn, you need to know who wrote it. John Newton was a slave trader. He commanded ships transporting kidnapped Africans across the Atlantic in horrific conditions. He profited from human suffering on an industrial scale. When a violent storm nearly sank his ship in 1748, Newton cried out to God. That moment began a long transformation—but even after his conversion, he continued in the slave trade for years. Only later, after entering ministry, did he become an active abolitionist, working with William Wilberforce to end the slave trade in Britain. When Newton called himself a wretch, he wasn't being dramatic. He was being factual.
+The opening verse captures the chapter's core truth: *"Your grace, how sweet the sound / It called me when I was bound."* This is the scandal of grace—it doesn't wait for you to clean up, get better, or deserve it. Grace calls you while you're still bound. The chapter teaches that we trade true freedom for false freedom, thinking autonomy will liberate us, only to discover we've enslaved ourselves. The song names this reality: "when I was bound." Not free. Bound. And grace is what calls into that bondage.
 
-Modern Christianity has a complicated relationship with "wretch." Some hymnals have softened it: "that saved and strengthened me" or "that saved a soul like me." But the softening misses the point entirely. Grace only makes sense if we're honest about what we're being saved from. If we're basically good people who just need a little help, grace isn't amazing—it's redundant. But if we're wretches—so far gone we can't save ourselves, having actively participated in evil—then grace isn't just nice. It's necessary. It's scandalous. It's amazing.
+The chorus—*"Your amazing grace has set me free / It took away the chains on me"*—is the testimony of someone who stepped off the dead-end road and ran to the water's edge. The chapter asks the question: will you flee from the water or embrace it? The song answers: I embraced it, and the chains came off. Not through my effort, but through His grace. "You called my name, I heard Your voice"—this is the personal encounter, the moment grace stops being abstract theology and becomes the voice that knows your name, calls you beloved, and sets you free.
 
-The word "wretch" isn't about self-loathing. It's about honest assessment. Romans 3:23 doesn't say "all have stumbled a little"—it says "all have sinned and fall short of the glory of God." All. Every single one. We're all wretches in need of grace. And that's good news. Because if grace is only for the basically good, most of us are disqualified. But if grace is for wretches, we all qualify.
+Verse 2 moves deeper into the substitutionary nature of grace: *"You bore my shame, You took my sin / And gave me life, a hope within."* The chapter discusses costly grace—grace that cost Christ His life. The song personalizes this: You bore MY shame. You took MY sin. This isn't generic grace; it's grace that reaches into the grave you've dug for yourself and lifts you out. The result? Not just forgiveness, but transformation: "Your love has claimed me as Your own / I stand redeemed before Your throne." This is the movement from wretch to beloved, from grave to grace, from slave to child.
 
-The original writing from my blog captures the journey: "I traded it in for my version of freedom / Ruling others from my own throne." This is the Genesis 3 temptation: "You will be like God"—the seductive belief that we can define reality for ourselves, that autonomy is the highest good. So I took the gifts I'd been given and threw them away for my version of freedom. And my version of freedom turned out to be slavery. "The freedom I was living / Turned out to make me a slave / Rather than bringing life to me / It buried me in my own grave."
+The bridge makes explicit what the chapter has been building toward: *"You called me child, You made me whole."* Grace doesn't just forgive—it adopts. It doesn't just pardon—it transforms. The chapter warns against cheap grace that leaves you unchanged. This song is about costly grace that remakes your identity. Not "you're forgiven, now try harder," but "you're My child, you're whole, you're Mine." And the only proper response? "Forever I'll sing, forever proclaim / Your grace, Your mercy, Your holy name."
 
-Sometimes God lets us exhaust our own options. He doesn't intervene the moment we start running. He lets the path we've chosen reveal its true nature. He lets us hit the dead end. Not because He's cruel, but because that's when we're finally ready to listen. The dead-end path isn't punishment. It's mercy.
+This song is the sound of someone who has been lifted out of the grave by God's hand. It's the testimony of costly grace received, the freedom pledge embraced, the water's edge crossed. Where the chapter teaches the theology, the song sings the testimony. And together they proclaim: Amazing grace, how sweet the sound—it saves wretches like us.
 
-"I stepped off that dead end road / And simply trusted He would save / With each step I took, I felt His hand / Lifting me out of my grave." *Simply trusted.* Not "I cleaned myself up and then approached." Just trust. That's all grace requires. Not perfection, not performance. And the miracle: with each step toward the water, I felt His hand. Not after I arrived. *With each step.* He met me in the moving. Grace active, present, immediate.
+---
 
-The three verses I recorded trace the journey. Verse 1: The Rescue—"Amazing grace, how sweet the sound / That saved a wretch like me." All passive voice—things done *to* me, not *by* me. Grace is the actor. I'm the recipient. Verse 2: The Fear and Relief—grace teaches holy fear (appropriate awe) and relieves fear (terror of condemnation). Both. Verse 3: The Testimony—"'Tis grace hath brought me safe thus far / And grace will lead me home." Looking back: I didn't survive through my own strength. Looking forward: grace *will* lead me home. Certainty.
+## Song Lyrics: (Amazing Grace)
 
-"Amazing Grace" has endured for centuries because we're all wretches, and we all need grace. The scandal isn't just that grace saved me once. The scandal is that grace keeps saving me—daily, hourly, every time I turn from the dead-end path and move toward the water's edge.
+**[Verse 1]**
+Oh, Your grace, how sweet the sound
+It called me when I was bound
+Your mercy reached into my night
+And led me home into Your light
+
+**[Chorus]**
+Your amazing grace has set me free
+It took away the chains on me
+You called my name, I heard Your voice
+Now I'm Yours, my heart rejoice
+
+**[Verse 2]**
+You bore my shame, You took my sin
+And gave me life, a hope within
+Your love has claimed me as Your own
+I stand redeemed before Your throne
+
+**[Chorus]**
+Your amazing grace has set me free
+It took away the chains on me
+You called my name, I heard Your voice
+Now I'm Yours, my heart rejoice
+
+**[Bridge]**
+You called me child, You made me whole
+Your love has healed and saved my soul
+Forever I'll sing, forever proclaim
+Your grace, Your mercy, Your holy name
+
+**[Outro]**
+Oh, Your grace, how sweet the sound
+Once lost, but now I have been found
+Forever I'll sing, forever proclaim
+Your grace, your mercy, your holy name
+
+**[Refrain]**
+Oh, Your grace, how sweet the sound
+Once lost, but now I have been found
+Forever I'll sing, forever proclaim
+Your grace, your mercy, your holy name
+
+---
 
 ---
 ## Key Takeaways
@@ -468,8 +390,6 @@ The three verses I recorded trace the journey. Verse 1: The Rescue—"Amazing gr
 
 ---
 ## Reflections for the Road
-
-These questions aren't homework. They're invitations to encounter grace personally.
 
 **Questions for the Journey:**
 
@@ -485,33 +405,6 @@ These questions aren't homework. They're invitations to encounter grace personal
 
    Is it shame? The belief that you've gone too far? The fear that grace has limits and you've exceeded them? Name the obstacle. Bring it into the light. Because shame loses its power when it's spoken aloud.
 
-4. **Read Luke 15:11-32 slowly. Put yourself in the prodigal's place. What would it feel like to have the Father run toward you?**
-
-   Don't rush this. Imagine standing far off, still in your filth, rehearsing your apology. And then imagine seeing the Father—not waiting sternly at the door, but running toward you with arms open. What would that do to your heart?
-
----
-## Practice: Writing Your Grace Story
-
-Grace becomes real when it becomes personal. When it's not just doctrine but story.
-
-Take some time—unhurried time—and write your own grace story. Not a theological essay. A story.
-
-Answer these prompts:
-
-- Where was I when grace found me?
-- What dead-end road had I traveled?
-- What did I think about myself? About God? About my worthiness to be loved?
-- When did I hear the invitation to turn toward the water's edge?
-- What did stepping toward grace feel like?
-- How has grace lifted me from my grave?
-
-Don't worry about making it sound polished or spiritual. Write it honestly. Write it in your own voice. Write it as your testimony.
-
-And then, if possible, share it with someone. Not to impress them. Just to declare it. To say out loud: This is what grace did for me.
-
-Because when grace stops being doctrine and becomes your story, it changes everything.
-
----
 ## Closing Image
 
 You're standing in the water now. Not all the way in yet—just ankle-deep. But you're in.
@@ -519,25 +412,5 @@ You're standing in the water now. Not all the way in yet—just ankle-deep. But 
 And the water is exactly what was promised. Living. Flowing. Clean.
 
 The mud from the swamp is starting to wash away. Not all at once, but gradually. With each step deeper, more of it lifts off and is carried downstream.
-
-You look down at your feet and you can see them clearly for the first time in years. The water is so clear you can see straight to the bottom. And you realize: This is what I've been longing for. Not just to be clean, but to be seen—truly seen—and loved anyway.
-
-*Take a breath.*
-
-You cup water in your hands and pour it over your arms. The mud runs off in brown streams. Underneath: skin. Your actual skin. You'd almost forgotten what it looked like.
-
-You're still a mess. You're still covered in swamp residue. But you're also being washed. Both are true at the same time.
-
-And from somewhere deep inside—deeper than the shame, deeper than the fear, deeper than the old lies—you hear it rising up. Your voice. Singing.
-
-*Amazing grace, how sweet the sound, that saved a wretch like me. I once was lost but now I'm found, was blind but now I see.*
-
-It's not just a hymn anymore. It's your story.
-
-You're at the water's edge. You've stepped in. And grace is washing you clean.
-
-One step at a time. One breath at a time. One grace-filled moment at a time.
-
-You're being made new. And it's only just beginning.
 
 ---

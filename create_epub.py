@@ -1,255 +1,188 @@
 #!/usr/bin/env python3
 """
-Create EPUB file for Kindle/ebook publishing
-Amazon KDP accepts EPUB and converts it automatically
+Convert manuscript to EPUB format for ebook readers
+Uses pandoc for conversion with proper metadata
 """
 
-from ebooklib import epub
-import re
+import subprocess
 import os
+import sys
+import re
 
-def parse_markdown_to_chapters(md_content):
-    """Parse markdown into chapters"""
-    # Split by H1 headers (chapter markers)
-    sections = []
-    current_section = {'title': '', 'content': []}
+def clean_manuscript_for_epub(input_file, output_file):
+    """Remove YAML metadata blocks, TOC, and WordPress-specific content"""
 
-    lines = md_content.split('\n')
-    for line in lines:
-        # Skip metadata
-        if line.startswith('---') or line.startswith('wp_post_id:') or line.startswith('last_updated:'):
+    with open(input_file, 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+
+    cleaned_lines = []
+    in_metadata = False
+    in_toc = False
+
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+
+        # Check if this is a metadata block (--- followed by metadata fields)
+        if line.strip() == '---':
+            if not in_metadata:
+                # Not currently in metadata, check if this starts a metadata block
+                is_metadata_block = False
+                for j in range(i + 1, min(i + 5, len(lines))):
+                    next_line = lines[j].strip()
+                    if next_line:  # Found first non-empty line
+                        if next_line.startswith('wp_post_id:') or next_line.startswith('last_updated:'):
+                            is_metadata_block = True
+                        break
+
+                if is_metadata_block:
+                    # This opens a metadata block
+                    in_metadata = True
+                    i += 1
+                    continue
+                else:
+                    # Just a decorative divider, skip it but preserve spacing
+                    # Add a blank line to ensure proper markdown parsing
+                    cleaned_lines.append('\n')
+                    i += 1
+                    continue
+            else:
+                # Currently in metadata, this closes the metadata block
+                in_metadata = False
+                i += 1
+                continue
+
+        if in_metadata:
+            i += 1
             continue
+
+        # Detect Table of Contents section
+        if line.startswith('# Table of Contents'):
+            in_toc = True
+            i += 1
+            continue
+
+        # Exit TOC when we hit the next H1 heading
+        if in_toc and line.startswith('# '):
+            in_toc = False
+            # Fall through to add this line
+
+        # Skip everything in TOC section
+        if in_toc:
+            i += 1
+            continue
+
+        # Skip WordPress metadata lines
+        if line.startswith('wp_post_id:') or line.startswith('last_updated:'):
+            i += 1
+            continue
+
         if line.startswith('*Last updated:'):
+            i += 1
             continue
 
-        # Main chapter heading (H1)
-        if line.startswith('# '):
-            if current_section['content']:
-                sections.append(current_section)
-            current_section = {'title': line[2:].strip(), 'content': []}
-        else:
-            current_section['content'].append(line)
-
-    # Add final section
-    if current_section['content']:
-        sections.append(current_section)
-
-    return sections
-
-def markdown_to_html(md_text):
-    """Convert simple markdown to HTML"""
-    html = []
-    lines = md_text.split('\n')
-    in_para = False
-    in_quote = False
-
-    for line in lines:
-        line = line.rstrip()
-
-        # Skip empty
-        if not line:
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            if in_quote:
-                html.append('</blockquote>')
-                in_quote = False
+        # Skip \newpage commands
+        if line.strip() == '\\newpage':
+            i += 1
             continue
 
-        # H2
-        if line.startswith('## '):
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            html.append(f'<h2>{line[3:]}</h2>')
-        # H3
-        elif line.startswith('### '):
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            html.append(f'<h3>{line[4:]}</h3>')
-        # Blockquote
-        elif line.startswith('> '):
-            if not in_quote:
-                if in_para:
-                    html.append('</p>')
-                    in_para = False
-                html.append('<blockquote>')
-                in_quote = True
-            html.append(f'<p>{line[2:]}</p>')
-        # Bullet
-        elif line.startswith('- ') or line.startswith('* '):
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            html.append(f'<li>{line[2:]}</li>')
-        # Horizontal rule
-        elif line.startswith('---'):
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            html.append('<hr/>')
-        # Image
-        elif line.strip().startswith('!['):
-            if in_para:
-                html.append('</p>')
-                in_para = False
-            # Extract image: ![alt](path)
-            match = re.search(r'!\[([^\]]*)\]\(([^\)]+)\)', line)
-            if match:
-                alt_text = match.group(1)
-                image_path = match.group(2)
-                # Convert to EPUB-friendly image reference
-                # Map the image filename to the EPUB path
-                if 'songs-qr-code.png' in image_path:
-                    image_path = 'images/songs-qr-code.png'
-                html.append(f'<div style="text-align:center;"><img src="{image_path}" alt="{alt_text}" style="max-width:50%;"/></div>')
-                if alt_text:
-                    html.append(f'<p style="text-align:center;font-style:italic;font-size:0.9em;">{alt_text}</p>')
-        # Bold paragraph start
-        elif line.startswith('**'):
-            if in_para:
-                html.append('</p>')
-            html.append(f'<p><strong>{line.strip("*")}</strong></p>')
-            in_para = False
-        # Regular paragraph
-        else:
-            if not in_para and not in_quote:
-                html.append('<p>')
-                in_para = True
-            html.append(line + ' ')
+        # Skip QR code images (not useful in digital EPUB - readers can click links directly)
+        if line.startswith('![') and 'qr-' in line.lower():
+            i += 1
+            continue
 
-    if in_para:
-        html.append('</p>')
-    if in_quote:
-        html.append('</blockquote>')
+        # Skip "Listen at:" lines (redundant in EPUB - song title is already a clickable link)
+        if line.startswith('**Listen at:**') or line.startswith('Listen at:'):
+            i += 1
+            continue
 
-    html_text = '\n'.join(html)
+        cleaned_lines.append(line)
+        i += 1
 
-    # Clean up formatting
-    html_text = re.sub(r'\*\*(.*?)\*\*', r'<strong>\1</strong>', html_text)
-    html_text = re.sub(r'\*(.*?)\*', r'<em>\1</em>', html_text)
-    html_text = re.sub(r'\[(.*?)\]\((.*?)\)', r'<a href="\2">\1</a>', html_text)
-
-    return html_text
+    with open(output_file, 'w', encoding='utf-8') as f:
+        f.writelines(cleaned_lines)
 
 def create_epub():
-    """Create EPUB file from manuscript"""
-    print("\n" + "="*70)
-    print("CREATING EPUB FILE FOR KINDLE/EBOOK PUBLISHING")
-    print("="*70)
+    """Convert markdown to EPUB using pandoc"""
 
-    # Read manuscript
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    kdp_dir = os.path.join(os.path.dirname(base_dir), 'skylerthomas2', 'KDP')
-    md_file = os.path.join(kdp_dir, 'COMPLETE-MANUSCRIPT.md')
+    input_file = "/Users/paulmarshall/Documents/GitHub/skylerthomas2/KDP/COMPLETE-MANUSCRIPT.md"
+    temp_file = "/Users/paulmarshall/Documents/GitHub/skylerthomas2/KDP/TEMP-MANUSCRIPT-CLEAN.md"
+    output_file = "/Users/paulmarshall/Documents/GitHub/skylerthomas2/KDP/OUT-OF-THE-SWAMP.epub"
 
-    print(f"\nReading: {os.path.basename(md_file)}")
+    if not os.path.exists(input_file):
+        print(f"❌ Error: Input file not found: {input_file}")
+        sys.exit(1)
 
-    with open(md_file, 'r', encoding='utf-8') as f:
-        md_content = f.read()
+    print("=" * 60)
+    print("Creating EPUB from Manuscript")
+    print("=" * 60)
+    print(f"\nInput: {os.path.basename(input_file)}")
+    print(f"Output: {os.path.basename(output_file)}")
 
-    # Parse into sections
-    sections = parse_markdown_to_chapters(md_content)
-    print(f"Found {len(sections)} sections")
+    # Clean manuscript first
+    print("\n🔄 Cleaning manuscript for EPUB...")
+    print("   • Removing metadata blocks")
+    print("   • Removing manual Table of Contents (EPUB auto-generates it)")
+    print("   • Removing QR code images (links are clickable in EPUB)")
+    print("   • Removing 'Listen at:' lines (song titles are already clickable)")
+    print("   • Removing LaTeX commands")
+    clean_manuscript_for_epub(input_file, temp_file)
 
-    # Create EPUB
-    book = epub.EpubBook()
+    # Pandoc command with metadata
+    cmd = [
+        "pandoc",
+        temp_file,
+        "-o", output_file,
+        "--metadata", "title=Out of the Swamp: How I Found Truth",
+        "--metadata", "subtitle=A Wayfarer's Journey Through Grace",
+        "--metadata", "author=Skyler Thomas",
+        "--metadata", "publisher=Skyler Thomas Publishing",
+        "--metadata", "rights=Copyright © 2025 by Skyler Thomas. All rights reserved.",
+        "--metadata", "language=en-US",
+        "--metadata", "identifier=979-8-218-83354-1",
+        "--toc",
+        "--toc-depth=2",
+        "--split-level=1",
+    ]
 
-    # Metadata
-    book.set_identifier('isbn979-8-218-83354-1')
-    book.set_title('Out of the Swamp: How I Found Truth')
-    book.add_author('Skyler Thomas')
-    book.set_language('en')
-    book.add_metadata('DC', 'description', 'A Wayfarer\'s Journey Through Grace')
+    print("🔄 Converting to EPUB format...")
 
-    # Add CSS
-    style = '''
-    body { font-family: Georgia, serif; line-height: 1.6; margin: 1em; }
-    h1 { font-size: 2em; text-align: center; margin: 2em 0 1em 0; page-break-before: always; }
-    h2 { font-size: 1.5em; margin: 1.5em 0 0.5em 0; }
-    h3 { font-size: 1.2em; margin: 1em 0 0.5em 0; }
-    p { text-align: justify; margin: 0.5em 0; text-indent: 1em; }
-    blockquote { margin: 1em 2em; font-style: italic; }
-    blockquote p { text-indent: 0; }
-    li { margin: 0.3em 0; }
-    hr { margin: 2em 0; }
-    '''
+    try:
+        result = subprocess.run(cmd, check=True, capture_output=True, text=True)
 
-    default_css = epub.EpubItem(
-        uid="style_default",
-        file_name="style/default.css",
-        media_type="text/css",
-        content=style
-    )
-    book.add_item(default_css)
+        # Clean up temp file
+        os.remove(temp_file)
 
-    # Add QR code image if it exists
-    qr_code_path = os.path.join(base_dir, 'songs-qr-code.png')
-    if os.path.exists(qr_code_path):
-        with open(qr_code_path, 'rb') as img_file:
-            img_content = img_file.read()
+        # Check file size
+        size_kb = os.path.getsize(output_file) / 1024
 
-        qr_image = epub.EpubItem(
-            uid="qr_code",
-            file_name="images/songs-qr-code.png",
-            media_type="image/png",
-            content=img_content
-        )
-        book.add_item(qr_image)
-        print("  Added QR code image to EPUB")
+        print(f"\n✅ EPUB created successfully!")
+        print(f"   File: {output_file}")
+        print(f"   Size: {size_kb:.1f} KB")
 
-    # Create chapters
-    chapters = []
-    spine = ['nav']
+        print("\n" + "=" * 60)
+        print("EPUB READY FOR DISTRIBUTION")
+        print("=" * 60)
+        print("\n📚 Compatible with:")
+        print("   • Amazon Kindle (via KDP)")
+        print("   • Apple Books")
+        print("   • Google Play Books")
+        print("   • Kobo")
+        print("   • Nook")
+        print("   • Any EPUB reader")
 
-    for i, section in enumerate(sections):
-        if not section['title']:
-            continue
+        print("\n✅ Features:")
+        print("   • Reflowable text (adapts to screen size)")
+        print("   • Table of contents with navigation")
+        print("   • All metadata embedded")
+        print("   • ISBN included")
 
-        # Create chapter
-        chapter_html = markdown_to_html('\n'.join(section['content']))
-
-        c = epub.EpubHtml(
-            title=section['title'],
-            file_name=f'chap_{i:02d}.xhtml',
-            lang='en'
-        )
-        c.content = f'<h1>{section["title"]}</h1>\n{chapter_html}'
-        c.add_item(default_css)
-
-        book.add_item(c)
-        chapters.append(c)
-        spine.append(c)
-
-        print(f"  Added: {section['title'][:60]}")
-
-    # Table of contents
-    book.toc = tuple(chapters)
-
-    # Add navigation files
-    book.add_item(epub.EpubNcx())
-    book.add_item(epub.EpubNav())
-
-    # Spine
-    book.spine = spine
-
-    # Write EPUB
-    output_file = os.path.join(kdp_dir, 'OUT-OF-THE-SWAMP.epub')
-    epub.write_epub(output_file, book, {})
-
-    # Get file size
-    size_kb = os.path.getsize(output_file) / 1024
-
-    print("\n" + "="*70)
-    print("✓ SUCCESS!")
-    print("="*70)
-    print(f"\nCreated: OUT-OF-THE-SWAMP.epub")
-    print(f"Size: {size_kb:.1f} KB")
-    print(f"Location: {output_file}")
-    print(f"\n📚 This EPUB is ready to upload to Amazon KDP!")
-    print("   KDP will automatically convert EPUB to Kindle format.")
-    print("="*70 + "\n")
+    except subprocess.CalledProcessError as e:
+        print(f"\n❌ Error creating EPUB:")
+        print(e.stderr)
+        if os.path.exists(temp_file):
+            os.remove(temp_file)
+        sys.exit(1)
 
 if __name__ == "__main__":
     create_epub()

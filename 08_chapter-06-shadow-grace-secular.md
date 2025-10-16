@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-11 17:15:41
+last_updated: 2025-10-15 22:42:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-10-11 17:15:41*
+*Last updated: 2025-10-15 22:42:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace
@@ -90,7 +90,7 @@ Grace doesn't always remove the hard season. It shelters you through it.
 
 This chapter is about dwelling in that shadow. About learning that presence in the midst of difficulty is grace enough. That you don't face the heat alone.
 
-The writing that follows came from my wilderness season. When I'd been washed but not yet arrived. When I had to learn that grace isn't always escape—sometimes it's shelter. And that shelter is enough.
+The song in this chapter came from my wilderness season. When I'd been washed but not yet arrived. When I had to learn that grace isn't always escape—sometimes it's shelter. And that shelter is enough.
 
 ---
 ## Key Themes
@@ -133,7 +133,7 @@ There are two kinds of hiding. Understanding the difference changes everything.
 
 **Hiding IN** is what ancient poets described in their prayers. Trust-driven. Safety-seeking. Running toward shelter for covering, not away in fear. This hiding heals, restores, connects us to our true identity.
 
-The original writing from the blog captures this journey:
+The writing that came before the song captures this journey:
 
 *"What can wash away my shame, or will I live forever in its grip, squeezing the very life out of my soul, leaving me to rot on the heap of humanity? Have I walked too far beyond the boundary of grace, only to look back and see nothing but emptiness, leaving me to fend for myself in this world, sliding faster and faster to death and destruction?"*
 
@@ -196,9 +196,7 @@ At the water's edge, in the transition, we discover the shadow. We're not yet wa
 
 The shadow proves the light is real, present, strong enough to shelter us.
 
-### 5. Learning to Rest Under the Covering
-
-The blog devotional speaks to this:
+The song speaks to this:
 
 *"How do I trust after all these years? My shame is great, my faith is weak, and I'm tired. I heard You say, 'Come to Me, and I will give you rest.'"*
 
@@ -209,8 +207,6 @@ Under the covering, we learn to:
 - Stop trying to be strong enough and admit we're weak
 - Stop hiding our doubt and confess our questions
 - Stop performing faith and simply receive grace
-
-John Ortberg offers this insight:
 
 > "Hurry is not just a disordered schedule. Hurry is a disordered heart."
 >
@@ -236,7 +232,7 @@ This is soul-rest. The kind of rest that comes not from the absence of struggle 
 
 ### 6. Resting in the Mystery
 
-The chapter outline notes: *"Someone asked me once: 'The mystery—is it ours to figure out, or to revere?' In the shadow of grace, we learn it's the latter."*
+*"Someone asked me once: 'The mystery—is it ours to figure out, or to revere?' In the shadow of grace, we learn it's the latter."*
 
 We don't have to understand everything. We don't have to have it all figured out. We don't have to explain how grace works or why God chooses to shelter us rather than remove the trial.
 
@@ -255,82 +251,6 @@ A.W. Tozer beautifully expresses this tension:
 The mystery isn't a problem—it's an invitation. In the shadow, we discover that not understanding everything doesn't diminish our trust. It deepens our wonder.
 
 ---
-## Stories of Shadow
-
-**Want to hear some ancient stories about this kind of shelter?**
-
-**Ruth Under Boaz's Wing (Ruth 2:12)**
-
-Picture Ruth in the harvest fields of Bethlehem. She's a Moabite widow in a foreign land—no husband, no security, no legal protection. Jewish law allows the poor to glean—to follow behind the harvesters and gather whatever grain they drop or leave behind. It's backbreaking work, hot and humiliating, and you're completely at the mercy of the field owner's generosity.
-
-Ruth bends and gathers, bends and gathers, working from sunrise in fields that aren't hers, gleaning scraps to keep herself and her mother-in-law Naomi from starving. She's vulnerable. Exposed. A foreign woman alone among men who could exploit her or drive her away.
-
-Then Boaz, the field owner, notices her. He asks who she is. And when he learns she's the Moabite woman who left everything—her homeland, her people, her gods—to follow Naomi and Naomi's God, he speaks a blessing over her that captures the heart of shadow grace:
-
-> "May the LORD, the God of Israel, under whose wings you have come to take refuge, reward you fully for what you have done."
->
-> — Ruth 2:12 (NLT)
-
-Ruth had left everything to come under the wing-shadow of Yahweh. She sought shelter in the God of Israel even though she had no guarantee He would provide. She was vulnerable, at risk, exposed—but she came under His wings.
-
-And what happens? God provides through Boaz. Protects her from harm. Covers her in the harvest field. Redeems her story completely—she marries Boaz, bears a son named Obed, and becomes part of the lineage of King David and Jesus Himself.
-
-Shadow grace doesn't promise comfort or ease. But it promises covering. And under that covering, redemption happens.
-
-**Israelites Under the Cloud (Exodus 13:21-22)**
-
-When God led Israel out of Egypt into the wilderness, He didn't remove the wilderness. The desert was still scorching hot by day, the sun beating down on sand and rock with no trees for shelter, no streams for relief. At night, the temperature plummeted—bitter cold under a vast sky of stars.
-
-But God didn't leave them exposed. He accompanied them:
-
-> "By day the LORD went ahead of them in a pillar of cloud to guide them on their way and by night in a pillar of fire to give them light, so that they could travel by day or night. Neither the pillar of cloud by day nor the pillar of fire by night left its place in front of the people."
->
-> — Exodus 13:21-22
-
-Imagine waking up in the desert camp, the sun just rising, heat already building. You look ahead and there it is—the cloud. Massive. Moving slowly in front of the camp. Leading. And as you walk behind it, you notice: it's not just showing direction. It's providing shade. Shadow. Covering from the relentless sun.
-
-The cloud wasn't just navigation—it was mercy. Protection. Visible, tangible proof that God was present, leading, sheltering. In the scorching wilderness, that shadow meant the difference between survival and death.
-
-At night, the cloud transformed into fire—warmth in the cold, light in the darkness, constant reminder that they weren't alone.
-
-God didn't teleport them to the promised land. He walked them through the wilderness, step by step, mile by mile. But He never left them exposed. The shadow of His presence covered them every single day of the journey.
-
-**Jesus' Lament Over Jerusalem (Matthew 23:37)**
-
-Perhaps the most heartbreaking image of shadow grace comes from Jesus Himself:
-
-> "Jerusalem, Jerusalem, you who kill the prophets and stone those sent to you, how often I have longed to gather you together, as a hen gathers her chicks under her wings, and you were not willing."
->
-> — Matthew 23:37
-
-The tender image: a hen gathering her chicks under her wings. When danger comes, the mother hen doesn't run. She spreads her wings and calls her chicks to safety beneath her. She covers them with her own body, willing to take the blow herself to protect them.
-
-This is the heart of God. Longing to gather us. Aching to cover us. Willing to take the wounds so we can be sheltered.
-
-But—and here's the tragedy—we have to be willing. We have to come. We have to run to the shelter instead of away from it.
-
-The shadow is there. The wings are spread. The invitation is given. Will we come?
-
-**Deep Dive: Psalm 91**
-
-We've touched on this psalm, but it deserves deeper exploration. Psalm 91 is the ultimate shadow-grace text:
-
-> "He who dwells in the shelter of the Most High will rest in the shadow of the Almighty... He will cover you with his feathers, and under his wings you will find refuge; his faithfulness will be your shield and rampart. You will not fear the terror of night, nor the arrow that flies by day, nor the pestilence that stalks in the darkness, nor the plague that destroys at midday."
->
-> — Psalm 91:1, 4-6
-
-Notice what God promises:
-- Shelter from terror
-- Refuge from arrows
-- Protection from pestilence and plague
-
-But notice what He doesn't promise: *the absence of terror, arrows, pestilence, or plague.*
-
-The dangers are still real. The threats still exist. But under the shadow, we're covered. The evil that would destroy us cannot penetrate the shelter of those wings.
-
-This is shadow grace: not immunity from trial, but invincibility in trial. Not escape from danger, but safety within danger. Not the absence of the storm, but the presence of Love in the storm.
-
----
 ## The Wayfarer Moment
 
 **Grace doesn't promise no suffering. Grace promises no suffering alone.**
@@ -339,39 +259,19 @@ This is the wayfarer truth we discover in the shadow: Reality doesn't always rem
 
 The sun still beats down. The wilderness is still real. The journey is still hard.
 
-But we're covered. Sheltered. Never abandoned.
-
 In the swamp, we felt alone. Isolated. Forgotten.
 
-At the water's edge, we discover the shadow. And in that shadow, we find we were never alone at all. Love has been with us all along, waiting for us to stop running and start resting.
-
-The shadow isn't the absence of light—it's the shape love makes when it stands between us and harm.
-
 ---
+
 ## Song Integration
 
 Standing in full sunlight at the height of my spiritual crisis, I wasn't basking in illumination—I was burning from exposure. Every wound visible. Every failure on display. This is the paradox the comfortable never understand: sometimes the problem isn't darkness. Sometimes the problem is too much light—too much exposure, too much harsh truth without any corresponding shelter. You can die just as surely from exposure as from darkness.
 
 "In the Shadow of Your Grace" emerged from that scorched place. From discovering what I needed wasn't escape from reality but shelter within it. Grace doesn't always look like removal of difficulty—sometimes grace looks like covering in the midst of it.
 
-Western Christianity tends to emphasize victory, breakthrough, deliverance—mountains moved, trials removed, circumstances changed. But more often in the actual lived experience of faithful people, God doesn't remove the trial. He provides presence within it. Not escape, but shelter. Not deliverance from, but companionship through.
-
-Psalm 91 establishes this theology: "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty." *Dwelling*—not visiting, not dropping by in crisis, but making your home. *Shelter* and *shadow*—protection from elements that remain present. The psalm doesn't promise the absence of "the terror of night" or "the arrow that flies by day." These threats are real and present. The promise is covering, not elimination. This is the scandal modern Christianity often tries to soften: following Jesus doesn't guarantee exemption from suffering. It guarantees we won't suffer alone.
-
-The chapter's original writing contrasts chronos (chronological, measured time) with kairos (God's time). In chronos, we're trapped in relentless succession—pain continues, shame persists, the cycle repeats. But then kairos breaks in: God's time intersects human time. The confusion stops—not because circumstances change, but because presence enters. "I don't move in any direction / I bow down / And the roar of the world is gone for a moment / And I listen." Same circumstances. Different time. Kairos doesn't change what's happening—it changes who's present in what's happening.
-
-The song tracks a transformation: from fear-based hiding to faith-based hiding. From running away to running toward. "I've been running, I've been hiding, worn out from the fight." This is Genesis 3 hiding—afraid of being seen. When shame drives hiding, we hide *from* exposure because we believe being fully known means being fully rejected. "Tangled up in chains I fastened, lost inside the night." The chains are self-imposed—defense mechanisms that became prisons, protective walls that became isolation chambers.
-
-But the song pivots: "But You call my name, You take the weight, You step right into my mistake." God doesn't wait at a safe distance for us to clean up. He steps *into* the mistake. Into the mess. "You tear the veil, You light the way"—referencing the temple veil torn at Christ's crucifixion (Matthew 27:51). What separated us from God's presence has been torn. Access is granted.
-
-The chorus declares: "Oh, in the shadow of Your grace, every fear begins to fade." Not "instantly disappears" but "begins to fade." Shadow grace is a process. "Where mercy meets me face to face, I am free, I'm not the same!" This is the paradox: in the shadow, somehow we're face to face. The shadow isn't distance from the light source—it's proximity to it. You can only be in someone's shadow if you're close enough to be covered by them.
-
-The bridge: "No more hiding, no more grave, Hell is shaking, heaven stays!" Resurrection language. "Chains are falling, fear erased, I am free in Jesus' name!" Not "will be free" but *am free*. Present tense. Current reality. Freedom isn't based on my progress—it's based on Jesus's finished work.
-
-The shadow of grace teaches crucial truths: Proximity matters more than circumstances. Shelter is a form of deliverance—not from the circumstance but from facing it alone. And the shadow is evidence of light, not absence of it. You can't have shadow without a light source. The shadow doesn't mean God is absent—it means He's standing between us and what would destroy us. In that shadow, transformation happens. Not because you're striving but because you're dwelling. Not because you're performing but because you're resting.
-
 ---
-## Lyrics: In the Shadow of Your Grace
+
+## Song Lyrics: (In the Shadow of Your Grace)
 
 **[Verse 1]**
 I've been running, I've been hiding,
@@ -440,8 +340,6 @@ I am free, I'm not the same!
 ---
 ## Reflections for the Road
 
-These aren't assignments. They're invitations to encounter shadow grace in your own life.
-
 **Questions for the Journey:**
 
 1. **Where are you seeking escape when God might be offering shelter?**
@@ -460,74 +358,12 @@ These aren't assignments. They're invitations to encounter shadow grace in your 
 
    What would change if you made presence your primary residence instead of your emergency contact?
 
-4. **Read Psalm 91 slowly. Which verse speaks most to where you are right now?**
-
-   Don't rush through it. Let each image sink in. Shelter. Shadow. Refuge. Fortress. Wings. Covering.
-
-   Which one makes you want to weep? Which one makes you want to rest? That's probably the one you need to sit with today.
-
----
-## Practice: Shadow Rest
-
-Find a quiet place where you won't be interrupted. If possible, find actual shade—under a tree, in the shadow of a building, anywhere with a clear contrast between sun and shadow.
-
-Sit in the shadow. Feel the temperature difference. Notice how the same sun that would scorch you is now blocked by something substantial.
-
-Close your eyes and pray:
-
-**"God, I'm sitting in shadow right now. Physical shadow. And I need spiritual shadow too. I need Your covering. Your shelter. Your wings over me."**
-
-Name what you're carrying: the shame, the fear, the exhaustion, the trial that won't end.
-
-Then pray:
-
-**"I don't understand why You haven't removed this. But I trust that Your shadow is enough. Cover me. Shelter me. Let me rest here, under Your wings, trusting that You're between me and the heat."**
-
-Sit there for as long as you can. Five minutes. Ten. Just rest.
-
-Don't ask for anything else. Don't problem-solve. Don't plan. Just rest in the shadow.
-
-This is what dwelling looks like: choosing to stay in presence even when the trial isn't over. Trusting that the shadow is sufficient.
-
----
 ## Closing Image
 
 You're still at the water's edge. The journey isn't over. There's more road ahead, more wilderness to cross, more unknowns to face.
 
 But something has changed.
 
-You're no longer running from the sun. You're resting in the shadow.
-
 The heat is still real. The sun still beats down. The journey is still hard.
-
-But over you, sheltering you, covering you, is the shadow of the Almighty.
-
-*Take a breath.*
-
-You look up and see the source of the shadow: Love itself, standing between you and the scorching trial. Not removing it, but covering you through it.
-
-And you realize: this is enough. Not what you wanted, perhaps. But enough.
-
-The shadow proves the light is real.
-
-And where there's light, there's the One who is Light.
-
-So you breathe. You rest. You trust.
-
-And you take the next step, knowing you're not walking alone. The shadow moves with you. The covering remains. The presence never leaves.
-
-You're learning to live in the shadow of grace.
-
-And in that shadow, you're finding something you didn't expect: not escape from the wilderness, but peace within it.
-
-Not the absence of trial, but the presence of Love in trial.
-
-Not the end of the journey, but the strength to keep walking.
-
-One step at a time.
-
-Under His wings.
-
-In the shadow of grace.
 
 ---

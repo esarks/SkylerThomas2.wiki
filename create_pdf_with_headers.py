@@ -7,8 +7,9 @@ With headers and page numbers
 from reportlab.lib.pagesizes import inch
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Image, PageTemplate, Frame
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Image, PageTemplate, Frame, Table, TableStyle, KeepTogether
 from reportlab.lib.units import inch as inches
+from reportlab.lib import colors
 from reportlab.pdfgen import canvas
 import re
 import os
@@ -180,8 +181,8 @@ def parse_markdown_to_pdf(md_file, output_pdf):
     quote_style = ParagraphStyle(
         'CustomQuote',
         parent=styles['BodyText'],
-        fontSize=10,
-        leading=12,
+        fontSize=11,
+        leading=14,
         fontName='Times-Italic',
         leftIndent=0.5*inches,
         rightIndent=0.5*inches
@@ -215,6 +216,7 @@ def parse_markdown_to_pdf(md_file, output_pdf):
     skip_next_empty = False
     first_h1 = True  # Track if this is the first H1 (no page break before it)
     in_lyrics = False  # Track if we're in a lyrics section
+    just_added_pagebreak = False  # Track if we just added a page break to avoid double breaks
 
     while i < len(lines):
         line = lines[i].rstrip()
@@ -249,9 +251,15 @@ def parse_markdown_to_pdf(md_file, output_pdf):
 
         skip_next_empty = False
 
+        # Skip LaTeX page numbering commands (they're just markers, we handle numbering ourselves)
+        if line.strip().startswith('\\pagenumbering'):
+            i += 1
+            continue
+
         # Page break command (check early, before any text processing)
         if line.strip() == '\\newpage' or line.strip() == 'ewpage':
             story.append(PageBreak())
+            just_added_pagebreak = True
             i += 1
             continue
 
@@ -267,9 +275,9 @@ def parse_markdown_to_pdf(md_file, output_pdf):
                 full_image_path = os.path.join(md_dir, image_path)
 
                 if os.path.exists(full_image_path):
-                    # Add image (2.5 inches wide for QR code)
-                    img = Image(full_image_path, width=2.5*inches, height=2.5*inches)
-                    story.append(Spacer(1, 0.2*inches))
+                    # Add image (1.5 inches wide for QR code)
+                    img = Image(full_image_path, width=1.5*inches, height=1.5*inches)
+                    story.append(Spacer(1, 0.1*inches))
                     story.append(img)
                     # Add caption
                     if alt_text:
@@ -297,9 +305,16 @@ def parse_markdown_to_pdf(md_file, output_pdf):
         # Main heading (H1)
         if line.startswith('# '):
             text = clean_text(line[2:])
-            # Only add page break if this is NOT the first H1 (don't want blank first page)
-            if not first_h1:
+
+            # Always add page break before "About the Author"
+            if 'About the Author' in text:
                 story.append(PageBreak())
+                just_added_pagebreak = False
+            # Only add page break if this is NOT the first H1 AND we didn't just add one
+            elif not first_h1 and not just_added_pagebreak:
+                story.append(PageBreak())
+                just_added_pagebreak = False
+
             first_h1 = False
 
             # Add chapter marker for Introduction, Epilogue, and About the Author
@@ -354,13 +369,64 @@ def parse_markdown_to_pdf(md_file, output_pdf):
             story.append(Spacer(1, 0.1*inches))
             continue
 
-        # Horizontal rule
-        elif line.startswith('---'):
+        # Horizontal rule (but not table separators)
+        elif line.startswith('---') and not line.startswith('|'):
             story.append(Spacer(1, 0.2*inches))
             hr_style = ParagraphStyle('HR', parent=styles['BodyText'], alignment=TA_CENTER)
             story.append(Paragraph('* * *', hr_style))
             story.append(Spacer(1, 0.2*inches))
             i += 1
+            continue
+
+        # Markdown table
+        elif line.startswith('|'):
+            table_data = []
+            # Collect table rows
+            while i < len(lines) and lines[i].strip().startswith('|'):
+                row = lines[i].strip()
+                # Skip separator rows (like |----|-----|)
+                if not re.match(r'^\|[\s\-:|]+\|$', row):
+                    # Split by | and clean up cells
+                    cells = [cell.strip() for cell in row.split('|')[1:-1]]
+                    # Remove markdown bold (**text**)
+                    cells = [re.sub(r'\*\*(.*?)\*\*', r'\1', cell) for cell in cells]
+                    table_data.append(cells)
+                i += 1
+
+            if table_data:
+                # Create table with ReportLab
+                # First row is header
+                table = Table(table_data, colWidths=[2.15*inches, 2.15*inches])
+
+                # Style the table
+                table.setStyle(TableStyle([
+                    # Header row styling
+                    ('BACKGROUND', (0, 0), (-1, 0), colors.grey),
+                    ('TEXTCOLOR', (0, 0), (-1, 0), colors.whitesmoke),
+                    ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
+                    ('FONTNAME', (0, 0), (-1, 0), 'Times-Bold'),
+                    ('FONTSIZE', (0, 0), (-1, 0), 11),
+                    ('BOTTOMPADDING', (0, 0), (-1, 0), 12),
+                    # Body styling
+                    ('FONTNAME', (0, 1), (-1, -1), 'Times-Roman'),
+                    ('FONTSIZE', (0, 1), (-1, -1), 11),
+                    ('TOPPADDING', (0, 1), (-1, -1), 6),
+                    ('BOTTOMPADDING', (0, 1), (-1, -1), 6),
+                    ('LEFTPADDING', (0, 0), (-1, -1), 6),
+                    ('RIGHTPADDING', (0, 0), (-1, -1), 6),
+                    # Grid
+                    ('GRID', (0, 0), (-1, -1), 0.5, colors.black),
+                    # Alternating row colors
+                    ('ROWBACKGROUNDS', (0, 1), (-1, -1), [colors.white, colors.lightgrey]),
+                ]))
+
+                # Keep table together on one page
+                table_elements = [
+                    Spacer(1, 0.1*inches),
+                    table,
+                    Spacer(1, 0.1*inches)
+                ]
+                story.append(KeepTogether(table_elements))
             continue
 
         # Bullet list item
